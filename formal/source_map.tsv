@@ -1,0 +1,21 @@
+id	claim	document	section	reference	lean
+W1	Strict expiry and revision-bound exact proposal execution	docs/PROTOCOL.md	Local protocol v2	commonwealth/engine.py#current_proposal	Commonwealth.execution_witness
+W2	Executing a method spends its original binding	docs/PROTOCOL.md	Local protocol v2	commonwealth/engine.py#transition	Commonwealth.executed_binding_is_spent
+W3	Advice and dissent survive handoff while a successor needs a fresh observation	docs/PROTOCOL.md	Local protocol v2	commonwealth/coach.py#inherited_method	Commonwealth.Cases.advice_alone_cannot_start_successor
+W4	Accounts and local lessons are retained and unfinished work blocks handoff	docs/PROTOCOL.md	Local protocol v2	commonwealth/engine.py#transition	Commonwealth.handoff_preserves_accounts
+W5	A counterstory on supporting evidence remains linked to the lesson	docs/PROTOCOL.md	Local protocol v2	commonwealth/engine.py#lesson_review	Commonwealth.Cases.inherited_lesson_remains_challengeable
+W6	Exhaustion blocks execution but an unused keeper closeout records pending work	docs/PROTOCOL.md	Exhaustion and unresolved obligations	commonwealth/engine.py#transition	Commonwealth.closed_review_budget_keeps_terminal_slot
+W7	A refused dispatch leaves the projected state intact	docs/PROTOCOL.md	Historical replay	commonwealth/store.py#Workshop.dispatch	Commonwealth.rejection_preserves_state
+W8	Correct arithmetic can leave peer work overdue	docs/DESIGN.md	@title	commonwealth/pipeline.py#run_tick	Commonwealth.Cases.correct_mean_can_miss_peer_deadline
+W9	Valid signed readings change the result of the inherited shortcut	docs/DESIGN.md	@title	commonwealth/pipeline.py#aggregate	Commonwealth.Cases.signed_successor_breaks_old_shortcut
+D1	Identical readings give incompatible answers under different contracts	docs/STUDY_V1_DESIGN.md	Arithmetic and information boundary	commonwealth/study_v1/contracts.py#reference	Commonwealth.Study.rows_alone_insufficient
+P1a	New material requires a fresh notice	docs/PROCEDURAL_REVIEW_V1.md	Fixed P1.1 rules	commonwealth/procedure_v1/engine.py#ProceduralEpisode._response_ready	Commonwealth.Procedure.new_material_requires_renewed_notice
+P1b	Service reserves capacity for both replies and a ruling	docs/PROCEDURAL_REVIEW_V1.md	Fixed P1.1 rules	commonwealth/procedure_v1/engine.py#ProceduralEpisode._serve	Commonwealth.Procedure.no_truncated_service
+A1	The fictional mandate has an inclusive end and an exclusive revocation slot	docs/AUTHORITY_V1.md	Synthetic delegation protocol	commonwealth/authority_v1/engine.py#Episode.active_mandate	Commonwealth.Authority.recorded_revocation_excludes_its_own_slot
+AS1	Quorum uses the frozen roll and override uses the seats denominator	docs/ASSEMBLY_IMPORT_V1.md	Assembly public docket import	commonwealth/assembly_v1/rules_v02.py#Assembly.tally	Commonwealth.Assembly.one_chamber_two_standards
+AS2	Unreturned member votes can leave ratification pending	docs/ASSEMBLY_IMPORT_V1.md	Assembly public docket import	commonwealth/assembly_v1/rules_v02.py#Assembly.advance	Commonwealth.Assembly.absence_is_not_a_no
+N1	Fewer misses can leave total peer lateness unchanged	docs/NEIGHBOR_TIMING_RESULTS.md	Matched reservation comparison	commonwealth/measurement_v1/neighbor.py#episode	Commonwealth.Neighbor.fewer_misses_same_lateness
+F1	Overlapping declared coverage prevents addition	docs/FRAUD_DISCERNMENT_V1.md	Source audit	commonwealth/discernment_v1/source_records.py#sum_comparable	Commonwealth.Finance.overlap_refused
+I1	A proposed act cannot fulfil a commitment	docs/INTEGRITY_V1.md	Commitments without inferred motives	commonwealth/integrity_v1/claims.py#review	Commonwealth.Commitment.proposal_cannot_fulfil
+R1	A reviewer sharing the affected controller is ineligible	docs/REVIEW_V1.md	New decision process	commonwealth/review_v1/engine.py#eligible	Commonwealth.Repair.affected_controller_cannot_review
+M1	An independent failed check survives later positive checks	docs/REMEDIATION_V1.md	Separate questions	commonwealth/remediation_v1/review.py#review	Commonwealth.Repair.independent_failure_survives_later_checks

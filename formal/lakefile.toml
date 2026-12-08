@@ -1,0 +1,6 @@
+name = "unfinished_commonwealth"
+version = "0.1.0"
+defaultTargets = ["Commonwealth"]
+
+[[lean_lib]]
+name = "Commonwealth"
