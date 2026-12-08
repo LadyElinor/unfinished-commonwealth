@@ -11,3 +11,6 @@ include client_dist/pyproject.toml client_dist/README.md
 prune client_dist/build
 prune client_dist/src/unfinished_commonwealth_client.egg-info
 recursive-include examples/agent_profile_v1 *.py *.mjs
+
+include formal/*.lean formal/*.md formal/*.toml formal/*.json formal/*.py formal/*.tsv formal/lean-toolchain
+recursive-include formal/Commonwealth *.lean
