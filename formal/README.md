@@ -23,7 +23,7 @@ A time boundary matters here. A workshop proposal expires **at** its expiry tick
 
 ## Reproduce
 
-Use Lean 4.19.0 and Lake, with Python 3.11 or newer for source extraction and comparison. With Elan installed, the toolchain file selects the compiler. The project uses Lean’s bundled standard library and has no external Lean package dependencies.
+Use Lean 4.19.0 and Lake, with Python 3.11 or newer for source extraction and comparison. With Elan installed, the toolchain file selects the compiler. The core build uses Lean’s bundled standard library. The optional Answerable Care integration has its own dependency manifest.
 
 Run these commands from the repository root.
 
@@ -41,9 +41,24 @@ The third command runs the original Python code, projects its state and writes `
 
 The last command makes five isolated source changes. It compiles each changed definition and checks that the same witness which passed on the original now fails with a false proposition. The changes affect proposal expiry, fresh observation, preservation of a counterstory, the 32-command review limit and the chamber denominator.
 
+## Answerable Care
+
+In the worked case, an office owes 100 units. Its payer has grounds to approve a verified instruction. A Commonwealth revocation stops approval immediately. A new objection blocks that route. A separately verified alternative can proceed with its own grounds and mandate, while the independent reviewer still owns the objection. After the person declines contact, the payer still owes verification. A second example holds a successful inspection of the repaired route directory fixed and varies the receiving record. The payment can still be outstanding.
+
+The [integration module](answerable-care/CommonwealthCare.lean) imports both projects. Its general proof shows that every payment eligible under Care already meets A1’s shared case and time checks. The combined decision introduces precisely one additional veto, the Commonwealth’s live revocation flag. Care supplies the holder, exact proposal, payment instruction, evidence, and reasons. The common scope is a case ID in this model. The Python A1 experiment uses a digest of its own operation. The examples model an approval decision and the work still owed. Actual payment, receipt, and the person’s experience each require their own evidence.
+
+To check the integration from the repository root with Lean 4.19.0, run:
+
+```sh
+cd formal/answerable-care
+lake build
+```
+
+Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.3.0](https://github.com/LadyElinor/AcccountableCare/tree/a382306947eeada4eb78f86c1ecf67cb8d8d25ec) on the first build. Its pinned sources include the [Care Under Pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/a382306947eeada4eb78f86c1ecf67cb8d8d25ec/audit/Care_Under_Pressure.md).
+
 ## Verification record
 
-All 38 public named theorems in the authored Lean files checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit linked 21 rules against an index of 366 Python declarations and 231 document headings in 80 Python files and 51 documents. The 551 Python unit tests passed locally.
+All 38 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit linked 21 rules against an index of 366 Python declarations and 231 document headings in 80 Python files and 51 documents. The 551 Python unit tests passed locally.
 
 | Compared with the Python implementation | Checks |
 | --- | ---: |

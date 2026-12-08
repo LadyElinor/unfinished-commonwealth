@@ -1,0 +1,14 @@
+name = "commonwealth_answerable_care"
+defaultTargets = ["CommonwealthCare"]
+
+[[require]]
+name = "unfinished_commonwealth"
+path = ".."
+
+[[require]]
+name = "answerable_care"
+git = "https://github.com/LadyElinor/AcccountableCare.git"
+rev = "a382306947eeada4eb78f86c1ecf67cb8d8d25ec"
+
+[[lean_lib]]
+name = "CommonwealthCare"

@@ -132,6 +132,7 @@ In the included comparison, the single controller and coached controller produce
 | --- | --- |
 | `commonwealth/pipeline.py` | Executable aggregation and shared-budget queue |
 | [`formal/`](formal/README.md) | Lean 4 specification, source mapping and executable comparisons with the Python workshop |
+| [Answerable Care](formal/README.md#answerable-care) | Payment approval under pressure, outstanding office duties and independent repair checks |
 | `commonwealth/engine.py` | Typed, replayable protocol transitions |
 | `commonwealth/legacy_v1.py` | Frozen historical transitions for replay only |
 | `commonwealth/store.py` | Atomic persistence, journal verification, and replay |
