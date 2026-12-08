@@ -14,14 +14,18 @@ structure Locator where
 
 structure Rule where
   id : String
+  claim : String
   source : Locator
   passage : Locator
+  theoremName : String
+  proposition : String
   deriving Repr, DecidableEq
 
 /-- The generated catalogue comes from Python's AST and Markdown headings.
-    Equality includes kind, name, file and line. -/
+    Each rule also names the theorem checked against its reviewed proposition. -/
 def resolves (index : List Locator) (r : Rule) : Bool :=
-  r.source.kind == .declaration && r.passage.kind == .heading &&
+  !r.theoremName.isEmpty && !r.proposition.isEmpty &&
+    r.source.kind == .declaration && r.passage.kind == .heading &&
     index.contains r.source && index.contains r.passage
 
 def linked (index : List Locator) (rules : List Rule) : Bool :=

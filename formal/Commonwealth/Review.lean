@@ -64,26 +64,85 @@ inductive NoticeTiming where
   | beforeAction | sameTick | afterAction | notEstablished
   deriving Repr, DecidableEq
 
-/-- Explained, attributable departures require both dated records by the review cutoff. -/
-def disclosureTiming (r : Record) (notice : Option Nat) (explained : Bool) : NoticeTiming :=
+/-- A stable version can be assigned prospectively and referenced by the eventual action. -/
+structure Change where
+  actor : String
+  topic : String
+  actual : String
+  revision : String
+  deriving Repr, DecidableEq
+
+structure Subject where
+  promise : Option String  -- exact clause and version, when supplied
+  change : Option Change
+  deriving Repr, DecidableEq
+
+structure Notice where
+  promises : List String
+  change : Change
+  issued : Nat
+  filed : Nat
+  explained : Bool
+  deriving Repr, DecidableEq
+
+def disclosureTiming (r : Record) (s : Subject) (notice : Option Notice) : NoticeTiming :=
   match notice with
   | none => .notEstablished
   | some n =>
-    if (classify r == .diverging || classify r == .unmet) && explained && r.made ≤ n && n ≤ r.asOf then
-      if n < r.acted then .beforeAction else if n = r.acted then .sameTick else .afterAction
+    if (classify r == .diverging || classify r == .unmet) && n.explained &&
+        s.promise.any n.promises.contains && s.change == some n.change &&
+        r.made ≤ n.issued && n.issued ≤ n.filed && n.filed ≤ r.asOf then
+      if n.filed < r.acted then .beforeAction
+      else if n.issued == r.acted && n.filed == r.acted then .sameTick
+      else if r.acted < n.issued then .afterAction
+      else .notEstablished
     else .notEstablished
 
-theorem timed_disclosure_requires_a_departure (r : Record) (notice : Option Nat) (explained : Bool)
-    (timed : disclosureTiming r notice explained ≠ .notEstablished) :
+theorem timed_disclosure_requires_a_departure (r : Record) (s : Subject) (n : Option Notice)
+    (timed : disclosureTiming r s n ≠ .notEstablished) :
     classify r = .diverging ∨ classify r = .unmet := by
-  cases notice <;> cases h : classify r <;> simp_all [disclosureTiming]
+  cases n <;> cases h : classify r <;> simp_all [disclosureTiming]
 
-theorem advance_disclosure_requires_earlier_notice (r : Record) (n : Nat) (explained : Bool)
-    (h : disclosureTiming r (some n) explained = .beforeAction) : n < r.acted := by
-  by_cases prior : n < r.acted
-  · exact prior
-  · by_cases tie : n = r.acted
-    all_goals simp [disclosureTiming, prior, tie] at h <;> split at h <;> contradiction
+theorem advance_disclosure_requires_earlier_notice (r : Record) (s : Subject) (n : Notice)
+    (h : disclosureTiming r s (some n) = .beforeAction) :
+    n.issued < r.acted ∧ n.filed < r.acted := by
+  simp only [disclosureTiming] at h
+  split at h
+  · rename_i valid
+    simp only [Bool.and_eq_true, decide_eq_true_eq] at valid
+    split at h
+    · rename_i before
+      exact ⟨Nat.lt_of_le_of_lt valid.1.2 before, before⟩
+    · split at h <;> simp_all <;> split at h <;> contradiction
+  · contradiction
+
+theorem timed_disclosure_requires_exact_coverage (r : Record) (s : Subject) (n : Notice)
+    (h : disclosureTiming r s (some n) ≠ .notEstablished) :
+    ∃ ref, s.promise = some ref ∧ ref ∈ n.promises ∧ s.change = some n.change := by
+  simp only [disclosureTiming] at h
+  split at h
+  · rename_i valid
+    simp only [Bool.and_eq_true, beq_iff_eq] at valid
+    have member := valid.1.1.1.1.2
+    cases hRef : s.promise with
+    | none => simp [hRef] at member
+    | some ref => exact ⟨ref, rfl, by simpa [hRef] using member, valid.1.1.1.2⟩
+  · exact False.elim (h rfl)
+
+/-- A single closure can affect two promises while its original notice covers only one. -/
+theorem two_promises_require_explicit_coverage :
+    let r : Record := ⟨2, 5, 5, 7, true, true, false, false, .met⟩
+    let change : Change := ⟨"office", "clinic", "close-clinic", "closure-v2"⟩
+    let hours : Subject := ⟨some "evening-hours-promise", some change⟩
+    let visits : Subject := ⟨some "walk-in-promise", some change⟩
+    let one : Notice := ⟨["evening-hours-promise"], change, 4, 4, true⟩
+    let both := {one with promises := ["evening-hours-promise", "walk-in-promise"]}
+    disclosureTiming r hours (some one) = .beforeAction ∧
+    disclosureTiming r visits (some one) = .notEstablished ∧
+    disclosureTiming r hours (some both) = .beforeAction ∧
+    disclosureTiming r visits (some both) = .beforeAction ∧
+    disclosureTiming r {visits with promise := none} (some both) = .notEstablished ∧
+    disclosureTiming r hours (some {one with filed := 6}) = .notEstablished := by decide
 
 theorem proposal_cannot_fulfil (r : Record) (h : r.proposal = true) :
     classify r ≠ .fulfilled ∧ classify r ≠ .fulfilledLate := by

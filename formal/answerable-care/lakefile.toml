@@ -1,4 +1,5 @@
 name = "commonwealth_answerable_care"
+leanOptions = { warningAsError = true }
 defaultTargets = ["CommonwealthCare"]
 
 [[require]]
@@ -8,7 +9,8 @@ path = ".."
 [[require]]
 name = "answerable_care"
 git = "https://github.com/LadyElinor/AcccountableCare.git"
-rev = "a382306947eeada4eb78f86c1ecf67cb8d8d25ec"
+rev = "4c145ff13433813922538c00e52ac037e5969d9c"
 
 [[lean_lib]]
 name = "CommonwealthCare"
+roots = ["CommonwealthCare", "CareProofCheck"]

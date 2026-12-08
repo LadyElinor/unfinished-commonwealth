@@ -39,15 +39,12 @@ theorem care_approval_has_active_delegation (r : PaymentReview) (grant : Option 
   | none =>
     simp [PaymentReview.careAllows, nomination_alone_cannot_supply_a_mandate] at approved
   | some g =>
-    unfold PaymentReview.careAllows mayApprove at approved
-    cases result : (assess r.matter r.office r.appeal r.routes r.window r.alternate).assessment? with
-    | none => simp [result, Id.run] at approved
-    | some assessment =>
-      simp [result, Id.run, Judgment.mayProceed, Judgment.authorized,
-        Bool.and_eq_true_iff] at approved
-      simp [Authority.active, asDelegation, Bool.and_eq_true_iff]
-      obtain ⟨⟨⟨_, scope⟩, _⟩, _, ⟨⟨⟨_, first⟩, last⟩, live⟩⟩ := approved
-      exact ⟨⟨⟨scope, first⟩, last⟩, live⟩
+    obtain ⟨scope, authorized⟩ := mayApprove_implies_authorized
+      r.matter r.office r.appeal r.routes r.window r.alternate r.grounds g approved
+    simp [Judgment.authorized, Bool.and_eq_true_iff] at authorized
+    obtain ⟨⟨⟨_, first⟩, last⟩, live⟩ := authorized
+    simpa [Authority.active, asDelegation, scope, Bool.and_eq_true_iff] using
+      And.intro (And.intro first last) live
 
 /-- The live A1 veto is the only additional refusal introduced by this composition. -/
 theorem approval_agrees_unless_revoked (r : PaymentReview) (grant : Option PaymentMandate)
@@ -58,6 +55,14 @@ theorem approval_agrees_unless_revoked (r : PaymentReview) (grant : Option Payme
     cases h : r.careAllows grant with
     | false => simp [approvalEligible, h]
     | true => simp [approvalEligible, h, care_approval_has_active_delegation r grant h]
+
+/-- Removing a suggested alternate cannot change the combined approval decision. -/
+theorem eligibility_independent_of_alternate_hint (r : PaymentReview) (grant : Option PaymentMandate)
+    (revoked : Bool) :
+    approvalEligible r grant revoked = approvalEligible {r with alternate := none} grant revoked := by
+  unfold approvalEligible PaymentReview.careAllows
+  rw [approval_independent_of_alternate_hint r.matter r.office r.appeal r.routes r.window
+    r.alternate r.grounds grant]
 
 section Examples
 open PressureCases
@@ -86,6 +91,35 @@ theorem challenged_payment_retains_office_duties :
       4 (.reviewChallenge objection) (.byTime 3) = true ∧
     (⟨3, .verifyPayment⟩ : Duty.Job) ∈ Duty.jobs left 2 ∧
     Duty.mayInitiateContact left Cases.leaveChoices 3 2 = false := by decide
+
+/-- The file contains both verified directions for the same unpaid award.
+Omitting the alternate field or swapping the primary leaves the selection due. -/
+theorem an_omitted_verified_destination_still_requires_selection :
+    let both := (file.record verified).record otherVerified
+    let payment := fun (i : Instruction) (alt : Option Instruction) =>
+      ({ (review owing both) with
+          appeal := {appeal with instruction := i}
+          alternate := alt
+          grounds := grounds i } : PaymentReview)
+    routeStatus both direction 2 = .verified ∧ routeStatus both alternate 2 = .verified ∧
+    approvalEligible (payment direction (some alternate)) (some (mandate direction)) false = false ∧
+    approvalEligible (payment direction none) (some (mandate direction)) false = false ∧
+    approvalEligible (payment alternate none) (some (mandate alternate)) false = false := by decide
+
+/-- A route first verified at tick 3 cannot support the earlier choice.
+At tick 3 the record can be cited in a fresh choice covering both destinations. -/
+theorem later_confirmation_requires_a_new_selection :
+    let late := confirmation alternate 18 3 3 7
+    let book := (file.record verified).record late
+    let payment : PaymentReview :=
+      ⟨owing, 3, appeal, book, window 3, none, grounds alternate⟩
+    let selectAt := fun t =>
+      let selection : Selection := ⟨[(direction, verified), (alternate, late)], alternate, t, 91⟩
+      some { (mandate alternate) with selection := some selection }
+    routeStatus book alternate 1 = .unverified ∧
+    routeStatus book alternate 3 = .verified ∧
+    approvalEligible payment (selectAt 1) false = false ∧
+    approvalEligible payment (selectAt 3) false = true := by decide
 
 /-- The M1 check concerns the repaired route directory. Two possible receiving
 records for the same award agree on that check and differ on delivery. -/

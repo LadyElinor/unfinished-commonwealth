@@ -1,6 +1,8 @@
 name = "unfinished_commonwealth"
 version = "0.1.0"
+leanOptions = { warningAsError = true }
 defaultTargets = ["Commonwealth"]
 
 [[lean_lib]]
 name = "Commonwealth"
+roots = ["Commonwealth", "CommonwealthProofCheck"]

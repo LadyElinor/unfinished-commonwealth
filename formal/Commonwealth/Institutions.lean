@@ -106,6 +106,14 @@ def active (m : Option Mandate) (request slot : Nat) (revoked : Bool) : Bool :=
   | some d => !revoked && d.scope == request && d.validFrom ≤ slot && slot ≤ d.validUntil &&
       d.revokedAt.all (slot < ·)
 
+/-- An active delegation includes both endpoints of its term. A recorded
+revocation cuts it off at the beginning of its own slot. -/
+theorem active_iff_in_window (d : Mandate) (request slot : Nat) (revoked : Bool) :
+    active (some d) request slot revoked = true ↔
+      revoked = false ∧ d.scope = request ∧ d.validFrom ≤ slot ∧ slot ≤ d.validUntil ∧
+      (∀ t ∈ d.revokedAt, slot < t) := by
+  cases h : d.revokedAt <;> simp [active, h, Bool.and_eq_true, and_assoc]
+
 theorem revocation_ends_mandate (d : Option Mandate) (request slot : Nat) :
     active d request slot true = false := by cases d <;> simp [active]
 
