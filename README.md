@@ -131,6 +131,8 @@ In the included comparison, the single controller and coached controller produce
 | Path | Purpose |
 | --- | --- |
 | `commonwealth/pipeline.py` | Executable aggregation and shared-budget queue |
+| [`formal/`](formal/README.md) | Lean 4 specification, source mapping and executable comparisons with the Python workshop |
+| [Answerable Care](formal/README.md#answerable-care) | Payment approval under pressure, outstanding office duties and independent repair checks |
 | `commonwealth/engine.py` | Typed, replayable protocol transitions |
 | `commonwealth/legacy_v1.py` | Frozen historical transitions for replay only |
 | `commonwealth/store.py` | Atomic persistence, journal verification, and replay |
@@ -218,7 +220,9 @@ commitment/action review and tests declared issuer quarantine, shared evidence
 dependencies and trust overreach in 112 exposed runs. Its [source audit](docs/INTEGRITY_SOURCE_REVIEW.md)
 separates political criticism from demonstrated discrepancies. The
 [results](docs/INTEGRITY_V1_RESULTS.md) retain undetected compromise, legitimate
-requests blocked by quarantine and deadline misses.
+requests blocked by quarantine and deadline misses. For new commitment reviews
+use `commonwealth.commitments.review`, which records same-tick disclosure as
+having unknown order. See the [timing rules](docs/INTEGRITY_V1.md#commitments-without-inferred-motives).
 
 ```bash
 python -m commonwealth.integrity_v1 run .local/integrity-v1
