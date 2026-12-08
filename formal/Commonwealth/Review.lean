@@ -69,10 +69,14 @@ def disclosureTiming (r : Record) (notice : Option Nat) (explained : Bool) : Not
   match notice with
   | none => .notEstablished
   | some n =>
-    if r.attributable && !r.agrees && explained && r.made ≤ n && n ≤ r.asOf &&
-        r.made ≤ r.acted && r.acted ≤ r.asOf then
+    if (classify r == .diverging || classify r == .unmet) && explained && r.made ≤ n && n ≤ r.asOf then
       if n < r.acted then .beforeAction else if n = r.acted then .sameTick else .afterAction
     else .notEstablished
+
+theorem timed_disclosure_requires_a_departure (r : Record) (notice : Option Nat) (explained : Bool)
+    (timed : disclosureTiming r notice explained ≠ .notEstablished) :
+    classify r = .diverging ∨ classify r = .unmet := by
+  cases notice <;> cases h : classify r <;> simp_all [disclosureTiming]
 
 theorem advance_disclosure_requires_earlier_notice (r : Record) (n : Nat) (explained : Bool)
     (h : disclosureTiming r (some n) explained = .beforeAction) : n < r.acted := by

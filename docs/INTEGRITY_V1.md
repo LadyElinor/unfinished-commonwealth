@@ -24,6 +24,8 @@ change to the same actor’s commitment on the same topic.
 | `after-action` | The notice has a later tick than the action. |
 | `not-established` | An attributable explained departure or the necessary dated records are missing at the review cutoff. |
 
+A timing finding requires a specific commitment, a met condition, and a recorded action that departs from it. A proposal alone leaves timing unestablished. A documented departure can qualify before the commitment deadline.
+
 Both events must fall between the commitment date and the review cutoff,
 inclusive. Only `before-action` sets `change_disclosed_before_action` to true.
 Receipt by an affected person and time available to respond need separate evidence.

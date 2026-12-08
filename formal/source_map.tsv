@@ -18,5 +18,6 @@ N1	Fewer misses can leave total peer lateness unchanged	docs/NEIGHBOR_TIMING_RES
 F1	Overlapping declared coverage prevents addition	docs/FRAUD_DISCERNMENT_V1.md	Source audit	commonwealth/discernment_v1/source_records.py#sum_comparable	Commonwealth.Finance.overlap_refused
 I1	A proposed act cannot fulfil a commitment	docs/INTEGRITY_V1.md	Commitments without inferred motives	commonwealth/integrity_v1/claims.py#review	Commonwealth.Commitment.proposal_cannot_fulfil
 I1b	Advance disclosure requires a strictly earlier notice	docs/INTEGRITY_V1.md	Commitments without inferred motives	commonwealth/commitments.py#review	Commonwealth.Commitment.advance_disclosure_requires_earlier_notice
+I1c	Timing requires a recorded departure from an applicable commitment	docs/INTEGRITY_V1.md	Commitments without inferred motives	commonwealth/commitments.py#review	Commonwealth.Commitment.timed_disclosure_requires_a_departure
 R1	A reviewer sharing the affected controller is ineligible	docs/REVIEW_V1.md	New decision process	commonwealth/review_v1/engine.py#eligible	Commonwealth.Repair.affected_controller_cannot_review
 M1	An independent failed check survives later positive checks	docs/REMEDIATION_V1.md	Separate questions	commonwealth/remediation_v1/review.py#review	Commonwealth.Repair.independent_failure_survives_later_checks

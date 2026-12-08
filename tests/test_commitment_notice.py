@@ -37,6 +37,25 @@ class NoticeTests(unittest.TestCase):
             with self.subTest(change=change):
                 self.check_timing("not-established", **change)
 
+    def test_change_must_be_established_to_credit_notice(self):
+        for promise, action, status in [
+            ({}, {"status": "proposed"}, "proposal-only"),
+            ({"specific": False}, {}, "insufficient-specificity"),
+            ({"condition": "unknown"}, {}, "condition-unknown"),
+            ({"condition": "unmet"}, {}, "condition-unmet"),
+        ]:
+            with self.subTest(status=status):
+                report = review({**self.commitment, **promise},
+                                {**self.action, "notice_at": 4, **action}, as_of=7)
+                self.assertEqual(report["status"], status)
+                self.assertEqual(report["disclosure_timing"], "not-established")
+                self.assertFalse(report["change_disclosed_before_action"])
+
+        pending = review({**self.commitment, "due": 9},
+                         {**self.action, "notice_at": 4}, as_of=7)
+        self.assertEqual(pending["status"], "pending-with-divergence")
+        self.assertTrue(pending["change_disclosed_before_action"])
+
     def test_historical_replay_preserves_the_original_result(self):
         historical = historical_review(self.commitment, self.action, as_of=7)
         current = self.check_timing("same-tick-order-unknown")

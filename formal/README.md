@@ -16,7 +16,7 @@ The arithmetic and succession witnesses are in [Cases.lean](Commonwealth/Cases.l
 | [Shared work and D1](Commonwealth/Institutions.lean) | Exact arithmetic for missing, invalid and signed records. A deterministic policy given only the rows cannot return the correct value for both contracts on the published twins. |
 | [Neighbor timing](Commonwealth/Neighbor.lean) | Primary and peer completion, paid warning, reservation and lateness across the seven N1 policies. At reliability 3/4 and a primary deadline of 3, the coin and ask-peer policies produce respectively four and two peer misses, and both incur four slots of peer lateness. |
 | [Procedure, authority and Assembly](Commonwealth/Institutions.lean) | Material-bound notice, a full response window, local mandate scope and timing, chamber quorum, the seat denominator for overrides and amendments, and member ratification. Each belongs to its own extension. |
-| [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. Advance disclosure requires an earlier notice. Equal ticks leave order unknown. |
+| [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. A documented departure and an earlier notice are required for advance disclosure. Equal ticks leave order unknown. |
 | [Source structure](Commonwealth/Corpus.lean) | Typed links from individual claims to document headings and Python declarations. Each mapped Lean symbol must elaborate and each mapped source must occur in the extracted index. |
 
 A time boundary matters here. A workshop proposal expires **at** its expiry tick. An A1 mandate is still active **through** its last valid slot, subject to its other conditions. Applying one comparison operator to both rules changes behavior.
@@ -58,7 +58,7 @@ Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.3.0](
 
 ## Verification record
 
-All 38 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit linked 21 rules against an index of 366 Python declarations and 231 document headings in 80 Python files and 51 documents. The 551 Python unit tests passed locally.
+All 39 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit linked 22 rules against an index of 366 Python declarations and 231 document headings in 80 Python files and 51 documents. The 552 Python unit tests passed locally.
 
 | Compared with the Python implementation | Checks |
 | --- | ---: |
@@ -68,9 +68,9 @@ All 38 public named theorems in the core Commonwealth modules checked with Lean 
 | Arithmetic edge cases / D1 development fixtures | 32 / 12 |
 | Chamber tallies / notice / active mandate | 192 / 24 / 32 |
 | Financial totals / commitments / repair / reviewer eligibility | 10 / 432 / 72 / 24 |
-| Commitment disclosure timing and advance-notice flag | 144 |
+| Commitment disclosure timing and advance-notice flag | 177 |
 | Neighbor timing episodes | 1,008 |
-| **Total** | **2,300** |
+| **Total** | **2,333** |
 
 The workshop runs include the five-tick demonstration, all 15 scripted comparisons and targeted boundary sequences. The 1,008 N1 episodes cover the complete published fixture grid. Other families use selected inputs. The five deliberate rule changes were all detected. The ordinary Python suite includes expected refusals for privileged opt-in facilities.
 

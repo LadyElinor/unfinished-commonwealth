@@ -345,18 +345,28 @@ def review_checks(checks):
                    "after-action": "afterAction", "not-established": "notEstablished"}
     commitment = dict(actor="office", topic="limit", expected="retain", specific=True,
                       condition="met", made_at=2, due=5, source="fixture")
-    for notice, asof, attributable, agrees, explained in itertools.product(
-            (None, 1, 2, 4, 5, 6), (4, 5, 7), (False, True), (False, True), (False, True)):
-        action = dict(actor="office" if attributable else "other", topic="limit",
-                      actual="retain" if agrees else "change", status="performed", at=5,
+    def check_timing(notice, asof, attributable, agrees, explained, specific=True, condition="met", proposed=False):
+        promise = dict(commitment, specific=specific, condition=condition)
+        action = dict(actor="office" if attributable else "other", topic="limit", at=5,
+                      actual="retain" if agrees else "change", status="proposed" if proposed else "performed",
                       source="fixture", notice_at=notice, explanation="Reason." if explained else "")
-        report = classify(commitment, action, as_of=asof)
-        record = f"⟨2,5,5,{asof},{boolean(attributable)},true,false,{boolean(agrees)},.met⟩"
+        report = classify(promise, action, as_of=asof)
+        record = (f"⟨2,5,5,{asof},{boolean(attributable)},{boolean(specific)},"
+                  f"{boolean(proposed)},{boolean(agrees)},.{condition}⟩")
         timing = f"Commitment.disclosureTiming {record} {option(notice)} {boolean(explained)}"
-        checks.assert_eq("disclosure",
-                         f"(let t := {timing}; (t, t == .beforeAction)) = "
+        checks.assert_eq("disclosure", f"(let t := {timing}; (t, t == .beforeAction)) = "
                          f"(.{timing_tags[report['disclosure_timing']]}, "
                          f"{boolean(report['change_disclosed_before_action'])})")
+
+    for dates in itertools.product((None, 1, 2, 4, 5, 6), (4, 5, 7)):
+        for evidence in itertools.product((False, True), repeat=3):
+            check_timing(*dates, *evidence)
+    # Vary the applicability of the commitment with both dated records present.
+    for specific, condition, proposed in itertools.product((False, True), ("met", "unknown", "unmet"), (False, True)):
+        if specific and condition == "met" and not proposed:
+            continue  # Already covered above.
+        for notice in (4, 5, 6):
+            check_timing(notice, 7, True, False, True, specific, condition, proposed)
 
     packet = json.loads((HERE.parent / "examples/remediation-v1-packet.json").read_text())
     statuses = {"failed-independent-check": "failedIndependent", "adverse-observation-needs-review": "adverse",

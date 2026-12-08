@@ -13,10 +13,9 @@ def review(commitment, action, *, as_of):
     notice = action["notice_at"]
     acted = action["at"]
     timing = "not-established"
-    if (action["actor"] == commitment["actor"] and action["topic"] == commitment["topic"]
-            and action["actual"] != commitment["expected"] and action["explanation"].strip()
-            and notice is not None and commitment["made_at"] <= notice <= as_of
-            and commitment["made_at"] <= acted <= as_of):
+    if (report["status"] in ("pending-with-divergence", "unmet-in-record")
+            and action["explanation"].strip() and notice is not None
+            and commitment["made_at"] <= notice <= as_of):
         if notice < acted:
             timing = "before-action"
         elif notice == acted:

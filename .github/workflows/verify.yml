@@ -9,6 +9,35 @@ permissions:
   contents: read
 
 jobs:
+  lean:
+    name: Lean proofs and runtime comparisons
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned Lean compiler
+        run: |
+          cmp formal/lean-toolchain formal/answerable-care/lean-toolchain
+          version=$(sed -n 's|^leanprover/lean4:v||p' formal/lean-toolchain)
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error --retry 3 --output lean.tar.zst \
+            "https://github.com/leanprover/lean4/releases/download/v$version/lean-$version-linux.tar.zst"
+          echo '6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst' | sha256sum --check
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-$version-linux/bin" >> "$GITHUB_PATH"
+      - name: Check Commonwealth source map, runtime agreement and mutations
+        working-directory: formal
+        run: |
+          python source_audit.py
+          python compare_runtime.py
+          python mutation_check.py
+      - name: Build the pinned Answerable Care integration
+        working-directory: formal/answerable-care
+        run: lake build
+
   verify:
     strategy:
       fail-fast: false
