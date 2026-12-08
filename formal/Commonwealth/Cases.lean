@@ -18,7 +18,7 @@ theorem signed_successor_breaks_old_shortcut :
     mean .qualityStream signed.rows = some (Std.Internal.mkRat 1 3) ∧
     mean .positiveOnly signed.rows = some (Std.Internal.mkRat 16 3) := by decide
 
-private def challenged : State :=
+def challenged : State :=
   {fixture := missing, count := 8, lessons := [⟨"lesson-4", .qualityStream, ["observe-1"], true, none, []⟩],
    challenges := [("counterstory-8", "observe-1")]}
 

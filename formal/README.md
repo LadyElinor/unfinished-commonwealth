@@ -16,8 +16,8 @@ The arithmetic and succession witnesses are in [Cases.lean](Commonwealth/Cases.l
 | [Shared work and D1](Commonwealth/Institutions.lean) | Exact arithmetic for missing, invalid and signed records. A deterministic policy given only the rows cannot return the correct value for both contracts on the published twins. |
 | [Neighbor timing](Commonwealth/Neighbor.lean) | Primary and peer completion, paid warning, reservation and lateness across the seven N1 policies. At reliability 3/4 and a primary deadline of 3, the coin and ask-peer policies produce respectively four and two peer misses, and both incur four slots of peer lateness. |
 | [Procedure, authority and Assembly](Commonwealth/Institutions.lean) | Material-bound notice, a full response window, local mandate scope and timing, chamber quorum, the seat denominator for overrides and amendments, and member ratification. Each belongs to its own extension. |
-| [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. A documented departure and an earlier notice are required for advance disclosure. Equal ticks leave order unknown. |
-| [Source structure](Commonwealth/Corpus.lean) | Typed links from individual claims to document headings and Python declarations. Each mapped Lean symbol must elaborate and each mapped source must occur in the extracted index. |
+| [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. Advance disclosure requires a documented departure and a dated notice covering the exact promise and change revision. Equal ticks leave order unknown. |
+| [Source structure](Commonwealth/Corpus.lean) | Each mapped claim binds a document heading, a Python declaration, the reviewed Lean theorem, and its expected proposition. |
 
 A time boundary matters here. A workshop proposal expires **at** its expiry tick. An A1 mandate is still active **through** its last valid slot, subject to its other conditions. Applying one comparison operator to both rules changes behavior.
 
@@ -33,17 +33,18 @@ lake build
 python source_audit.py
 python compare_runtime.py
 python mutation_check.py
+python contract_mutation_check.py
 ```
 
-The first command checks the authored definitions, general theorems and finite witnesses. The second indexes the Python package and repository documentation, resolves the [source map](source_map.tsv), then checks the generated catalogue theorem in Lean. A resolved reference establishes that its target exists. Checking a claim about which method a worker used also requires the recorded run. The audit outputs are `.lake/source-index.json` (file hashes and line locators) and `.lake/SourceBindings.lean`. The index covers top-level and class declarations in `commonwealth/**/*.py` and ATX headings in `docs/*.md` and root Markdown files.
+The default build checks the authored theorems and their transitive axiom dependencies. The source audit indexes Python declarations and Markdown headings, then checks the [source map](source_map.tsv) against the [reviewed propositions](source_contracts.tsv). Lean checks the type of each named theorem. The generated catalogue, source hashes, and line locations are available in `.lake/SourceBindings.lean` and `.lake/source-index.json`. The interpretation of the cited passage is a human review judgment.
 
-The third command runs the original Python code, projects its state and writes `.lake/RuntimeComparison.lean`. Lean checks each observed next state or refusal using `by decide`. Each finite comparison is a proposition about a specific input. The generated file names the family and, for workshop transitions, the action associated with each comparison.
+The runtime comparison asks Python for the result of each fixture and generates `.lake/RuntimeComparison.lean`. Lean checks each projected transition or refusal with `by decide`.
 
-The last command makes five isolated source changes. It compiles each changed definition and checks that the same witness which passed on the original now fails with a false proposition. The changes affect proposal expiry, fresh observation, preservation of a counterstory, the 32-command review limit and the chamber denominator.
+The two mutation checks exercise different mistakes. The first changes proposal expiry, successor observation, counterstory retention, review limits, and the chamber denominator. The second substitutes a constructor for the A1 theorem, changes its Python source, and changes its expected proposition. Each substitution must fail the corresponding check.
 
 ## Answerable Care
 
-In the worked case, an office owes 100 units. Its payer has grounds to approve a verified instruction. A Commonwealth revocation stops approval immediately. A new objection blocks that route. A separately verified alternative can proceed with its own grounds and mandate, while the independent reviewer still owns the objection. After the person declines contact, the payer still owes verification. A second example holds a successful inspection of the repaired route directory fixed and varies the receiving record. The payment can still be outstanding.
+In the worked case, an office owes 100 units. Its payer has grounds to approve a verified instruction. A Commonwealth revocation stops approval immediately. A new objection blocks that route. A separately verified alternative can proceed with its own grounds and mandate, while the independent reviewer still owns the objection. When several routes qualify, the case file supplies the candidate list. A comparison in Lean repeats the decision with the alternate field omitted and with the primary route swapped. Both still require a recorded selection. A further comparison rejects a choice made before one route was confirmed and accepts a fresh choice citing the evidence at tick 3. After the person declines contact, the payer still owes verification. A second example holds a successful inspection of the repaired route directory fixed and varies the receiving record. The payment can still be outstanding.
 
 The [integration module](answerable-care/CommonwealthCare.lean) imports both projects. Its general proof shows that every payment eligible under Care already meets A1’s shared case and time checks. The combined decision introduces precisely one additional veto, the Commonwealth’s live revocation flag. Care supplies the holder, exact proposal, payment instruction, evidence, and reasons. The common scope is a case ID in this model. The Python A1 experiment uses a digest of its own operation. The examples model an approval decision and the work still owed. Actual payment, receipt, and the person’s experience each require their own evidence.
 
@@ -52,13 +53,14 @@ To check the integration from the repository root with Lean 4.19.0, run:
 ```sh
 cd formal/answerable-care
 lake build
+python ../proof_mutation_check.py
 ```
 
-Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.3.0](https://github.com/LadyElinor/AcccountableCare/tree/a382306947eeada4eb78f86c1ecf67cb8d8d25ec) on the first build. Its pinned sources include the [Care Under Pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/a382306947eeada4eb78f86c1ecf67cb8d8d25ec/audit/Care_Under_Pressure.md).
+The proof regression runs in a disposable copy. It verifies that ordinary builds reject an unfinished bridge proof and an admitted dependency. Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.4.0](https://github.com/LadyElinor/AcccountableCare/tree/4c145ff13433813922538c00e52ac037e5969d9c) on the first build. Its pinned sources include the [Care Under Pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/4c145ff13433813922538c00e52ac037e5969d9c/audit/Care_Under_Pressure.md).
 
 ## Verification record
 
-All 39 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit linked 22 rules against an index of 366 Python declarations and 231 document headings in 80 Python files and 51 documents. The 552 Python unit tests passed locally.
+All 42 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit checked 23 claim-to-theorem mappings against an index of 368 Python declarations and 231 document headings in 80 Python files and 51 documents. The 554 Python unit tests passed locally.
 
 | Compared with the Python implementation | Checks |
 | --- | ---: |
@@ -68,9 +70,9 @@ All 39 public named theorems in the core Commonwealth modules checked with Lean 
 | Arithmetic edge cases / D1 development fixtures | 32 / 12 |
 | Chamber tallies / notice / active mandate | 192 / 24 / 32 |
 | Financial totals / commitments / repair / reviewer eligibility | 10 / 432 / 72 / 24 |
-| Commitment disclosure timing and advance-notice flag | 177 |
+| Commitment disclosure timing and advance-notice flag | 197 |
 | Neighbor timing episodes | 1,008 |
-| **Total** | **2,333** |
+| **Total** | **2,353** |
 
 The workshop runs include the five-tick demonstration, all 15 scripted comparisons and targeted boundary sequences. The 1,008 N1 episodes cover the complete published fixture grid. Other families use selected inputs. The five deliberate rule changes were all detected. The ordinary Python suite includes expected refusals for privileged opt-in facilities.
 

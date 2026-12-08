@@ -12,32 +12,61 @@ failure and opportunity costs. All fixtures are authored, fictional and exposed.
 
 ## Commitments without inferred motives
 
-Use `from commonwealth.commitments import review` for current reports. Call
-`review(commitment, action, as_of=...)` to compare curated structured records.
-The returned `disclosure_timing` describes the order of a reported, explained
-change to the same actor’s commitment on the same topic.
+For current reports use `review(commitment, action, as_of=..., notice=...)` from
+`commonwealth.commitments`. Action classification also works without a notice.
+Timing credit requires a recorded departure from a specific, applicable promise.
+An office can depart before the deadline. An unimplemented proposal leaves timing
+unestablished.
 
-| Timing | Meaning |
+A notice identifies its own source, the issuance tick, the tick when the exact
+explanation and coverage were filed, the promise versions it addressed, and the
+intended change. The action carries a `change_revision` identifier that can be
+assigned when the change is planned. Its actor, topic, actual change token and
+revision must all match the notice. The promise carries its own stable per-clause
+`promise_revision`. A document can record several clauses with identical visible
+terms, each with a distinct revision identifier. Missing clause or action
+revision leaves timing unestablished. `commitment_reference` hashes the
+promise revision, source locator, actor,
+topic, expected action token, commitment date and deadline. Its result remains
+stable as a curator assesses specificity or observes whether the condition was
+met. Assign a fresh revision when the terms or the underlying condition changes.
+
+```python
+from commonwealth.commitments import commitment_reference, review
+
+hours = dict(actor="office", topic="clinic", expected="keep-evening-hours",
+             made_at=2, due=5, source="council-minutes", promise_revision="clause-6-v1",
+             specific=True, condition="met")
+walk_in = dict(hours, expected="keep-walk-in-service", promise_revision="clause-7-v1")
+action = dict(actor="office", topic="clinic", actual="close-clinic", status="performed",
+              at=5, source="closure-event-7", change_revision="closure-plan-v2")
+notice = dict(source="bulletin-4", issued_at=4, filed_at=4, explanation="Evening hours will end.",
+              change=dict(actor="office", topic="clinic", actual="close-clinic", revision="closure-plan-v2"),
+              commitments=[commitment_reference(hours)])
+assert review(hours, action, notice=notice, as_of=5)["disclosure_timing"] == "before-action"
+assert review(walk_in, action, notice=notice, as_of=5)["disclosure_timing"] == "not-established"
+```
+
+If the original bulletin explicitly covered both promises, its `commitments`
+list can include both references. A dated assertion on the action alone earns
+no notice credit. The cited notice supplies its own explanation and scope.
+The curator is responsible for faithfully encoding and authenticating the cited
+contents. A hash identifies terms. Delivery to a person and their opportunity
+to respond need separate evidence.
+
+| Timing | Evidence in the supplied record |
 | --- | --- |
-| `before-action` | The notice has an earlier tick than the action. |
-| `same-tick-order-unknown` | The timestamps coincide. Either event could have come first. |
-| `after-action` | The notice has a later tick than the action. |
-| `not-established` | An attributable explained departure or the necessary dated records are missing at the review cutoff. |
+| `before-action` | The exact notice was issued and filed before the action. |
+| `same-tick-order-unknown` | Issuance, filing and action share a tick. |
+| `after-action` | Issuance follows the action and filing is observable by the cutoff. |
+| `not-established` | Coverage, evidence or timing is insufficient. This includes a notice claiming earlier issuance whose first filing is at or after the action. |
 
-A timing finding requires a specific commitment, a met condition, and a recorded action that departs from it. A proposal alone leaves timing unestablished. A documented departure can qualify before the commitment deadline.
-
-Both events must fall between the commitment date and the review cutoff,
-inclusive. Only `before-action` sets `change_disclosed_before_action` to true.
-Receipt by an affected person and time available to respond need separate evidence.
-For historical I1 reproduction, `commonwealth.integrity_v1.claims.review`
-retains its original inclusive timing rule, which counts tied timestamps as advance disclosure.
-
-The commitment carries actor, topic, an exact expected action token, specificity,
-condition status, time, deadline and source reference. The action carries actor,
-topic, an actual action token, procedural status, time, source, notice time and
-explanation. Tokens describe what was actually done (for example, `veto-bill`),
-not text appearing inside a proposed bill. Extraction and authentication are
-outside this helper; a bad human encoding can produce a bad assessment.
+Issuance must follow or coincide with the commitment date. Filing must follow or
+coincide with issuance and fall on or before the review cutoff. Only
+`before-action` sets `change_disclosed_before_action` to true. A timing finding
+includes the notice source in the report. The historical I1 reviewer at
+`commonwealth.integrity_v1.claims.review` still reads the original action
+schema, including `notice_at` and `explanation`, for faithful replay.
 
 It distinguishes fulfilled, fulfilled late, unmet in the supplied record,
 pending with divergence, proposal only, insufficient specificity, unmet/unknown

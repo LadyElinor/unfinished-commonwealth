@@ -303,7 +303,7 @@ def institutions(checks):
 def review_checks(checks):
     from copy import deepcopy
     from commonwealth.discernment_v1.source_records import sum_comparable
-    from commonwealth.commitments import review as classify
+    from commonwealth.commitments import commitment_reference, review as classify
     from commonwealth.remediation_v1.review import review as repair_review
     from commonwealth.review_v1.engine import eligible
     from commonwealth.measurement_v1 import neighbor
@@ -344,19 +344,40 @@ def review_checks(checks):
     timing_tags = {"before-action": "beforeAction", "same-tick-order-unknown": "sameTick",
                    "after-action": "afterAction", "not-established": "notEstablished"}
     commitment = dict(actor="office", topic="limit", expected="retain", specific=True,
-                      condition="met", made_at=2, due=5, source="fixture")
-    def check_timing(notice, asof, attributable, agrees, explained, specific=True, condition="met", proposed=False):
+                      condition="met", made_at=2, due=5, source="fixture", promise_revision="c1-v1")
+    def change_expr(change):
+        return "⟨" + ", ".join(json.dumps(change[k]) for k in ("actor", "topic", "actual", "revision")) + "⟩"
+
+    def compare_notice(promise, action, notice, asof):
+        result = classify(promise, action, as_of=asof, notice=notice)
+        attributable = (promise["actor"], promise["topic"]) == (action["actor"], action["topic"])
+        record = (f"⟨{promise['made_at']},{promise['due']},{action['at']},{asof},{boolean(attributable)},"
+                  f"{boolean(promise['specific'])},{boolean(action['status'] == 'proposed')},"
+                  f"{boolean(promise['expected'] == action['actual'])},.{promise['condition']}⟩")
+        change = None
+        if "change_revision" in action:
+            change = change_expr(dict(action, revision=action["change_revision"]))
+        ref = json.dumps(commitment_reference(promise)) if "promise_revision" in promise else None
+        subject = f"⟨{option(ref)}, {option(change)}⟩"
+        evidence = None
+        if notice is not None:
+            evidence = (f"⟨{strings(notice['commitments'])},{change_expr(notice['change'])},"
+                        f"{notice['issued_at']},{notice['filed_at']},{boolean(bool(notice['explanation'].strip()))}⟩")
+        timing = f"Commitment.disclosureTiming {record} {subject} {option(evidence)}"
+        checks.assert_eq("disclosure", f"(let t := {timing}; (t, t == .beforeAction)) = "
+                         f"(.{timing_tags[result['disclosure_timing']]}, "
+                         f"{boolean(result['change_disclosed_before_action'])})")
+
+    change = dict(actor="office", topic="limit", actual="change", revision="plan-v1")
+
+    def check_timing(tick, asof, attributable, agrees, explained, specific=True, condition="met", proposed=False):
         promise = dict(commitment, specific=specific, condition=condition)
         action = dict(actor="office" if attributable else "other", topic="limit", at=5,
                       actual="retain" if agrees else "change", status="proposed" if proposed else "performed",
-                      source="fixture", notice_at=notice, explanation="Reason." if explained else "")
-        report = classify(promise, action, as_of=asof)
-        record = (f"⟨2,5,5,{asof},{boolean(attributable)},{boolean(specific)},"
-                  f"{boolean(proposed)},{boolean(agrees)},.{condition}⟩")
-        timing = f"Commitment.disclosureTiming {record} {option(notice)} {boolean(explained)}"
-        checks.assert_eq("disclosure", f"(let t := {timing}; (t, t == .beforeAction)) = "
-                         f"(.{timing_tags[report['disclosure_timing']]}, "
-                         f"{boolean(report['change_disclosed_before_action'])})")
+                      source="fixture", notice_at=tick, explanation="", change_revision="plan-v1")
+        notice = None if tick is None else dict(issued_at=tick, filed_at=tick, source="notice-v1",
+                      explanation="Reason." if explained else "", change=change, commitments=[commitment_reference(promise)])
+        compare_notice(promise, action, notice, asof)
 
     for dates in itertools.product((None, 1, 2, 4, 5, 6), (4, 5, 7)):
         for evidence in itertools.product((False, True), repeat=3):
@@ -367,6 +388,23 @@ def review_checks(checks):
             continue  # Already covered above.
         for notice in (4, 5, 6):
             check_timing(notice, 7, True, False, True, specific, condition, proposed)
+
+    other = dict(commitment, expected="retain-other-service", promise_revision="c2-v1")
+    action = dict(actor="office", topic="limit", actual="change", status="performed", at=5, source="record",
+                  notice_at=4, explanation="Old summary", change_revision="plan-v1")
+    notice = dict(issued_at=4, filed_at=4, source="notice-v1", explanation="Reason.", change=change,
+                  commitments=[commitment_reference(commitment)])
+    for c in (commitment, other):
+        for refs in ([], notice["commitments"], [commitment_reference(commitment), commitment_reference(other)]):
+            compare_notice(c, action, dict(notice, commitments=refs), 7)
+    compare_notice(dict(commitment, promise_revision="other-clause-v1"), action, notice, 7)
+    compare_notice({k: v for k, v in commitment.items() if k != "promise_revision"}, action, notice, 7)
+    compare_notice(commitment, action, None, 7)
+    compare_notice(commitment, {k: v for k, v in action.items() if k != "change_revision"}, notice, 7)
+    for field in change:
+        compare_notice(commitment, action, dict(notice, change={**change, field: "different"}), 7)
+    for issued, filed, cutoff in ((4, 5, 7), (4, 6, 7), (5, 6, 7), (3, 4, 7), (6, 7, 7), (4, 6, 5)):
+        compare_notice(commitment, action, dict(notice, issued_at=issued, filed_at=filed), cutoff)
 
     packet = json.loads((HERE.parent / "examples/remediation-v1-packet.json").read_text())
     statuses = {"failed-independent-check": "failedIndependent", "adverse-observation-needs-review": "adverse",
