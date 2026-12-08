@@ -60,6 +60,27 @@ def classify (r : Record) : Status :=
   else if r.agrees then (if r.acted ≤ r.due then .fulfilled else .fulfilledLate)
   else if r.asOf < r.due then .diverging else .unmet
 
+inductive NoticeTiming where
+  | beforeAction | sameTick | afterAction | notEstablished
+  deriving Repr, DecidableEq
+
+/-- Explained, attributable departures require both dated records by the review cutoff. -/
+def disclosureTiming (r : Record) (notice : Option Nat) (explained : Bool) : NoticeTiming :=
+  match notice with
+  | none => .notEstablished
+  | some n =>
+    if r.attributable && !r.agrees && explained && r.made ≤ n && n ≤ r.asOf &&
+        r.made ≤ r.acted && r.acted ≤ r.asOf then
+      if n < r.acted then .beforeAction else if n = r.acted then .sameTick else .afterAction
+    else .notEstablished
+
+theorem advance_disclosure_requires_earlier_notice (r : Record) (n : Nat) (explained : Bool)
+    (h : disclosureTiming r (some n) explained = .beforeAction) : n < r.acted := by
+  by_cases prior : n < r.acted
+  · exact prior
+  · by_cases tie : n = r.acted
+    all_goals simp [disclosureTiming, prior, tie] at h <;> split at h <;> contradiction
+
 theorem proposal_cannot_fulfil (r : Record) (h : r.proposal = true) :
     classify r ≠ .fulfilled ∧ classify r ≠ .fulfilledLate := by
   simp [classify, h]; split <;> simp_all <;> repeat' first | split | decide

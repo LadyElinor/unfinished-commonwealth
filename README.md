@@ -219,7 +219,9 @@ commitment/action review and tests declared issuer quarantine, shared evidence
 dependencies and trust overreach in 112 exposed runs. Its [source audit](docs/INTEGRITY_SOURCE_REVIEW.md)
 separates political criticism from demonstrated discrepancies. The
 [results](docs/INTEGRITY_V1_RESULTS.md) retain undetected compromise, legitimate
-requests blocked by quarantine and deadline misses.
+requests blocked by quarantine and deadline misses. For new commitment reviews
+use `commonwealth.commitments.review`, which records same-tick disclosure as
+having unknown order. See the [timing rules](docs/INTEGRITY_V1.md#commitments-without-inferred-motives).
 
 ```bash
 python -m commonwealth.integrity_v1 run .local/integrity-v1

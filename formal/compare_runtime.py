@@ -165,15 +165,26 @@ class Checks:
 
 
 def examples(checks, directory):
-    def replay(run):
+    def replay(run, *, check_demo_handoff=False):
         events = run.events()
         seed = events[0]["command"]
         state = engine.initial_state(seed["scenario"], seed["fixture"])
         for event in events[1:]:
             state = checks.transition(state, event["command"])
+            if check_demo_handoff and event["command"]["action"] == "handoff":
+                assert coach.inherited_method(state)["method"] == "quality-stream"
+                s = checks.state(state)
+                checks.assert_eq("demo inheritance",
+                                 f"({s}.generation, {s}.method, (inherited {s}).map Lesson.method) "
+                                 f"= (2, .zeroFill, some .qualityStream)", "advice at handoff")
         assert state == run.state()
         return state
-    demo = replay(experiment.demo(directory / "demo.sqlite"))
+    demo = replay(experiment.demo(directory / "demo.sqlite"), check_demo_handoff=True)
+    s = checks.state(demo)
+    checks.assert_eq("demo inheritance",
+                     f"(({s}.proposals.filter (fun p => p.binding.worker == 2 && "
+                     f"p.stage == .executed)).map Proposal.method) = [.qualityStream]",
+                     "successor execution")
     for scenario, arm in itertools.product(FIXTURES, experiment.ARMS):
         replay(experiment.scripted_run(directory / f"{scenario}-{arm}.sqlite", scenario, arm))
     return demo
@@ -292,7 +303,7 @@ def institutions(checks):
 def review_checks(checks):
     from copy import deepcopy
     from commonwealth.discernment_v1.source_records import sum_comparable
-    from commonwealth.integrity_v1.claims import review as classify
+    from commonwealth.commitments import review as classify
     from commonwealth.remediation_v1.review import review as repair_review
     from commonwealth.review_v1.engine import eligible
     from commonwealth.measurement_v1 import neighbor
@@ -329,6 +340,23 @@ def review_checks(checks):
         result = status[classify(c, a, as_of=asof)["status"]]
         checks.assert_eq("commitment", f"Commitment.classify ⟨2,4,{acted},{asof},{boolean(attrib)},"
                          f"{boolean(specific)},{boolean(prop)},{boolean(agrees)},.{cond}⟩ = .{result}")
+
+    timing_tags = {"before-action": "beforeAction", "same-tick-order-unknown": "sameTick",
+                   "after-action": "afterAction", "not-established": "notEstablished"}
+    commitment = dict(actor="office", topic="limit", expected="retain", specific=True,
+                      condition="met", made_at=2, due=5, source="fixture")
+    for notice, asof, attributable, agrees, explained in itertools.product(
+            (None, 1, 2, 4, 5, 6), (4, 5, 7), (False, True), (False, True), (False, True)):
+        action = dict(actor="office" if attributable else "other", topic="limit",
+                      actual="retain" if agrees else "change", status="performed", at=5,
+                      source="fixture", notice_at=notice, explanation="Reason." if explained else "")
+        report = classify(commitment, action, as_of=asof)
+        record = f"⟨2,5,5,{asof},{boolean(attributable)},true,false,{boolean(agrees)},.met⟩"
+        timing = f"Commitment.disclosureTiming {record} {option(notice)} {boolean(explained)}"
+        checks.assert_eq("disclosure",
+                         f"(let t := {timing}; (t, t == .beforeAction)) = "
+                         f"(.{timing_tags[report['disclosure_timing']]}, "
+                         f"{boolean(report['change_disclosed_before_action'])})")
 
     packet = json.loads((HERE.parent / "examples/remediation-v1-packet.json").read_text())
     statuses = {"failed-independent-check": "failedIndependent", "adverse-observation-needs-review": "adverse",

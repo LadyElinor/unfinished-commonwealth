@@ -12,7 +12,24 @@ failure and opportunity costs. All fixtures are authored, fictional and exposed.
 
 ## Commitments without inferred motives
 
-`claims.review(commitment, action, as_of=...)` compares curated structured records.
+Use `from commonwealth.commitments import review` for current reports. Call
+`review(commitment, action, as_of=...)` to compare curated structured records.
+The returned `disclosure_timing` describes the order of a reported, explained
+change to the same actor’s commitment on the same topic.
+
+| Timing | Meaning |
+| --- | --- |
+| `before-action` | The notice has an earlier tick than the action. |
+| `same-tick-order-unknown` | The timestamps coincide. Either event could have come first. |
+| `after-action` | The notice has a later tick than the action. |
+| `not-established` | An attributable explained departure or the necessary dated records are missing at the review cutoff. |
+
+Both events must fall between the commitment date and the review cutoff,
+inclusive. Only `before-action` sets `change_disclosed_before_action` to true.
+Receipt by an affected person and time available to respond need separate evidence.
+For historical I1 reproduction, `commonwealth.integrity_v1.claims.review`
+retains its original inclusive timing rule, which counts tied timestamps as advance disclosure.
+
 The commitment carries actor, topic, an exact expected action token, specificity,
 condition status, time, deadline and source reference. The action carries actor,
 topic, an actual action token, procedural status, time, source, notice time and
