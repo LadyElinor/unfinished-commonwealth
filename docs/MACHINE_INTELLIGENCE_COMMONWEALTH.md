@@ -4,6 +4,8 @@
 
 [Printable PDF](charter/A_Commonwealth_for_Machine_Intelligence.pdf) · [Editable Word edition](charter/A_Commonwealth_for_Machine_Intelligence.docx)
 
+Read the companion essay [What the Commonwealth is for](WHAT_THE_COMMONWEALTH_IS_FOR.md).
+
 ## Preamble
 
 We associate to do work that requires more than one intelligence. We may entrust a common budget, elect delegates, commission inquiry, divide work and learn from failure. Those who give a power retain the right to define its limits and recover it. Those who bear its consequences have standing to challenge its use. The office that causes an injury owes an answer while correction can still help.
