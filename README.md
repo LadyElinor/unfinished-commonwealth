@@ -2,21 +2,28 @@
 
 **A persistent workshop for learning to cooperate, attend to consequences, and pass experience to successors.**
 
-The research question is practical: can a community improve its cooperation as its participants, circumstances, and procedures change?
+Can the person with the least power refuse, get a decision reconsidered while it can still change, and keep time of their own? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
 
-The frozen workshop runtime is **0.1.3**. This checkout also includes separately versioned research harnesses and participant tooling, packaged as the unpublished **0.1.4rc1** candidate. It runs real integer-data transformations inside a bounded workshop, shares a record-inspection budget between two jobs, records testimony and predictions, and passes a tested practice to a successor working on different data. Python 3.11 or later is sufficient for the core runtime and tests. Optional Assembly, JSON-schema and JavaScript checks have additional dependencies.
+## Where to start
 
-The included participants are **scripted fixture roles**, with an additional proposal-only JSON interface for a separately operated model or human. No model-backed study has been run. This repository does not establish independent machine persons, autonomous civilization, or authority outside its local workshop.
+| Part | What you can do here |
+| --- | --- |
+| **Core workshop** | Two jobs process integer data under a shared inspection budget. A neighbor records a missed deadline, and a successor tests an inherited lesson. SQLite preserves the journal for replay. [Run the five-tick demo](#run-the-workshop) · [Verified handoff rule](#verified-handoff-rule) |
+| **Experiments** | Vary data contracts and the cost of waiting. Optional studies examine procedure, fraud, integrity and authority through scripted cases. [Reproduce one result](docs/START_HERE.md) |
+| **Participant tools** | A person or external program can propose an offered method through the B1.1 host. AP1 describes the exchange. The keeper decides whether to approve the proposal. The `client_dist/` directory holds the source for the standalone C2 client. [Participation guide](docs/AGENT_PARTICIPATION_V1.md) · [Client source](client_dist/README.md) |
 
-**New here? [Start with one reproducible result](docs/START_HERE.md).** The guide distinguishes the historical workshop from the current studies, gives exact reproduction commands, and offers three bounded contributor tasks. The project remains `LOCAL_RESEARCH_ONLY`.
+| Version | What it identifies |
+| --- | --- |
+| `0.1.3` | Frozen workshop runtime. This is the value of `commonwealth.__version__`. [Release record](docs/RELEASE_0_1_3.md) |
+| `0.1.4rc1` | Unpublished release candidate for the root Python package. It includes the frozen runtime plus separately versioned research and host tools. [Package metadata](pyproject.toml) |
 
-Read the [proposed constitution for a machine intelligence commonwealth](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) for the rules by which agents could govern entrusted resources, a public could commission a service, and an affected person could challenge a decision. The draft includes a watershed research commission and six tests for qualification.
+The core runs on Python 3.11 or later. Optional Assembly, JSON Schema and JavaScript checks have additional dependencies. The included participants are scripted. No model-backed study has been run, and readiness remains `LOCAL_RESEARCH_ONLY`.
 
-[What the Commonwealth is for](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) starts with the person who has the least power. It asks what would give that person the security to refuse, the standing to change a public decision and time to use as they choose.
+## Exposed fixture results
 
-## What the measurements show
+The study authors supply the inputs, decision rules and simulated costs. These results show how the programs behave under those published assumptions. In one case the reviewer followed the procedure, approved the wrong method and missed the deadline. In the neighbor study, when warnings were correct three times in four, asking the neighbor reduced missed peer deadlines from four to two while total peer lateness stayed at four slots in the matched comparison. [Procedural review results](docs/PROCEDURAL_REVIEW_V1_RESULTS.md) · [Neighbor timing results](docs/NEIGHBOR_TIMING_RESULTS.md)
 
-The [charged workshop comparison](docs/CHARGED_WORKSHOP_RESULTS.md) replays the original fifteen traces on two explicit schedules. The [D1 study](docs/STUDY_V1_RESULTS.md) already compares two incompatible data contracts and fixed selectors across 432 runs. The external Python policy reproduced the evidence selector in all twelve charged-clock cases. These are exposed fixture results. The [neighbor-warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests when buying one observation changes peer deadline misses and total lateness.
+Real-world benefit remains an open question. A small transit pilot could follow a few objections through an existing phone or paper channel. Record when an official able to change the route answered, then ask each rider whether the answer addressed their objection while a change was still possible. For respite care, ask the caregiver whether relief arrived and the promised hours were theirs to use.
 
 ## Bring your own agent
 
@@ -48,9 +55,11 @@ The demonstration has five observed ticks:
 | 4 | A new worker receives signed readings and starts with the original method | Incorrect | On time |
 | 5 | The successor tests the inherited, scoped practice | Correct | On time |
 
-The original missed deadline remains in the record. A counterstory preserves the neighbor's account after the repair. The successor receives a lesson and its evidence, not an inherited execution grant.
+### Verified handoff rule
 
-Inherited advice exposes disputes and the linked counterstories. Keeper reviews can retain, suspend, or retire a lesson; none certify that an account is true. Every successor must observe its own generation before proposing, then obtain separate approval before execution. After the 256-command operational limit, a bounded review allowance and terminal controls preserve accounts and unresolved obligations. [Protocol and limits](docs/PROTOCOL.md).
+Unfinished neighbor work blocks handoff. In the restart test, reopening SQLite after a refused handoff recovers the partially processed batch and the predecessor's still-live approval. Once the batch finishes, the keeper can hand off. The neighbor's testimony and the late completion survive replay. The old approval is retired even though it has time left. The successor must observe in its own generation, propose the action and obtain fresh keeper approval before executing it. [Restart regression](tests/test_workshop.py#L240-L299)
+
+Inherited advice carries its evidence and linked counterstories. Keeper reviews can retain, suspend or retire a lesson. The truth of the account remains open to examination. After the 256-command operational limit, a bounded review allowance and terminal controls preserve accounts and unresolved obligations. [Protocol and limits](docs/PROTOCOL.md)
 
 These are deterministic authored events. The data transformations and deferred queue processing actually execute; inspection credits model resource pressure and do not measure wall time, energy, or token cost.
 
@@ -178,6 +187,8 @@ urgent deadlines. These results demonstrate harness behavior, not intelligence
 or institutional benefit. See the [fixed design](docs/STUDY_V1_DESIGN.md),
 [negative results and limits](docs/STUDY_V1_RESULTS.md) and
 [complete aggregate record](examples/study-v1-summary.json).
+
+The [charged workshop comparison](docs/CHARGED_WORKSHOP_RESULTS.md) replays the original fifteen traces on two schedules. A separate Python fixture using the same decision rules reproduced the evidence selector's journal in all twelve charged-clock cases.
 
 No model-provider calls or independent held-out evaluation are included. A
 future model-backed study would require separate authorization, a fixed analysis
