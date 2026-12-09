@@ -6,6 +6,14 @@ For the implemented components, reproduction commands and bounded contribution t
 
 The [fixed-trace timing comparison](docs/CHARGED_WORKSHOP_RESULTS.md) and the D1 external policy control now run alongside the historical evaluations. The [N1 warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests paid, fallible consultation against unconditional reservation, a coin and a matched instrument. A communal benefit beyond a fixed policy with equivalent information and independently held-out cases remain open gates.
 
+## Decision authority and continuing obligations: proposed procedure
+
+The [procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) and [participant worksheet](examples/decision-review-worksheet.md) assign judgment, finite review, emergency authority and continuing duties under the proposed constitution. They add no runtime authority or new evaluation result. The next work should begin with one bounded service and an identified adopting institution.
+
+Before any operational implementation, specify who assesses evidence, chooses the policy, authorizes the case, reviews rights and owns the remaining obligation. Adopt a review deadline tied to the person's opportunity for relief. For a serious-risk claim, record the causal pathway, unresolved premise, alternatives, protective burden and authority for a time-limited response. For an AI-assisted service, identify the actual external permission boundary, action limits, suspension triggers, funded fallback and independent restoration authority.
+
+Evidence for advancement must include a challenge that reaches an empowered independent reviewer in time, an observed denial at the selected permission boundary, continuity during intervention, and an outstanding obligation that survives an otherwise justified decision and a change of custodian. Include delay, false holds, unflagged failures and the cost of review. Authored examples can test a harness; real benefit requires evidence from the affected participants. Preserve prior schemas, fixtures, replay rules and `LOCAL_RESEARCH_ONLY` until the separate gates for a new claim are met.
+
 ## O1 operational prerequisites: production still blocked
 
 [Operational candidate](docs/PRODUCTION_READINESS.md) adds strict local

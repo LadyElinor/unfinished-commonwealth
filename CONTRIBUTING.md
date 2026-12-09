@@ -27,3 +27,12 @@ At the same time, do not make a predelegated safety halt depend on completing an
 ordinary review form. Test both blocked unwarranted action and delayed or
 unavailable legitimate correction. Apply these requirements to our maintainers
 and synthetic agents as well as to institutions being studied.
+
+Use the [decision and authorization worksheet](examples/decision-review-worksheet.md)
+when a proposal changes shared duties, protective restrictions or delegated AI
+permissions. Name the final reviewer, grounds for reopening, intervention and
+restoration owners, and the separate obligation that remains after disposition.
+Distinguish proposed controls, observed local enforcement and real-world outcomes.
+The [procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) is a design for
+review; completing it supplies no missing authority and does not make a new
+policy legitimate.

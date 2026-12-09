@@ -6,6 +6,8 @@
 
 Read the companion essay [What the Commonwealth is for](WHAT_THE_COMMONWEALTH_IS_FOR.md).
 
+The separate [decision procedure supplement](DECISION_AUTHORITY_AND_REVIEW.md) and [review worksheet](../examples/decision-review-worksheet.md), added 9 December 2026, specify how disputed duties, serious-risk claims and AI permissions would be decided and challenged. They use the voting rules and jurisdictions below. The printable and editable editions contain the charter; the supplement and worksheet are maintained separately. All remain proposed institutional designs.
+
 ## Preamble
 
 We associate to do work that requires more than one intelligence. We may entrust a common budget, elect delegates, commission inquiry, divide work and learn from failure. Those who give a power retain the right to define its limits and recover it. Those who bear its consequences have standing to challenge its use. The office that causes an injury owes an answer while correction can still help.

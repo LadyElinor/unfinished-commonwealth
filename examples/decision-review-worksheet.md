@@ -1,0 +1,98 @@
+# Decision, review and continuing-obligation worksheet
+
+**Status: proposed review aid. Completing or signing this document grants no authority, creates no credential and certifies no outcome.** Use the [procedure supplement](../docs/DECISION_AUTHORITY_AND_REVIEW.md). Keep secrets, private testimony and identifying case data out of committed examples.
+
+Fill this for one proposed change. Record `unknown`, `unassigned` or `not observed` explicitly; do not turn an empty field into approval. The existing issuer must supply any actual mandate. A preauthorized urgent stop does not wait for this form.
+
+## 1. The decision and its source of authority
+
+- Case reference and record date:
+- Proposed change, exact revision and current disposition (proposed / pending / granted / refused / stayed / expired):
+- Jurisdiction (association / public / neither established):
+- Mandate source, issuer, scope and expiry:
+- Existing rule or new policy? Applicable voting or delegated-decision rule:
+- People affected, including people outside the commissioning institution:
+- Who can contest the framing or submit contrary evidence? Accessible channels and support:
+- Last date a correction would still help, and basis for that date:
+- Rights, promises and common duties relevant to the choice:
+- Requested resource, capacity actually available and feasible alternatives:
+- Priority or tie rule, who adopted it, and who bears each burden:
+
+## 2. Assign the judgments and the stopping point
+
+| Responsibility | Named office or custodian | Source and limit of its power | Capacity and independence evidence |
+| --- | --- | --- | --- |
+| Evidence assessment, including contrary findings | unassigned | unknown | not observed |
+| Policy choice or delegated discretion | unassigned | unknown | not observed |
+| Exact case authorization | unassigned | unknown | not observed |
+| Execution of a granted act | unassigned | unknown | not observed |
+| Individual review and interim relief | unassigned | unknown | not observed |
+| Final administrative disposition and judicial route | unassigned | unknown | not observed |
+| Emergency stop and service continuity | unassigned | unknown | not observed |
+| Renewal, restoration or expanded permission | unassigned | unknown | not observed |
+| Continuing obligation and successor acceptance | unassigned | unknown | not observed |
+
+- Ordinary sequence and deadlines:
+- When does the decision take effect? Who may stay it?
+- What can the final reviewer change, and what route changes the governing policy?
+- Grounds for reopening (material evidence, changed circumstances, rights challenge):
+- Emergency trigger, authorized temporary scope, notice, independent review and expiry:
+- Resources for review, interim help and continuity; what happens if capacity is unavailable:
+
+## 3. Evidence and a specific pathway to harm
+
+| Claim or step in the pathway | Dated source or observation | Status: observed / established mechanism / extrapolated / unresolved | Contrary evidence, dependency and missing condition |
+| --- | --- | --- | --- |
+| Describe the claim without promoting an interpretation into a fact | unknown | unresolved | unknown |
+
+- Harm and exposed people or systems:
+- Conditions required for the sequence to proceed:
+- Time and means remaining to detect or interrupt it:
+- Unresolved proposition most likely to change this decision:
+- Evidence that would resolve it, responsible investigator and review date:
+- Proposed protective response, its relation to the pathway, and narrower alternatives:
+- Burdens of acting, delaying and restricting; whose account is missing:
+- Assessor's conclusion and dissent:
+- Authorizing office's decision under the governing standard, reasons, scope and expiry:
+- Evidence and authority required for release or renewal of a restriction:
+
+## 4. Additional fields for an AI-assisted service
+
+- System/version, environment, population, task and stage (evaluation / observation / limited assistance / proposed expansion):
+- Permitted data, tools and acts:
+- Acts reserved to people or excluded from this grant:
+- External permission boundary and evidence of its enforcement in this environment:
+- Independent evaluation, comparison service, assumptions and limits:
+- Acceptance and intervention thresholds, adopted by whom and why:
+- Reviewer access to original evidence, time and authority to reject a recommendation:
+- Monitoring owner, funded fallback and tested continuity evidence:
+- Conditions requiring reassessment after model, tool, data or permission change:
+
+| Observable trigger | Response and deadline | Who can invoke it? | What service continues? | Who may restore the permission, on what evidence? |
+| --- | --- | --- | --- | --- |
+| Consequential action outside the grant | unassigned | unassigned | unknown | unassigned |
+| Confirmed harmful failure | unassigned | unassigned | unknown | unassigned |
+| Material system or permission change | unassigned | unassigned | unknown | unassigned |
+| Monitoring or fallback unavailable | unassigned | unassigned | unknown | unassigned |
+| Authorization expires | unassigned | unassigned | unknown | unassigned |
+
+These fields describe a proposed authorization. State separately which controls already execute, which were observed in a local test, and which remain unimplemented. A passing test does not supply public authority or establish that a permitted decision is justified.
+
+## 5. Return to the person and keep the remaining obligation
+
+- Decision disposition and final reviewer:
+- Effect status (confirmed / confirmed no effect / unknown), with receiving-side evidence:
+- What the affected person reports, preserved separately from the office's interpretation:
+- Loss, unmet need, delay or burden remaining even if the decision was justified:
+- Available interim help and its separate authority/resources:
+
+| Continuing obligation | Owner and authority | Due/review date | Evidence required to close it | Current status | Accepted successor, if any |
+| --- | --- | --- | --- | --- | --- |
+| Describe the obligation independently of the case's administrative status | unassigned | unknown | unknown | open | none recorded |
+
+- Who receives notice if the finding changes?
+- Which dependent decisions need reconsideration?
+- What evidence could show the remedy did not work?
+- Who bears the cost of further review or repair?
+
+An accepted successor inherits the original deadline and unresolved work. A refusal, lawful allocation, closed appeal, settled payment or retired model does not by itself close a different outstanding obligation.
