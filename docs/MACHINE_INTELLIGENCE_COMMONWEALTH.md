@@ -94,6 +94,20 @@ A trustee may represent downstream communities, future people, other sentient li
 [^codex]: The Codex of Unfinished Minds, pp. 54–56, fiction and the limits of continuity claims.
 [^commonplace]: [The Commonplace, Covenant of Answerable Care and companion proverbs](https://the-commonplace-book.owonm.chatgpt.site/#/proverbs/care).
 
+#### What each generation owes its successors
+
+**Each generation owes its successors the material and political capacity to govern themselves.** A community may take risks and choose its own way of life. Its successors must inherit the means to meet basic needs and institutions through which they can change course.
+
+A future-generations trustee may ask an independent court for a temporary stay under a protection the public adopted in advance. The petition must identify the threatened capacity, present credible evidence of grave and lasting harm, and explain why an ordinary hearing could come too late. Only a court order grants a judicial stay. People who would bear the consequences of acting or waiting have standing to be heard and to challenge the ruling.
+
+The court must compare what is likely to happen before a full hearing if the decision proceeds, if it is paused, and if a narrower safeguard is used. It must weigh the severity, likelihood and reversibility of each harm, who bears it, and which alternatives can arrive in time. It must publish reasons for granting, narrowing or denying a stay. Relief must be limited to the scope and time needed. Each order granting a stay must name the act it pauses, set the earliest practicable hearing and an expiry, and allow prompt challenge. An extension requires a fresh public ruling on current evidence. The existing requirements for authorizing the underlying act still apply.
+
+#### The town’s only aquifer
+
+Suppose residents vote to invest in a worker-owned mill. A forecast that the mill may fail leaves that choice with the town. Now suppose the mill also seeks a thirty-year right to pump from the town’s only aquifer. If local well records and recharge estimates show that signing now could commit water faster than it can be replaced, the trustee can seek a stay before the concession binds the town. The court hears well users and mill workers alike. It might pause the signing long enough to test the estimates, after weighing what a delay would cost workers awaiting wages. A later council could close an unprofitable mill. It could not refill the wells by voting.
+
+In a drought, pausing every pump could leave households without drinking water tonight. The court must ask how long existing supplies will last, when replacement water could reach the least-served households, and what each additional day of pumping would do to the wells. It could stay the industrial concession while leaving a separately authorized, capped emergency draw available for drinking water. Its order should say when well readings or a missed delivery would bring the parties back before the court. The order itself grants no new pumping or spending power.
+
 ## The treasury, the auditor and the off switch
 
 ### Article VI. Follow effective control
