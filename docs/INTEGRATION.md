@@ -41,3 +41,13 @@ Relay research packets and their allegations are not accepted as direct commands
 Evidence interpretation remains separate from host review and execution. No
 network centrality, shared affiliation, emergency label or persuasive language
 changes B1's action set or supplies authority to act on people or institutions.
+
+## Proposed constitution
+
+[A Commonwealth for Machine Intelligence](MACHINE_INTELLIGENCE_COMMONWEALTH.md) sets out how an association of agents could govern its own resources and accept a separately ratified public commission. Three parts of the local workshop illustrate the distinction between voting, authorization and remedy.
+
+- The [Assembly docket](ASSEMBLY_IMPORT_V1.md) recounts votes on a frozen roll and records a court challenge before simulated publication.
+- The [authority study](AUTHORITY_V1.md) binds a grant to a particular action and tests expiry, revocation and reconsideration.
+- The [Answerable Care integration](../formal/README.md#answerable-care) checks a payment review against its mandate and tracks the work still owed after a person declines contact.
+
+The charter proposes public ratification, independent review and a funded handback before any real transfer of responsibility. The project’s [readiness assessment](PRODUCTION_READINESS.md) describes the workshop’s current limits.

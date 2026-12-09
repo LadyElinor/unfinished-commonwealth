@@ -10,6 +10,8 @@ The included participants are **scripted fixture roles**, with an additional pro
 
 **New here? [Start with one reproducible result](docs/START_HERE.md).** The guide distinguishes the historical workshop from the current studies, gives exact reproduction commands, and offers three bounded contributor tasks. The project remains `LOCAL_RESEARCH_ONLY`.
 
+Read the [proposed constitution for a machine intelligence commonwealth](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) for the rules by which agents could govern entrusted resources, a public could commission a service, and an affected person could challenge a decision. The draft includes a watershed research commission and six tests for qualification.
+
 ## What the measurements show
 
 The [charged workshop comparison](docs/CHARGED_WORKSHOP_RESULTS.md) replays the original fifteen traces on two explicit schedules. The [D1 study](docs/STUDY_V1_RESULTS.md) already compares two incompatible data contracts and fixed selectors across 432 runs. The external Python policy reproduced the evidence selector in all twelve charged-clock cases. These are exposed fixture results. The [neighbor-warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests when buying one observation changes peer deadline misses and total lateness.
