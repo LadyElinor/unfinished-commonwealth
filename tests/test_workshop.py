@@ -4,6 +4,8 @@ import io
 import json
 from pathlib import Path
 import sqlite3
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -234,6 +236,67 @@ class WorkshopTests(unittest.TestCase):
         self.assertRejectedUnchanged({"action": "execute", "actor": "worker-1", "proposal": proposal})
         self.assertRejectedUnchanged({"action": "execute", "actor": "worker-2", "proposal": proposal})
         self.assertEqual(inherited_method(self.workshop.state())["status"], "NO_APPLICABLE_LESSON")
+
+    def test_restart_preserves_backlog_then_retires_the_live_approval_at_handoff(self):
+        change_method(self.workshop, "positive-only", "Run the two-pass method.")
+        missed = dispatch(self.workshop, "observe")["observation"]
+        account = "My batch was still waiting when its deadline passed."
+        testimony = dispatch(self.workshop, "testify", actor="neighbor",
+                             observation=missed["id"], account=account)["id"]
+        # Switching methods allows the next tick to drain the queue. It spends no inspections yet.
+        change_method(self.workshop, "quality-stream", "Make room to finish the neighbor's batch.")
+        old = self.proposal("positive-only")
+        dispatch(self.workshop, "approve", actor="keeper", proposal=old)
+        queued = self.workshop.state()["peer_queue"]
+        self.assertEqual(missed["peer_backlog_inspections"], 4)
+        self.assertEqual(len(queued), 1)
+
+        # Each handoff runs in a fresh interpreter with only the database path and CLI arguments.
+        handoff = [sys.executable, "-m", "commonwealth", "handoff", str(self.path),
+                   "--scenario", "signed", "--note", "Move to the next worker."]
+        root = Path(__file__).resolve().parents[1]
+        before = self.workshop.verify()
+        refused = subprocess.run(handoff, cwd=root, capture_output=True, text=True)
+        self.assertEqual(refused.returncode, 2, refused.stderr)
+        self.assertIn("unfinished peer work", json.loads(refused.stderr)["error"])
+        self.workshop = Workshop(self.path)
+        self.assertEqual(self.workshop.verify(), before)
+        state = self.workshop.state()
+        self.assertEqual(state["peer_queue"], queued)
+        self.assertEqual(state["proposals"][old]["status"], "APPROVED")
+
+        drained = dispatch(self.workshop, "observe")["observation"]
+        self.assertEqual(drained["peer_jobs_pending"], 0)
+        completed = drained["peer_completed"][0]
+        self.assertEqual((completed["arrived"], completed["late_by"]), (missed["tick"], 1))
+        # The same unused approval would still execute immediately before the handoff.
+        preview, _ = transition(self.workshop.state(), {"action": "execute", "actor": "worker-1", "proposal": old})
+        self.assertEqual(preview["proposals"][old]["status"], "EXECUTED")
+        transferred = subprocess.check_output(handoff, cwd=root, text=True)
+        self.assertEqual(json.loads(transferred)["worker"], "worker-2")
+        self.workshop = Workshop(self.path)
+        state = self.workshop.state()
+        self.assertEqual(state["worker"], "worker-2")
+        self.assertEqual(state["proposals"][old]["status"], "RETIRED_AT_HANDOFF")
+        self.assertEqual(state["testimonies"][testimony]["account"], account)
+        self.assertEqual(state["testimonies"][testimony]["observation"], missed["id"])
+        self.assertEqual(state["observations"][drained["id"]]["peer_completed"][0], completed)
+        with self.assertRaisesRegex(Rejected, "retired"):
+            dispatch(self.workshop, "execute", actor="worker-1", proposal=old)
+        with self.assertRaisesRegex(Rejected, "observation in the current generation"):
+            self.proposal("positive-only")
+
+        observed = dispatch(self.workshop, "observe")["observation"]
+        self.assertLess(observed["tick"], state["proposals"][old]["expires_before_tick"])
+        with self.assertRaisesRegex(Rejected, "stale, revoked, or expired"):
+            dispatch(self.workshop, "execute", actor="worker-2", proposal=old)
+        fresh = self.proposal("positive-only")
+        self.assertEqual(self.workshop.state()["proposals"][fresh]["observation"], observed["id"])
+        with self.assertRaisesRegex(Rejected, "exact proposal approval required"):
+            dispatch(self.workshop, "execute", proposal=fresh)
+        dispatch(self.workshop, "approve", actor="keeper", proposal=fresh)
+        dispatch(self.workshop, "execute", proposal=fresh)
+        self.assertEqual(Workshop(self.path).state()["proposals"][fresh]["status"], "EXECUTED")
 
     def test_fixture_cannot_redefine_success_with_bad_reference(self):
         fixture = scenarios()["signed"]
