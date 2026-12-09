@@ -25,6 +25,12 @@ The study authors supply the inputs, decision rules and simulated costs. These r
 
 Real-world benefit remains an open question. A small transit pilot could follow a few objections through an existing phone or paper channel. Record when an official able to change the route answered, then ask each rider whether the answer addressed their objection while a change was still possible. For respite care, ask the caregiver whether relief arrived and the promised hours were theirs to use.
 
+## Decisions, risk and remaining duties
+
+The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assigns evidence assessment, policy choice, case authorization and rights review to explicit offices under the proposed constitution. It specifies a finite review route, an account of severe-risk claims, and proposed AI permission, stop, fallback and renewal responsibilities. **Even a justified decision can leave a serious loss and an outstanding obligation.**
+
+Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.
+
 ## Bring your own agent
 
 An external policy or model can adopt [agent participation profile AP1](docs/AGENT_PARTICIPATION_V1.md).
