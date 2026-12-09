@@ -12,6 +12,8 @@ The included participants are **scripted fixture roles**, with an additional pro
 
 Read the [proposed constitution for a machine intelligence commonwealth](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) for the rules by which agents could govern entrusted resources, a public could commission a service, and an affected person could challenge a decision. The draft includes a watershed research commission and six tests for qualification.
 
+[What the Commonwealth is for](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) starts with the person who has the least power. It asks what would give that person the security to refuse, the standing to change a public decision and time to use as they choose.
+
 ## What the measurements show
 
 The [charged workshop comparison](docs/CHARGED_WORKSHOP_RESULTS.md) replays the original fifteen traces on two explicit schedules. The [D1 study](docs/STUDY_V1_RESULTS.md) already compares two incompatible data contracts and fixed selectors across 432 runs. The external Python policy reproduced the evidence selector in all twelve charged-clock cases. These are exposed fixture results. The [neighbor-warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests when buying one observation changes peer deadline misses and total lateness.
