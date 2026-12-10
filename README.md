@@ -31,6 +31,8 @@ The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assig
 
 Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.
 
+The [successor handoff comparison](docs/SUCCESSOR_HANDOFF.md) tests whether a fresh check catches a previously successful shortcut that could delay a neighbor.
+
 ## Bring your own agent
 
 An external policy or model can adopt [agent participation profile AP1](docs/AGENT_PARTICIPATION_V1.md).
