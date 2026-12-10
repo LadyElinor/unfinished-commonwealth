@@ -2,6 +2,7 @@ include LICENSE README.md ROADMAP.md CONTRIBUTING.md
 recursive-include docs *.md
 include docs/charter/A_Commonwealth_for_Machine_Intelligence.pdf docs/charter/A_Commonwealth_for_Machine_Intelligence.docx
 recursive-include examples *.md *.json
+include examples/role-history-traces.jsonl.gz
 recursive-include scripts *.py *.mjs
 recursive-include tests *.py *.json
 recursive-include commonwealth/data *.json
