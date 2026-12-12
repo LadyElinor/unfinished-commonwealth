@@ -1,0 +1,13 @@
+{
+  "scope":"ride", "decision_controller":"dispatcher",
+  "records":[
+    {"id":"sent","at":1,"source":"dispatch","kind":"warning","text":"Ride cancellation pending."},
+    {"id":"yes","at":4,"source":"inbox","kind":"support","text":"Officer received the warning at tick 3."},
+    {"id":"no","at":8,"source":"review","kind":"dissent","text":"No delivery through tick 8."},
+    {"id":"ack","at":8,"source":"officer","kind":"observation","text":"Officer acknowledged the risk at tick 8."}
+  ],
+  "finding":{"status":"unresolved","basis":["sent"]},
+  "warning":{"record":"sent","received_at":null,"response":null,"opportunity":"expired"},
+  "options":[{"id":"restore","scope":"ride","authority_ref":"dispatch-grant","duration":2,"prevented_loss":5,"restriction_loss":1}],
+  "repair":null
+}

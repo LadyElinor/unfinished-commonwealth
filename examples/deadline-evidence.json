@@ -1,0 +1,8 @@
+{
+  "warning":"sent","officer":"dispatcher","option":"restore","deadline":10,
+  "accounts":[
+    {"record":"yes","officer":"dispatcher","kind":"receipt","at":3},
+    {"record":"no","officer":"dispatcher","kind":"no-receipt-through","at":8},
+    {"record":"ack","officer":"dispatcher","kind":"acknowledgment","at":8}
+  ]
+}

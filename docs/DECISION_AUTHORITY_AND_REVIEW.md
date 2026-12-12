@@ -112,3 +112,24 @@ The following source passages were checked in the 9 December 2026 discussion. Th
 - [UN General Assembly, A/RES/80/50, 1 December 2025, operative paragraph 3](https://documents.un.org/doc/undoc/gen/n25/334/59/pdf/n2533459.pdf): a resolution concerning catastrophic humanitarian consequences of nuclear detonation. It does not provide a quantitative probability or compare prevention policies.
 - [*International AI Safety Report 2026*, 3 February 2026, sections 2.2.2 and 3.2](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026): a dated assessment distinguishing uncertainty about future loss of control and limited evidence about risk-management effectiveness. It does not establish every system's present capability or endorse this procedure.
 - [NIST AI RMF 1.0, Core, MANAGE 1.1, 2.4 and 4.1](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) and [Manage playbook](https://airc.nist.gov/airmf-resources/playbook/manage/): voluntary guidance on deployment decisions, assigned intervention responsibility, monitoring, appeal, recovery and continuity. The enforceable public mandate proposed here would need separate adoption.
+
+## Replay a missed ride deadline
+
+```sh
+python -m pip install git+https://github.com/LadyElinor/GeometricReasoner.git@724f22af827172af1216e62983fca741ba550598
+python -m commonwealth.remediation_v1 examples/deadline-packet.json --as-of 12 --opportunity examples/deadline-evidence.json
+```
+
+The operator codes the named officer's evidence for one warning and option.
+The original report stays under `review`. Its single receipt time describes the
+packet and is never silently assigned to a particular person. Read
+`opportunity.finding` for the separate analysis. A supplied authority reference
+is assumed applicable to that officer and window. Duration is the number of
+ticks needed to finish. The result confers no authority and establishes no duty.
+
+The inbox delivery is contested. A separate personal acknowledgment by tick 8
+shows awareness in time to finish by tick 10. Remove the acknowledgment row
+to see Conditional. A later acknowledgment also leaves that dispute open.
+Dispatch alone gives Unknown. Acknowledgment means separate evidence of
+awareness, such as direct contact, independent of the disputed delivery channel.
+Source identifiers and independence are supplied by the operator.
