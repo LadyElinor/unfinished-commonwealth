@@ -104,6 +104,8 @@ The workshop remains frozen at 0.1.3; the root package remains the unpublished 0
 
 The next evidence would have to show that real participants can reach independent reviewers in time, controls hold in the selected environment, essential service continues during intervention, and remaining obligations retain a funded owner. Authored fixtures can prepare those questions but cannot answer them on behalf of the people affected.
 
+The [outcome review](OUTCOMES_V1.md) follows a supplied correction through dependent decisions and keeps a person’s account separate from the office’s interpretation. Use it alongside the continuing-obligation register. A recorded discharge reference still requires a reviewer to examine it.
+
 ## 6. Source scope
 
 The following source passages were checked in the 9 December 2026 discussion. They inform particular questions; the institutional procedure above is a proposal requiring separate evaluation.

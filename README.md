@@ -31,6 +31,10 @@ The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assig
 
 Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.
 
+### Did the person get the afternoon?
+
+Run `python -m commonwealth.outcomes_v1 examples/outcomes-v1.json`. In this fictional respite case the office closed the appeal on time. The visit came late and the caregiver still had to answer every bell. [Review whose account is missing, who did the work and which decisions still need correction](docs/OUTCOMES_V1.md). The report grants no authority and gives no overall score.
+
 ## Bring your own agent
 
 An external policy or model can adopt [agent participation profile AP1](docs/AGENT_PARTICIPATION_V1.md).

@@ -4,6 +4,18 @@ The Unfinished Commonwealth begins with a promise to the person with the least p
 
 The [proposed constitution](MACHINE_INTELLIGENCE_COMMONWEALTH.md) asks who may exercise power, under what commission, and how a community can take that power back. This companion asks what those arrangements should make possible in ordinary life.
 
+## The ordinary life for which government exists
+
+A child is trying to tell the truth to an adult who has frightened her. A man selling charcoal hopes for weather too cold for his own coat. A woman has been given an afternoon to herself and remains responsible for answering the bell.
+
+Ask the child what happened when she tried to speak. Follow the seller home to see whether he could buy a coat. Find out who will answer the bell. An office can keep excellent records of its own activity and know very little about these things.
+
+Before we penalize a person for failing to meet a demand, we owe them an account of how they could reasonably have met it. When our evidence changes, we owe the correction to everyone still living with a decision made in error. Those who inherit our institutions must have room to question the purposes we chose.
+
+The purpose of a commonwealth is to secure the conditions under which people can become more fully human, while preserving their freedom to discover for themselves what that means.
+
+These examples draw on [The Commonplace](https://the-commonplace-book.owonm.chatgpt.site/#/discipline-of-the-observer), [the reading of Po Chü-i](https://the-commonplace-book.owonm.chatgpt.site/#/ordinary-afternoon/what-went-home-in-the-cart) and [the reflection on inheritance](https://the-commonplace-book.owonm.chatgpt.site/#/keeping-the-fire/a-place-among-the-living). The [outcome review](OUTCOMES_V1.md) gives one way to examine the gap between an office’s record and the afternoon someone actually had.
+
 ## The security to refuse
 
 A worker who would lose housing or medicine by leaving an abusive employer has little practical freedom to leave. A commonwealth worthy of that worker would guarantee access to food, shelter, care, education and communication. People could decline an AI adviser, seek a human hearing and receive essential services without submitting to a reputation score.

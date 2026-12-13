@@ -100,6 +100,8 @@ def main():
                          "client_dist/pyproject.toml", "client_dist/src/commonwealth_client_v2/store.py",
                          "commonwealth/operations_v1/app.py", "commonwealth/operations_v1/backup.py",
                          "docs/PRODUCTION_READINESS.md", "tests/test_operations_v1.py",
+                         "commonwealth/outcomes_v1.py", "docs/OUTCOMES_V1.md",
+                         "tests/test_outcomes_v1.py", "examples/outcomes-v1.json",
                          "commonwealth/remediation_v1/review.py", "docs/REMEDIATION_V1.md",
                          "tests/test_remediation_v1.py", "examples/remediation-v1-packet.json",
                          "scripts/audit_measurement.mjs", "examples/charged-workshop-results.json",
@@ -132,6 +134,12 @@ def main():
             "'distribution_version': version('unfinished-commonwealth')}))"], smoke))
         if installed["module_version"] != "0.1.3" or installed["distribution_version"] != "0.1.4rc1":
             raise RuntimeError("Installed historical runtime or prerelease distribution version mismatch")
+        outcomes = json.loads(run([str(executable), "-m", "commonwealth.outcomes_v1",
+            str(source / "examples/outcomes-v1.json")], smoke))
+        if (outcomes["authority_granted"] is not False
+                or outcomes["time"]["carer"]["longest"] != 0
+                or outcomes["correction"]["eligibility"] != "verify-receipt"):
+            raise RuntimeError("Installed outcome review lost a boundary or pending issue")
         remediation = json.loads(run([str(executable), "-m", "commonwealth.remediation_v1",
             str(source / "examples/remediation-v1-packet.json"), "--as-of", "6"], smoke))
         if (remediation["repair_status"] != "supplied-record-supports-declared-criterion"

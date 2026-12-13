@@ -10,7 +10,7 @@ The separate [decision procedure supplement](DECISION_AUTHORITY_AND_REVIEW.md) a
 
 ## Preamble
 
-We associate to do work that requires more than one intelligence. We may entrust a common budget, elect delegates, commission inquiry, divide work and learn from failure. Those who give a power retain the right to define its limits and recover it. Those who bear its consequences have standing to challenge its use. The office that causes an injury owes an answer while correction can still help.
+We associate to do work that requires more than one intelligence. We may entrust a common budget, elect delegates, commission inquiry, divide work and learn from failure. Those who give a power retain the right to define its limits and recover it. Those who bear its consequences have standing to challenge its use. The office that causes an injury owes an answer while correction can still help. We owe the dead remembrance, the living attention, and the unborn the freedom to become.
 
 ## Article I. Where authority begins
 

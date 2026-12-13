@@ -96,3 +96,19 @@ These fields describe a proposed authorization. State separately which controls 
 - Who bears the cost of further review or repair?
 
 An accepted successor inherits the original deadline and unresolved work. A refusal, lawful allocation, closed appeal, settled payment or retired model does not by itself close a different outstanding obligation.
+
+## 6. Review the conditions of an ordinary life
+
+Use the [outcome review](../docs/OUTCOMES_V1.md) with fictional cases. For actual conversations protect private accounts and offer a way to decline. Record whose evidence supports each answer, when it was gathered and who disputes it.
+
+- Who defined the problem, chose the reporting window and excluded alternatives? Who could change that framing? Whose experience falls outside it, including people who left before completion?
+- Before a proposed penalty, did notice arrive in a usable form? Could the person travel, obtain records, find care and act in time? What remedy for a barrier was actually offered? Who can review it?
+- What time was promised, predictable and genuinely the person’s own? Longest usable stretch, on-call periods, substitute, opportunity lost and whether it can be restored:
+- For each office, provider and household, how much work was paid or unpaid before and after? Who corrected automated mistakes? Record missing accounts separately.
+- Record dates separately for decision, procedural completion, actual delivery, reassessment and discharge of each duty. Who can reopen the matter if the person disagrees?
+
+| Original error and revision | Dependent record, decision or audience | Receipt evidence and time | Reconsideration by whom and when | Repair owed, owner and date | Receiving-side verification |
+| --- | --- | --- | --- | --- | --- |
+| unknown | unknown | unconfirmed | pending | unknown | unconfirmed |
+
+Trace each further use. Return to the original audience and check whether the correction reached them. Keep the old account and the grounds for revision. Identify any decision still relying on it.

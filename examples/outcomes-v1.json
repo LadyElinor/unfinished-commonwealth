@@ -1,0 +1,29 @@
+{
+  "version": "outcomes-1",
+  "case": "fictional-respite-appeal",
+  "as_of": 600,
+  "deadline": 300,
+  "procedure": {"decided": 80, "completed": 90, "delivered": 310, "reassessed": null},
+  "people": [
+    {"id": "desk", "group": "staff", "account": "The portal closed the appeal.",
+     "interpretation": "Procedure complete.", "window": null, "before": 640, "after": 40},
+    {"id": "carer", "group": "completed", "account": "I still had to answer every bell.",
+     "interpretation": "Relief logged.",
+     "window": {"minutes": 240, "unavailable": [[0, 240]]}, "before": 0, "after": 1200},
+    {"id": "other", "group": "withdrew", "account": null,
+     "interpretation": null, "window": null, "before": null, "after": null}
+  ],
+  "action": {"prediction_correct": null, "protective": false, "mandate": null,
+             "expires": null, "capacity": {"notice": "supported", "access": "barrier", "time": "unknown"}},
+  "correction": {
+    "root": "rota", "at": 400,
+    "records": [
+      {"id": "rota", "uses": [], "received": 400, "reviewed": 401, "repair": "delivered"},
+      {"id": "attendance", "uses": ["rota"], "received": 415, "reviewed": 320, "repair": "unknown"},
+      {"id": "eligibility", "uses": ["attendance"], "received": null, "reviewed": null, "repair": "unknown"}
+    ]
+  },
+  "duties": [
+    {"id": "replacement-visit", "owner": "duty-office", "due": 650, "discharge_evidence": null}
+  ]
+}
