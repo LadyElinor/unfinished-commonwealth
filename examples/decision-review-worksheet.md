@@ -112,3 +112,21 @@ Use the [outcome review](../docs/OUTCOMES_V1.md) with fictional cases. For actua
 | unknown | unknown | unconfirmed | pending | unknown | unconfirmed |
 
 Trace each further use. Return to the original audience and check whether the correction reached them. Keep the old account and the grounds for revision. Identify any decision still relying on it.
+
+## 7. Review how power changes hands
+
+Use this section for a change of rules, officeholder, audience or scale. See the [Indiana lawmaking review](../docs/INDIANA_LEGISLATIVE_REVIEW.md). Use role names in the public copy. Keep identities, protected records and confidential reports in their authorized channels.
+
+| Question | Current arrangement | Proposed revision | Who can dispute it, by when, and with what effect? |
+| --- | --- | --- | --- |
+| Who can nominate, set eligibility, choose the reviewers and remove them? | unknown | unknown | unassigned |
+| Who gains or loses a vote, a service, or a way to object? | unknown | unknown | unassigned |
+| Who controls pay, purchasing, access to evidence and publication? | unknown | unknown | unassigned |
+| What happens to the person who refuses, reports an error or has no sponsor? | unknown | unknown | unassigned |
+| Which local staff, funds and time make the promised result possible? | unknown | unknown | unassigned |
+
+- Which reports or endorsements share an author, dataset or funder? What independent observation could change the conclusion?
+- Who benefits from the rule change? Who independently reviewed the conflict? Record the strongest objection, the exact revision it changed or the reason for declining it, and the date the objector received a reply.
+- Who can protect the original deadline while a complaint is pending? Record the replacement decision maker, authority, resources and evidence that access survived refusal.
+- Which local assumption is most likely to fail elsewhere? Record the comparison site, test, stopping condition, fallback and decision date. Who can authorize expansion?
+- At handoff, list the permissions that expire and the new evidence and grant needed. Carry outstanding work and deadlines into section 5. Check the result with the affected person.

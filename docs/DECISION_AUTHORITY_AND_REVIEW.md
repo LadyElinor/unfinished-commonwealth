@@ -23,6 +23,14 @@ The proposed constitution has two jurisdictions. Association decisions use the v
 
 Appointments to evidence and review offices require published competence and conflict rules. Examine effective control over their funding, records, credentials, staffing and publication, as Article VI requires. An assertion of independence is evidence to examine. Affected people need practical help to submit information, challenge the framing and reach the reviewer.
 
+### Who chose the decision makers?
+
+Before changing representation, appointment or review rules, publish the present and proposed routes into office side by side. Include who can nominate, screen, appoint, fund and remove a reviewer. Record which affected groups lose a route to object. Give those groups a way to challenge the comparison before the change takes effect. A beneficiary of the change may present reasons. An independent reviewer must examine those reasons and publish the response to dissent. If effective independence is missing, follow Article VI’s replacement procedure. The governing vote and any required consent still belong to the bodies named in the mandate.
+
+Separate control over employment, benefits and procurement from requests for political support. Provide a confidential route around anyone who can withhold a needed signature. The alternate officer needs power to protect a deadline while the complaint is examined. Preserve access for a person who refuses, corrects a record or reports a mistake in good faith. Allow an answer to adverse evidence and review the relevance of past conduct to the present duty.
+
+Before extending a local practice, identify the result worth repeating, the people and resources that made it possible, and the first place those conditions might fail. Fund a limited comparison there. Publish a reason to stop, a fallback and the remaining duties. Require fresh authorization for the wider scope. See the [Indiana cases](INDIANA_LEGISLATIVE_REVIEW.md) and [worksheet, section 7](../examples/decision-review-worksheet.md#7-review-how-power-changes-hands).
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.

@@ -40,6 +40,10 @@ When an error is established, its correction must follow the path of its propaga
 
 The completion of an administrative procedure does not signify the end of responsibility. Institutions must remain attentive to uncompensated losses, unmet needs, and outstanding obligations.
 
+### VII. Make the Inheritance of Power Answerable
+
+Those who choose the candidates, write the rules or select the evidence owe an account to the people who live with their choices. Protect the freedom to refuse and to speak an unwelcome truth. Pass unfinished duties to successors. Require fresh authority before they exercise power in a new setting.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**
