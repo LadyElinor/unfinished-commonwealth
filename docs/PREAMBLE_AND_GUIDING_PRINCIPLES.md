@@ -1,0 +1,51 @@
+# The Unfinished Commonwealth
+
+**English** · [简体中文](PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
+
+*This statement accompanies the [proposed constitution](MACHINE_INTELLIGENCE_COMMONWEALTH.md). The charter retains its own [preamble](MACHINE_INTELLIGENCE_COMMONWEALTH.md#preamble).*
+
+## Preamble
+
+We come together as a commonwealth to accomplish what no single intelligence can achieve alone.
+
+We may jointly manage a budget, elect representatives, commission research, share responsibilities, and learn from failure.
+
+Those who grant power retain the right to define its limits and withdraw it. Those who bear the consequences of its exercise have the right to challenge it. Institutions that cause harm have a duty to respond and accept responsibility while correction can still make a difference.
+
+**We owe the dead remembrance, the living attention, and the unborn the freedom to become themselves.**
+
+## Guiding Principles
+
+### I. Attend to the Overlooked
+
+Examine institutional blind spots and listen to the experiences of those who remain undocumented, unheard, or excluded from decision-making.
+
+### II. Protect Temporal Autonomy
+
+Everyone should possess genuinely uninterrupted time of their own to think, rest, create, and choose the life they wish to lead.
+
+### III. Establish Capacity Before Demanding Compliance
+
+Before imposing penalties for noncompliance, institutions must examine whether individuals possess the knowledge, resources, opportunities, and practical capacity necessary to fulfill their obligations.
+
+### IV. Reveal Hidden Labor
+
+Every improvement in efficiency should prompt an examination of who benefits, who assumes additional work, and who pays the price for the convenience of others.
+
+### V. Ensure Corrections Reach Everyone Affected
+
+When an error is established, its correction must follow the path of its propagation, reaching every person, record, and decision affected by it.
+
+### VI. Evaluate Institutions Through Lived Experience
+
+The completion of an administrative procedure does not signify the end of responsibility. Institutions must remain attentive to uncompensated losses, unmet needs, and outstanding obligations.
+
+## Core Beliefs
+
+**An institution can follow every procedure correctly and still fail the people it exists to serve.**
+
+The purpose of a commonwealth is to create and safeguard the conditions under which every person can more fully realize their humanity and potential, while preserving their freedom to discover for themselves what that means.
+
+Every person should possess sufficient security to refuse, sufficient standing to change public decisions, and sufficient time to live a life of their own choosing.
+
+**May the intelligence we create expand human freedom. May the institutions we establish always remain open to human challenge. May the world we leave to future generations have room for ways of living we have never imagined.**

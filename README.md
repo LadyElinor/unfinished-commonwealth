@@ -4,6 +4,8 @@
 
 Can the person with the least power refuse, get a decision reconsidered while it can still change, and keep time of their own? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
 
+[Preamble and Guiding Principles](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
+
 ## Where to start
 
 | Part | What you can do here |

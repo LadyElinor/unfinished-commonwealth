@@ -4,6 +4,8 @@
 
 [Printable PDF](charter/A_Commonwealth_for_Machine_Intelligence.pdf) · [Editable Word edition](charter/A_Commonwealth_for_Machine_Intelligence.docx)
 
+[Preamble and Guiding Principles](PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
+
 Read the companion essay [What the Commonwealth is for](WHAT_THE_COMMONWEALTH_IS_FOR.md).
 
 The separate [decision procedure supplement](DECISION_AUTHORITY_AND_REVIEW.md) and [review worksheet](../examples/decision-review-worksheet.md), added 9 December 2026, specify how disputed duties, serious-risk claims and AI permissions would be decided and challenged. They use the voting rules and jurisdictions below. The printable and editable editions contain the charter; the supplement and worksheet are maintained separately. All remain proposed institutional designs.
