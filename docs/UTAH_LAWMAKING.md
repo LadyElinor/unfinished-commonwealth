@@ -2,6 +2,8 @@
 
 A budget analyst can tell a legislature how much money it may need in a recession. A family waiting for a home visit needs to know who will come on Friday. A legislature needs a way to connect those questions before it votes.
 
+For a Utah hearing, [follow one waiting-list appropriation](UTAH_BUDGET_REVIEW.md) through two changes in the proposal, the signed bill and the public service counts. The [hearing sheet](../examples/utah-budget-hearing.md) asks what happens when someone declines an unsuitable offer.
+
 Utah reported $1,856 in state liabilities per resident in FY2024, the lowest figure in [Reason Foundation’s state comparison](https://reason.org/transparency-project/gov-finance-2026/state/). Indiana reported $2,677. The [definition](https://reason.org/transparency-project/gov-finance-2025/state/) includes short-term bills and retirement obligations. A balance sheet alone cannot tell us which laws produced that ranking or how much risk a household carries.
 
 These cases follow specific contributions by Utah officeholders. The first four concern public commitments over time. The last three draw on a separate measure of legislative skill. The questions for Indiana are proposals for review. For a bill in hand, use [the worksheet](../examples/decision-review-worksheet.md#8-follow-a-public-promise) and the [companion study of Congress](LEGISLATIVE_EFFECTIVENESS.md).

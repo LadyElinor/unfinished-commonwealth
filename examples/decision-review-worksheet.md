@@ -135,6 +135,8 @@ Use this section for a change of rules, officeholder, audience or scale. See the
 
 Use one row per version of one provision, including any text carried in a different bill. See [Utah’s fiscal cases](../docs/UTAH_LAWMAKING.md) and [the congressional examples](../docs/LEGISLATIVE_EFFECTIVENESS.md) for applications of [Principle VIII](../docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md#viii-account-for-the-cost-of-a-public-promise). The suggested checkpoints are for review. Preserve the earlier deadline whenever a person needs action sooner.
 
+For Utah, pair the [appropriation and dashboard records](../docs/UTAH_BUDGET_REVIEW.md) with the [hearing sheet and proposed motion](utah-budget-hearing.md).
+
 | Checkpoint | Identify the source and date | Name the person who can respond and the last useful time |
 | --- | --- | --- |
 | Before the vote | Bill, section, origin, other contributors, related texts, strongest objection and response | Who can change the text? Who will notify people relying on an earlier version? |
