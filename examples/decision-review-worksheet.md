@@ -157,3 +157,19 @@ Start this section when framing the question. Keep the same [public consultation
 - Who could correct the office’s summary without passing through its author? When did the reply reach the participant, and was there time to act?
 - Which provision, resource or practice changed? What evidence links the change to the objection? Record any reason for refusal or deferral and the next responsible office.
 - Did the terms change again? Return new burdens to those affected. Carry disputed summaries, unresolved losses and deadlines into sections 5–8. Check delivery directly when possible.
+
+## 10. Test an inherited assumption
+
+Use one copy per material inference. Start with the [evening bus example](../docs/INHERITED_ASSUMPTIONS.md). Keep private identities and testimony outside the public record.
+
+| Before relying on the measure | Answer, source, date and unresolved question |
+| --- | --- |
+| What decision needs support? What was actually measured and what was inferred? | |
+| Which earlier rule changed who could appear? Who stopped appearing? What rival explanation could fit? | |
+| Which records share an observation? Which contain forecasts? Who chose the proxy? | |
+| What would change the conclusion? Who outside the originating office can check it with affected people? | |
+| Which option may be lost? Subtract preparation time from expiry. What costs or risks follow from waiting or acting now? | |
+| Who can change or stop the act? What people, time and funds keep essential service available? | |
+| What actually happened? Which other decisions relied on the same assumption? | |
+
+Send disputes to section 9, unfinished duties to section 5 and corrections to section 6. Name the next reviewer and last useful date. Record how each recipient acknowledged the revision and whether it reached the person in time.

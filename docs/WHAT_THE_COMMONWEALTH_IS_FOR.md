@@ -36,6 +36,8 @@ The Relay Atlas method would trace who chose the counting period and what eviden
 
 A rider also needs a chance to correct the minutes. If she asks for a connection and the county records a preference for a later bus, the county can adopt its own version of her request and still leave her stranded. [Consultation through six functions of government](CONSULTATIVE_GOVERNANCE.md) follows her objection from the way the question was framed to the ride home.
 
+An office can teach its own forecast to expect an empty bus by withdrawing the connection. [Examine what the forecast inherited](INHERITED_ASSUMPTIONS.md) and ask who can keep the route available long enough to test a different explanation.
+
 ## Keeping the promise under pressure
 
 Equal standing survives a shortage. An institution must allocate what it has on defensible terms, explain the choice and keep the unmet need visible. **Even a justified decision can leave a serious loss and an outstanding obligation.** The people left waiting still need an owner for available help, a date for reconsideration and an account of the work to increase capacity. A closed allocation round cannot stand in for a delivered home or a completed visit.

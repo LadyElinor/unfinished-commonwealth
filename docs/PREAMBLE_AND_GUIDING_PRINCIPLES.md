@@ -52,6 +52,18 @@ When we make a public promise, say who can claim it, who must do the work and wh
 
 Ask those who will live with a decision to help define the problem while they can still change the answer. Give them time to propose alternatives and correct our account of what they said. Explain what changed, what we declined and why. Silence gives no consent. Participation leaves the right to object intact. Return after the decision to learn what happened.
 
+### X. Examine What We Inherit
+
+Ask how a rule came to be and whose experience shaped it. Look for people whom the rule kept out of the very records now offered in its defense. Preserve what still serves them. Correct inherited errors wherever people continue to bear their cost.
+
+### XI. Preserve the Possibility of Discovery
+
+Leave room for a different answer. Protect inquiry, dissent and small experiments that people can safely leave. Before we close an option for those who follow us, explain what it would cost to keep it open and when it will be lost.
+
+### XII. Keep Collective Intelligence Answerable
+
+As we learn to act together on a larger scale, give the person with the least power a way to question the evidence, reach someone who can change the decision and obtain timely repair. Those who entrust work to a machine remain responsible for what they authorize.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

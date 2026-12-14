@@ -35,6 +35,8 @@ Use the [decision and authorization worksheet](examples/decision-review-workshee
 
 ### Could the public still change the decision?
 
+[When a decision changes the evidence](docs/INHERITED_ASSUMPTIONS.md) asks how withdrawing a bus connection can make demand disappear from the official count. Trace the shared source, test an alternative and work backward from the day it becomes impossible to keep it open.
+
 A rider asks for a connection. The minutes say she wants a later bus. [Follow the objection through six functions of government](docs/CONSULTATIVE_GOVERNANCE.md) or use the [public consultation record](examples/public-consultation-record.md). Run `python -m commonwealth.consultation_v1 examples/consultation-v1.json` to see why a reply before the vote can still come too late.
 
 ### Who chose the people who could decide?

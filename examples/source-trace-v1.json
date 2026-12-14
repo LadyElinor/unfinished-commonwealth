@@ -1,0 +1,13 @@
+{
+  "version": "source-trace-1",
+  "consultation_digest": "3bd80444b70d89d30dc2c7faba177d0246e6e1e0d3a7b6cb209f2cf36d59fdfd",
+  "records": [
+    {"id":"counter-log","kind":"observation","parents":[]},
+    {"id":"late-shift-roster","kind":"unknown","parents":[]},
+    {"id":"connection-model","kind":"simulation","parents":[]},
+    {"id":"october-boardings","kind":"derived","parents":["counter-log"]},
+    {"id":"shift-register","kind":"derived","parents":["counter-log","late-shift-roster"]},
+    {"id":"closure-brief","kind":"derived","parents":["shift-register","october-boardings","connection-model"]}
+  ],
+  "revisit": ["counter-log"]
+}

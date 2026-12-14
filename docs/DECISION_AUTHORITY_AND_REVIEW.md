@@ -43,6 +43,10 @@ Under [Principle IX](PREAMBLE_AND_GUIDING_PRINCIPLES.md#ix-consult-those-who-bea
 
 Name who can correct the record independently, what they can change and when they must reply. Preserve disagreement for the deciding body. If the terms change, return the affected question to those who bear the new burden. Before counting a response as timely, establish when it reached the person and whether the responsible office still had power to help. Consultation leaves the compact’s civic jury, required consent, individual review and emergency powers intact.
 
+### When the measure reflects a prior decision
+
+Apply [Principles X–XII](INHERITED_ASSUMPTIONS.md) before relying on past use to infer present need. Ask who lost access during the observation period. Have a reviewer outside the originating office examine the inference and seek a materially different observation. Record the earlier of the last useful remedy and the last feasible start for preserving an alternative. Identify who can act then and what keeping it open would cost. If the assumption fails, check each dependent decision and verify that any correction reached its intended recipients.
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.

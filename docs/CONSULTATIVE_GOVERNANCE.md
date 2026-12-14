@@ -71,6 +71,10 @@ This optional, read-only tool checks dates, identifiers and reported actions. Us
 - Supply one reply per issue or null. Identify revision, office, reason, issue time and receipt time if known. Use `adopt` or `modify` with a change description, or `decline` or `defer` with a null change. Retain earlier snapshots separately. A different revision requires review even if the timing was good. A matching label cannot verify the underlying text.
 - The CLI accepts up to 1 MiB, 128 entries per list and 4,000 trimmed characters per text field. It prints issue references, timing, follow-up flags, groups without accounts, repeated source IDs and a digest of the supplied packet. Identifiers can disclose information. The digest cannot authenticate the record. The tool cannot judge meaning, independence, representation, lawful authority, consent or actual influence. It changes no journal, voting rule or permission.
 
+### When two reports share a source
+
+The [source trace](INHERITED_ASSUMPTIONS.md#run-a-source-trace) follows different reports back to the same observation and forward to a proposed closure. A correction may need to travel further than the original consultation.
+
 ## Test the practice with people
 
 For one voluntary pilot, compare the current process with returning a summary for correction before a decision. Preserve the same access to urgent help in both. Before starting, publish who selects the cases and who will check results independently. Count all invited groups, submitted objections, corrections sought and received, replies received while change was possible, and changes that survived into delivery. Report unknowns and withdrawals separately. Ask participants privately if the reply addressed their concern. Record time and costs for participants and staff, including delays imposed on others.
