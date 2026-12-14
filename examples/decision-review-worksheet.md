@@ -130,3 +130,18 @@ Use this section for a change of rules, officeholder, audience or scale. See the
 - Who can protect the original deadline while a complaint is pending? Record the replacement decision maker, authority, resources and evidence that access survived refusal.
 - Which local assumption is most likely to fail elsewhere? Record the comparison site, test, stopping condition, fallback and decision date. Who can authorize expansion?
 - At handoff, list the permissions that expire and the new evidence and grant needed. Carry outstanding work and deadlines into section 5. Check the result with the affected person.
+
+## 8. Follow a public promise
+
+Use one row per version of one provision, including any text carried in a different bill. See [Utah’s fiscal cases](../docs/UTAH_LAWMAKING.md) and [the congressional examples](../docs/LEGISLATIVE_EFFECTIVENESS.md) for applications of [Principle VIII](../docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md#viii-account-for-the-cost-of-a-public-promise). The suggested checkpoints are for review. Preserve the earlier deadline whenever a person needs action sooner.
+
+| Checkpoint | Identify the source and date | Name the person who can respond and the last useful time |
+| --- | --- | --- |
+| Before the vote | Bill, section, origin, other contributors, related texts, strongest objection and response | Who can change the text? Who will notify people relying on an earlier version? |
+| Final terms | Operative section, effective date, eligible population, limit, funded places, staff hours and appeals | Who can release funds, arrange service and correct a refusal? Identify the authority for each act. |
+| If resources fall short | Dated baseline and alternative, one-time and recurring costs, restricted funds, accessible reserves, shifted labor and opportunity lost | Who can activate a funded fallback? When would delay defeat it? |
+| After implementation | Requests, eligibility, waiting, refusals, withdrawals, starts, timely delivery and unresolved cases | Who checks receipt independently? When can affected people challenge the report? |
+
+Record dates, units, populations and missing observations. Distinguish a scenario from an actual loss, a statutory ceiling from an appropriation and an appropriation from delivery. Link overlapping bills to one commitment. Retain contributions, including objections that prevented harm, with their own evidence. No personal score settles these questions.
+
+**At the next hearing**, report one result that would change the recommendation, who had to give something up and what is still owed. Transfer each unresolved duty to section 5 with its original date. Trace corrections through section 6 and any change of authority through section 7.

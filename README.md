@@ -37,6 +37,10 @@ Use the [decision and authorization worksheet](examples/decision-review-workshee
 
 The [Indiana lawmaking review](docs/INDIANA_LEGISLATIVE_REVIEW.md) follows a change in who could vote for mayor, a public employee who needed a signature and two versions of a prior authorization bill. Try the [fictional education benefit case](examples/education-benefit-v1.json) to see how a correction can reach payroll while the employee still loses a semester.
 
+### What survived the vote?
+
+[Utah legislators](docs/UTAH_LAWMAKING.md) made budget stress tests routine. Their own analysts found that one dedicated Medicaid reserve could cover the modeled risk while another fell short. [Follow two bills through Congress](docs/LEGISLATIVE_EFFECTIVENESS.md) to see how legislative credit, final terms and funded places can diverge. Use [the committee worksheet](examples/decision-review-worksheet.md#8-follow-a-public-promise) or try the [fictional training case](docs/LEGISLATIVE_EFFECTIVENESS.md#try-an-exposed-fictional-case).
+
 ### Did the person get the afternoon?
 
 Run `python -m commonwealth.outcomes_v1 examples/outcomes-v1.json`. In this fictional respite case the office closed the appeal on time. The visit came late and the caregiver still had to answer every bell. [Review whose account is missing, who did the work and which decisions still need correction](docs/OUTCOMES_V1.md). The report grants no authority and gives no overall score.

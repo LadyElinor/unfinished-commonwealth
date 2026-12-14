@@ -85,3 +85,9 @@ Consider Indiana’s 2025 Senate Bill 480. Follow the proposed code provision, I
 4. If a missed opportunity exposes a gap in staffing or independence, refer the case for authorized relief immediately. Defer recommending expansion until the gap is addressed and retested. Keep the remedy, investigation and decision on wider use separate.
 
 End with a public record of the objection, the change made or the reason for declining it, the person with authority to act next, the due date and the evidence still owed. Give the affected person a route to challenge that account.
+
+## Compare the promise with the resources
+
+For a second exercise, take one line from [Indiana’s monthly Medicaid reports](https://www.in.gov/fssa/monthly-medicaid-financial-reporting/). Identify the forecast vintage and reconcile timing, changes in policy and the source of the state share before estimating a shortfall. Use [Utah’s stress test](UTAH_LAWMAKING.md) to vary the federal match and the cost of a service separately. The insurance bill above and this Medicaid exercise concern distinct legal and financial arrangements.
+
+For legislative credit, compare the House and Senate versions of [a veterans’ training proposal carried by Indiana’s Mike Braun](LEGISLATIVE_EFFECTIVENESS.md#follow-the-places). Record the final participant ceiling and who could actually use the program in [worksheet section 8](../examples/decision-review-worksheet.md#8-follow-a-public-promise). A shared proposal can warrant credit for several lawmakers while creating only one program.

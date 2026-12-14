@@ -44,6 +44,10 @@ The completion of an administrative procedure does not signify the end of respon
 
 Those who choose the candidates, write the rules or select the evidence owe an account to the people who live with their choices. Protect the freedom to refuse and to speak an unwelcome truth. Pass unfinished duties to successors. Require fresh authority before they exercise power in a new setting.
 
+### VIII. Account for the Cost of a Public Promise
+
+When we make a public promise, say who can claim it, who must do the work and who bears the risk if resources fall short. When the terms change, tell those who relied on them while they can still act. Bring back an account of who received what was promised and who is still waiting.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

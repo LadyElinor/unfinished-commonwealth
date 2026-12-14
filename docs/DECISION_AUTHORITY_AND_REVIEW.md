@@ -31,6 +31,12 @@ Separate control over employment, benefits and procurement from requests for pol
 
 Before extending a local practice, identify the result worth repeating, the people and resources that made it possible, and the first place those conditions might fail. Fund a limited comparison there. Publish a reason to stop, a fallback and the remaining duties. Require fresh authorization for the wider scope. See the [Indiana cases](INDIANA_LEGISLATIVE_REVIEW.md) and [worksheet, section 7](../examples/decision-review-worksheet.md#7-review-how-power-changes-hands).
 
+### When a public promise changes
+
+The text may move to another bill, lose its funding or reach fewer people. Under [Principle VIII](PREAMBLE_AND_GUIDING_PRINCIPLES.md#viii-account-for-the-cost-of-a-public-promise), keep a record of legislative contributions alongside the text governing delivery. If two authors advanced the same provision, credit the work of both and count the obligation once. If a proposal disappeared, identify any reliance on it separately from the legal duties in force.
+
+Before a vote, publish the change in eligibility, resources, responsible office and opportunity to object. Afterward compare usable capacity with verified receipt. Ask who bore the loss under a shortfall, preserve the answer of anyone who disagrees and carry open duties into the next review. See [Utah’s budget practice](UTAH_LAWMAKING.md), [the limits of legislative scores](LEGISLATIVE_EFFECTIVENESS.md) and [worksheet section 8](../examples/decision-review-worksheet.md#8-follow-a-public-promise).
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.
