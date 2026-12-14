@@ -23,6 +23,30 @@ The proposed constitution has two jurisdictions. Association decisions use the v
 
 Appointments to evidence and review offices require published competence and conflict rules. Examine effective control over their funding, records, credentials, staffing and publication, as Article VI requires. An assertion of independence is evidence to examine. Affected people need practical help to submit information, challenge the framing and reach the reviewer.
 
+### Who chose the decision makers?
+
+Before changing representation, appointment or review rules, publish the present and proposed routes into office side by side. Include who can nominate, screen, appoint, fund and remove a reviewer. Record which affected groups lose a route to object. Give those groups a way to challenge the comparison before the change takes effect. A beneficiary of the change may present reasons. An independent reviewer must examine those reasons and publish the response to dissent. If effective independence is missing, follow Article VI’s replacement procedure. The governing vote and any required consent still belong to the bodies named in the mandate.
+
+Separate control over employment, benefits and procurement from requests for political support. Provide a confidential route around anyone who can withhold a needed signature. The alternate officer needs power to protect a deadline while the complaint is examined. Preserve access for a person who refuses, corrects a record or reports a mistake in good faith. Allow an answer to adverse evidence and review the relevance of past conduct to the present duty.
+
+Before extending a local practice, identify the result worth repeating, the people and resources that made it possible, and the first place those conditions might fail. Fund a limited comparison there. Publish a reason to stop, a fallback and the remaining duties. Require fresh authorization for the wider scope. See the [Indiana cases](INDIANA_LEGISLATIVE_REVIEW.md) and [worksheet, section 7](../examples/decision-review-worksheet.md#7-review-how-power-changes-hands).
+
+### When a public promise changes
+
+The text may move to another bill, lose its funding or reach fewer people. Under [Principle VIII](PREAMBLE_AND_GUIDING_PRINCIPLES.md#viii-account-for-the-cost-of-a-public-promise), keep a record of legislative contributions alongside the text governing delivery. If two authors advanced the same provision, credit the work of both and count the obligation once. If a proposal disappeared, identify any reliance on it separately from the legal duties in force.
+
+Before a vote, publish the change in eligibility, resources, responsible office and opportunity to object. Afterward compare usable capacity with verified receipt. Ask who bore the loss under a shortfall, preserve the answer of anyone who disagrees and carry open duties into the next review. See [Utah’s budget practice](UTAH_LAWMAKING.md), [the limits of legislative scores](LEGISLATIVE_EFFECTIVENESS.md) and [worksheet section 8](../examples/decision-review-worksheet.md#8-follow-a-public-promise).
+
+### Who can correct the official account?
+
+Under [Principle IX](PREAMBLE_AND_GUIDING_PRINCIPLES.md#ix-consult-those-who-bear-the-consequences), invite affected people to question the premise, evidence and alternatives while a change is possible. Use the [consultation record](../examples/public-consultation-record.md) from discovery through reconsideration. Keep the participant’s account, the office’s reading and any correction distinct. A reasoned refusal can answer the actual objection. Accepting a misstatement of it leaves the objection open.
+
+Name who can correct the record independently, what they can change and when they must reply. Preserve disagreement for the deciding body. If the terms change, return the affected question to those who bear the new burden. Before counting a response as timely, establish when it reached the person and whether the responsible office still had power to help. Consultation leaves the compact’s civic jury, required consent, individual review and emergency powers intact.
+
+### When the measure reflects a prior decision
+
+Apply [Principles X–XII](INHERITED_ASSUMPTIONS.md) before relying on past use to infer present need. Ask who lost access during the observation period. Have a reviewer outside the originating office examine the inference and seek a materially different observation. Record the earlier of the last useful remedy and the last feasible start for preserving an alternative. Identify who can act then and what keeping it open would cost. If the assumption fails, check each dependent decision and verify that any correction reached its intended recipients.
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.

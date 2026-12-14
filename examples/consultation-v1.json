@@ -1,0 +1,46 @@
+{
+  "version": "consultation-1",
+  "case": "fictional-evening-bus",
+  "revision": "timetable-b",
+  "published": 20,
+  "as_of": 60,
+  "closes": 50,
+  "groups": ["night-workers", "drivers", "other-route-riders", "former-riders"],
+  "issues": [
+    {
+      "id": "connection", "group": "night-workers", "filed": 9, "closes": 35,
+      "account": "You counted us after you took away the connecting bus. I still need a way home.",
+      "summary": "The rider prefers a later departure.",
+      "dispute": "I need the connection restored. Changing the departure alone leaves me at the transfer stop.",
+      "sources": ["october-boardings"],
+      "reply": {
+        "revision": "timetable-b", "office": "route planner", "disposition": "modify",
+        "reason": "Moving the last departure gives workers time to reach the stop.",
+        "change": "Draft B moves the departure ten minutes later.",
+        "issued": 26, "received": 37
+      }
+    },
+    {
+      "id": "counts", "group": "drivers", "filed": 10, "closes": 50,
+      "account": "Compare October boardings with the month before the connecting service ended.",
+      "summary": "Request for a comparison period.", "dispute": null,
+      "sources": ["october-boardings", "shift-register"],
+      "reply": {
+        "revision": "timetable-a", "office": "evidence office", "disposition": "adopt",
+        "reason": "The new schedule changed who could board.",
+        "change": "Appendix A now includes the earlier counts.",
+        "issued": 14, "received": 16
+      }
+    },
+    {
+      "id": "last-trip", "group": "other-route-riders", "filed": 24, "closes": 48,
+      "account": "Can we keep both routes if the council funds an extra driver?",
+      "summary": "Request for a funded alternative.", "dispute": null, "sources": [],
+      "reply": {
+        "revision": "timetable-b", "office": "budget committee", "disposition": "defer",
+        "reason": "We need a cost estimate from the operator.", "change": null,
+        "issued": 31, "received": null
+      }
+    }
+  ]
+}

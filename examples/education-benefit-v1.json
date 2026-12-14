@@ -1,0 +1,32 @@
+{
+  "version": "outcomes-1",
+  "case": "fictional-education-benefit",
+  "as_of": 360,
+  "deadline": 240,
+  "procedure": {"decided": 130, "completed": 150, "delivered": 265, "reassessed": null},
+  "people": [
+    {"id": "benefits-office", "group": "staff",
+     "account": "The alternate signer approved the form and payroll released the hold.",
+     "interpretation": "Application complete.", "window": null, "before": 50, "after": 35},
+    {"id": "applicant", "group": "employees",
+     "account": "I declined to volunteer for the campaign. When the signed form reached the college, my place was gone for the semester.",
+     "interpretation": "Form received after registration closed.", "window": null, "before": 20, "after": 140},
+    {"id": "withdrew", "group": "withdrawn-applicants",
+     "account": null, "interpretation": null, "window": null, "before": null, "after": null}
+  ],
+  "action": {"prediction_correct": null, "protective": true, "mandate": "fictional-alternate-signer",
+             "expires": 480, "capacity": {"notice": "supported", "access": "barrier", "time": "barrier"}},
+  "correction": {
+    "root": "benefit-hold", "at": 130,
+    "records": [
+      {"id": "benefit-hold", "uses": [], "received": 130, "reviewed": 135, "repair": "delivered"},
+      {"id": "payroll", "uses": ["benefit-hold"], "received": 145, "reviewed": 150, "repair": "delivered"},
+      {"id": "college", "uses": ["benefit-hold"], "received": 265, "reviewed": 270, "repair": "owed"},
+      {"id": "next-term-eligibility", "uses": ["college"], "received": null, "reviewed": null, "repair": "unknown"}
+    ]
+  },
+  "duties": [
+    {"id": "review-lost-place", "owner": "education-benefits-office", "due": 420, "discharge_evidence": null},
+    {"id": "review-alleged-pressure", "owner": "independent-reviewer", "due": 600, "discharge_evidence": null}
+  ]
+}

@@ -33,6 +33,22 @@ The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assig
 
 Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.
 
+### Could the public still change the decision?
+
+[When a decision changes the evidence](docs/INHERITED_ASSUMPTIONS.md) asks how withdrawing a bus connection can make demand disappear from the official count. Trace the shared source, test an alternative and work backward from the day it becomes impossible to keep it open.
+
+A rider asks for a connection. The minutes say she wants a later bus. [Follow the objection through six functions of government](docs/CONSULTATIVE_GOVERNANCE.md) or use the [public consultation record](examples/public-consultation-record.md). Run `python -m commonwealth.consultation_v1 examples/consultation-v1.json` to see why a reply before the vote can still come too late.
+
+### Who chose the people who could decide?
+
+The [Indiana lawmaking review](docs/INDIANA_LEGISLATIVE_REVIEW.md) follows a change in who could vote for mayor, a public employee who needed a signature and two versions of a prior authorization bill. Try the [fictional education benefit case](examples/education-benefit-v1.json) to see how a correction can reach payroll while the employee still loses a semester.
+
+### What survived the vote?
+
+[Utah legislators](docs/UTAH_LAWMAKING.md) made budget stress tests routine. Their own analysts found that one dedicated Medicaid reserve could cover the modeled risk while another fell short. [Follow two bills through Congress](docs/LEGISLATIVE_EFFECTIVENESS.md) to see how legislative credit, final terms and funded places can diverge. Use [the committee worksheet](examples/decision-review-worksheet.md#8-follow-a-public-promise) or try the [fictional training case](docs/LEGISLATIVE_EFFECTIVENESS.md#try-an-exposed-fictional-case).
+
+Utah budgeted for 100 people to leave a disability services waiting list. [Trace the request from 50 to 100](docs/UTAH_BUDGET_REVIEW.md) and use the [hearing sheet](examples/utah-budget-hearing.md) to ask when support actually began.
+
 ### Did the person get the afternoon?
 
 Run `python -m commonwealth.outcomes_v1 examples/outcomes-v1.json`. In this fictional respite case the office closed the appeal on time. The visit came late and the caregiver still had to answer every bell. [Review whose account is missing, who did the work and which decisions still need correction](docs/OUTCOMES_V1.md). The report grants no authority and gives no overall score.

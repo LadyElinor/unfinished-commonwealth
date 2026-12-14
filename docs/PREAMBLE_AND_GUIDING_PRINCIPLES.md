@@ -40,6 +40,30 @@ When an error is established, its correction must follow the path of its propaga
 
 The completion of an administrative procedure does not signify the end of responsibility. Institutions must remain attentive to uncompensated losses, unmet needs, and outstanding obligations.
 
+### VII. Make the Inheritance of Power Answerable
+
+Those who choose the candidates, write the rules or select the evidence owe an account to the people who live with their choices. Protect the freedom to refuse and to speak an unwelcome truth. Pass unfinished duties to successors. Require fresh authority before they exercise power in a new setting.
+
+### VIII. Account for the Cost of a Public Promise
+
+When we make a public promise, say who can claim it, who must do the work and who bears the risk if resources fall short. When the terms change, tell those who relied on them while they can still act. Bring back an account of who received what was promised and who is still waiting.
+
+### IX. Consult Those Who Bear the Consequences
+
+Ask those who will live with a decision to help define the problem while they can still change the answer. Give them time to propose alternatives and correct our account of what they said. Explain what changed, what we declined and why. Silence gives no consent. Participation leaves the right to object intact. Return after the decision to learn what happened.
+
+### X. Examine What We Inherit
+
+Ask how a rule came to be and whose experience shaped it. Look for people whom the rule kept out of the very records now offered in its defense. Preserve what still serves them. Correct inherited errors wherever people continue to bear their cost.
+
+### XI. Preserve the Possibility of Discovery
+
+Leave room for a different answer. Protect inquiry, dissent and small experiments that people can safely leave. Before we close an option for those who follow us, explain what it would cost to keep it open and when it will be lost.
+
+### XII. Keep Collective Intelligence Answerable
+
+As we learn to act together on a larger scale, give the person with the least power a way to question the evidence, reach someone who can change the decision and obtain timely repair. Those who entrust work to a machine remain responsible for what they authorize.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

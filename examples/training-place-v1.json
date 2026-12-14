@@ -1,0 +1,33 @@
+{
+  "version": "outcomes-1",
+  "case": "fictional-evening-training-place",
+  "as_of": 540,
+  "deadline": 240,
+  "procedure": {"decided": 90, "completed": 120, "delivered": 180, "reassessed": null},
+  "people": [
+    {"id": "training-office", "group": "program-staff",
+     "account": "We corrected the timetable and sent the new offer before registration closed.",
+     "interpretation": "An evening place was offered.", "window": null, "before": 40, "after": 25},
+    {"id": "trainee", "group": "offered-places",
+     "account": "I got the offer. I had to leave in the middle to collect my child. I could not finish the practical assessment.",
+     "interpretation": "The assessment requires one uninterrupted hour.",
+     "window": {"minutes": 120, "unavailable": [[45, 75]]}, "before": 20, "after": 65},
+    {"id": "withdrew", "group": "withdrawn-applicants",
+     "account": null, "interpretation": null, "window": null, "before": null, "after": null}
+  ],
+  "action": {"prediction_correct": null, "protective": false, "mandate": "fictional-course-schedule",
+             "expires": 600, "capacity": {"notice": "supported", "access": "unknown", "time": "barrier"}},
+  "correction": {
+    "root": "timetable", "at": 90,
+    "records": [
+      {"id": "timetable", "uses": [], "received": 90, "reviewed": 110, "repair": "delivered"},
+      {"id": "place-offer", "uses": ["timetable"], "received": 180, "reviewed": 190, "repair": "delivered"},
+      {"id": "assessment-roster", "uses": ["timetable"], "received": 200, "reviewed": 160, "repair": "unknown"},
+      {"id": "next-course-eligibility", "uses": ["assessment-roster"], "received": null, "reviewed": null, "repair": "unknown"}
+    ]
+  },
+  "duties": [
+    {"id": "offer-usable-assessment", "owner": "course-coordinator", "due": 600, "discharge_evidence": null},
+    {"id": "review-eligibility", "owner": "independent-registrar", "due": 720, "discharge_evidence": null}
+  ]
+}
