@@ -33,6 +33,10 @@ The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assig
 
 Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.
 
+### Could the public still change the decision?
+
+A rider asks for a connection. The minutes say she wants a later bus. [Follow the objection through six functions of government](docs/CONSULTATIVE_GOVERNANCE.md) or use the [public consultation record](examples/public-consultation-record.md). Run `python -m commonwealth.consultation_v1 examples/consultation-v1.json` to see why a reply before the vote can still come too late.
+
 ### Who chose the people who could decide?
 
 The [Indiana lawmaking review](docs/INDIANA_LEGISLATIVE_REVIEW.md) follows a change in who could vote for mayor, a public employee who needed a signature and two versions of a prior authorization bill. Try the [fictional education benefit case](examples/education-benefit-v1.json) to see how a correction can reach payroll while the employee still loses a semester.

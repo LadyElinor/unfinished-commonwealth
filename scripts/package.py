@@ -100,6 +100,9 @@ def main():
                          "client_dist/pyproject.toml", "client_dist/src/commonwealth_client_v2/store.py",
                          "commonwealth/operations_v1/app.py", "commonwealth/operations_v1/backup.py",
                          "docs/PRODUCTION_READINESS.md", "tests/test_operations_v1.py",
+                         "commonwealth/consultation_v1.py", "docs/CONSULTATIVE_GOVERNANCE.md",
+                         "tests/test_consultation_v1.py", "examples/consultation-v1.json",
+                         "examples/public-consultation-record.md",
                          "commonwealth/outcomes_v1.py", "docs/OUTCOMES_V1.md",
                          "tests/test_outcomes_v1.py", "examples/outcomes-v1.json",
                          "commonwealth/remediation_v1/review.py", "docs/REMEDIATION_V1.md",
@@ -140,6 +143,12 @@ def main():
                 or outcomes["time"]["carer"]["longest"] != 0
                 or outcomes["correction"]["eligibility"] != "verify-receipt"):
             raise RuntimeError("Installed outcome review lost a boundary or pending issue")
+        consultation = json.loads(run([str(executable), "-m", "commonwealth.consultation_v1",
+            str(source / "examples/consultation-v1.json")], smoke))
+        if (consultation["authority_granted"] is not False
+                or consultation["issues"]["connection"]["timing"] != "late"
+                or "former-riders" not in consultation["groups_without_accounts"]):
+            raise RuntimeError("Installed consultation review lost the deadline or an unheard group")
         remediation = json.loads(run([str(executable), "-m", "commonwealth.remediation_v1",
             str(source / "examples/remediation-v1-packet.json"), "--as-of", "6"], smoke))
         if (remediation["repair_status"] != "supplied-record-supports-declared-criterion"

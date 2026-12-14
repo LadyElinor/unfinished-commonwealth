@@ -31,13 +31,25 @@ Distinguish a dated service record from a person’s account of whether support 
 
 **Check the arithmetic with invented counts.** Suppose 10 people were selected, 7 had a start due, 2 have future dates and 1 has no date. Of the 7 due, 4 started on time, 1 started late, 1 is waiting and 1 outcome is unknown. Report 4 of 7 confirmed on time. Ask who can still help the person waiting, find the missing outcome, and agree on the missing date. Counting only completed starts would change the result to 4 of 5 and hide two people.
 
+## Let people challenge the count
+
+Before the recommendation, return the proposed definitions to the advisory council and to people recruited outside it. Offer a private, accessible route to correct a summary. Ask who could not participate and what the committee could be missing. [Try the disputed shift example](../docs/UTAH_BUDGET_REVIEW.md#who-can-correct-the-account).
+
+**Contested definition** ____ · **Alternative wording** ____ · **What the person says was missed** ____
+
+**Independent reviewer and reply deadline** ____ · **Who received the correction** ____ · **Change to the reported count or reason for retaining it** ____
+
+**Next workable offer** ____ · **Actual start** ____ · **Outstanding need, responsible office and original deadline** ____
+
+Use [the consultation record](public-consultation-record.md) for safe summaries and dissent. A dispute about a measure must never delay individual assistance.
+
 ## Proposed motion for an interim update
 
-> I move that the subcommittee request from DHHS and the legislative fiscal analyst, before our next funding recommendation, a comparison of the adopted target, spending and first services delivered under the FY 2027 disability waiting-list increase. Please identify unmet needs, choices remaining after a declined offer, and the cost and authority for each proposed remedy. Schedule a return to review unresolved cases in aggregate.
+> I move that the subcommittee request from DHHS and the legislative fiscal analyst, before our next funding recommendation, a comparison of the adopted target, spending and first services delivered under the FY 2027 disability waiting-list increase. Please identify unmet needs, choices remaining after a declined offer, and the cost and authority for each proposed remedy. Please explain how participants could challenge those definitions, what changed and which objections remain. Schedule a return to review unresolved cases in aggregate.
 
 ## Proposed intent language for the next appropriations bill
 
-> The Legislature intends that the Department of Health and Human Services report to the Social Services Appropriations Subcommittee by October 1, 2027 on the FY 2027 disability waiting-list increase. The report should reconcile ongoing and one-time state funding, federal receipts and actual spending. It should identify distinct people selected, first supports delivered by the agreed date, delays, unresolved requests and missing information. Report temporary assistance separately. Describe how the department addressed unavailable providers and unsuitable offers, the work assumed by households, and the date for reviewing outstanding needs. Publish aggregate results with privacy protections.
+> The Legislature intends that the Department of Health and Human Services report to the Social Services Appropriations Subcommittee by October 1, 2027 on the FY 2027 disability waiting-list increase. The report should reconcile ongoing and one-time state funding, federal receipts and actual spending. It should identify distinct people selected, first supports delivered by the agreed date, delays, unresolved requests and missing information. Report temporary assistance separately. Describe how the department addressed unavailable providers and unsuitable offers, the work assumed by households, and the date for reviewing outstanding needs. Report corrections to the definitions and any unresolved objections in aggregate with privacy protections.
 
 The motion and October date are proposals for legislative review. They leave agency reporting deadlines and individual hearing rights intact. Ask counsel to check authority and the analyst to cost any new work. Seek a bill and fiscal note for a new statutory right. Use [Utah’s RFA process](https://budget.utah.gov/2027-general-session-rfa-guide/) for additional capacity within existing authority.
 
@@ -53,4 +65,4 @@ The motion and October date are proposals for legislative review. They leave age
 
 **Who still bears a loss** ____ · **Office responsible after handoff** ____ · **Original deadline** ____
 
-Carry open duties, corrections and changes of authority into [sections 5–8 of the review worksheet](decision-review-worksheet.md#5-return-to-the-person-and-keep-the-remaining-obligation). Never include a private case file in this sheet.
+Carry open duties, corrections and changes of authority into [sections 5–9 of the review worksheet](decision-review-worksheet.md#5-return-to-the-person-and-keep-the-remaining-obligation). Never include a private case file in this sheet.

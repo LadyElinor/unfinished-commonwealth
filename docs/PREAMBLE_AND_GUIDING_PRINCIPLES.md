@@ -48,6 +48,10 @@ Those who choose the candidates, write the rules or select the evidence owe an a
 
 When we make a public promise, say who can claim it, who must do the work and who bears the risk if resources fall short. When the terms change, tell those who relied on them while they can still act. Bring back an account of who received what was promised and who is still waiting.
 
+### IX. Consult Those Who Bear the Consequences
+
+Ask those who will live with a decision to help define the problem while they can still change the answer. Give them time to propose alternatives and correct our account of what they said. Explain what changed, what we declined and why. Silence gives no consent. Participation leaves the right to object intact. Return after the decision to learn what happened.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

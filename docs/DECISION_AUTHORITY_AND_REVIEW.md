@@ -37,6 +37,12 @@ The text may move to another bill, lose its funding or reach fewer people. Under
 
 Before a vote, publish the change in eligibility, resources, responsible office and opportunity to object. Afterward compare usable capacity with verified receipt. Ask who bore the loss under a shortfall, preserve the answer of anyone who disagrees and carry open duties into the next review. See [Utah’s budget practice](UTAH_LAWMAKING.md), [the limits of legislative scores](LEGISLATIVE_EFFECTIVENESS.md) and [worksheet section 8](../examples/decision-review-worksheet.md#8-follow-a-public-promise).
 
+### Who can correct the official account?
+
+Under [Principle IX](PREAMBLE_AND_GUIDING_PRINCIPLES.md#ix-consult-those-who-bear-the-consequences), invite affected people to question the premise, evidence and alternatives while a change is possible. Use the [consultation record](../examples/public-consultation-record.md) from discovery through reconsideration. Keep the participant’s account, the office’s reading and any correction distinct. A reasoned refusal can answer the actual objection. Accepting a misstatement of it leaves the objection open.
+
+Name who can correct the record independently, what they can change and when they must reply. Preserve disagreement for the deciding body. If the terms change, return the affected question to those who bear the new burden. Before counting a response as timely, establish when it reached the person and whether the responsible office still had power to help. Consultation leaves the compact’s civic jury, required consent, individual review and emergency powers intact.
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.

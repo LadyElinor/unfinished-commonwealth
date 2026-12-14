@@ -147,3 +147,13 @@ For Utah, pair the [appropriation and dashboard records](../docs/UTAH_BUDGET_REV
 Record dates, units, populations and missing observations. Distinguish a scenario from an actual loss, a statutory ceiling from an appropriation and an appropriation from delivery. Link overlapping bills to one commitment. Retain contributions, including objections that prevented harm, with their own evidence. No personal score settles these questions.
 
 **At the next hearing**, report one result that would change the recommendation, who had to give something up and what is still owed. Transfer each unresolved duty to section 5 with its original date. Trace corrections through section 6 and any change of authority through section 7.
+
+## 9. Consult those who bear the consequences
+
+Start this section when framing the question. Keep the same [public consultation record](public-consultation-record.md) through [all six functions](../docs/CONSULTATIVE_GOVERNANCE.md#six-chances-to-change-a-decision).
+
+- What could a participant still change? Who could initiate an alternative or challenge the roster? Whose time, costs and access needs did the invitation overlook?
+- Which voices are missing? Distinguish the breadth of support, the severity of the burden and the independence of the evidence.
+- Who could correct the office’s summary without passing through its author? When did the reply reach the participant, and was there time to act?
+- Which provision, resource or practice changed? What evidence links the change to the objection? Record any reason for refusal or deferral and the next responsible office.
+- Did the terms change again? Return new burdens to those affected. Carry disputed summaries, unresolved losses and deadlines into sections 5–8. Check delivery directly when possible.

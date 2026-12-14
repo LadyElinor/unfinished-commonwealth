@@ -52,6 +52,18 @@ A fair invitation to every qualified provider can yield no one available at the 
 
 [Utah Code § 26B-6-402(3)–(7)](https://le.utah.gov/xcode/Title26B/Chapter6/C26B-6-S402_2026050620260506.pdf) ties service to appropriations. The ordinary allocation rule considers severity, urgency, a parent’s or guardian’s capacity and time without services. It excepts new appropriations for limited supports. The statute addresses personal choice and permits specified one-time help, including respite. Track that relief separately from ongoing support. A committee should question the adequacy of capacity without selecting individual recipients or encouraging providers to choose the easiest cases.
 
+## Who can correct the account?
+
+Utah already has a [Disabilities Advisory Council](https://dspd.utah.gov/disabilities-advisory-council/). Its membership requirements include a person with a disability or a family member waiting for services. Except for the DSPD director, members need approval from the DHHS executive director. The council brings useful experience. A person should also be able to reach the committee without first obtaining an appointment.
+
+In a broader Utah study of long-term services and supports, the Human Services Research Institute [reported six online listening sessions with 200 attendees in 2024](https://dspd.utah.gov/wp-content/uploads/LTSS_Full-Final-Report.pdf#page=165). Researchers also used interviews, focus groups and anonymous feedback. They [reported low turnout at sessions for older adults and difficulty reaching communities with limited English proficiency](https://dspd.utah.gov/wp-content/uploads/LTSS_Full-Final-Report.pdf#page=167). These findings concern the study’s reach. They cannot establish what the beneficiaries of this appropriation wanted or received.
+
+**Proposed test before the next recommendation.** Give council members and people outside the council the same draft definition of a successful start. Fund accessible ways to reply privately, with interpretation and a route independent of the provider. Include people still waiting and those who stopped trying. Publish which perspectives remain missing.
+
+Return to the hypothetical worker at the start of this review. Suppose a draft records “declined service.” The worker challenges the description. They turned down one shift and still need help. Ask a reviewer outside the original reporting team to check the account with the worker before the committee relies on it. If confirmed, distinguish a declined offer from withdrawal in the proposed measure, revisit any affected counts and notify those who received the earlier summary. An authorized case officer should address the pending need immediately. Correcting a count cannot supply a worker for the missed shift.
+
+Record the proposed wording, the committee’s reasons, any dissent and who can act by the original deadline in the [public consultation record](../examples/public-consultation-record.md). At follow-up, ask when another workable option was offered and whether the person received it. Preserve uncertainty if the person chooses not to respond.
+
 ## Two opportunities to act
 
 **Before the next funding decision.** Ask DHHS and the Office of the Legislative Fiscal Analyst (LFA) for the adopted measure, target and monthly plan before the first 2027 Social Services budget hearing. Compare agreed start dates with first delivery and obtain an explanation of gaps. Preserve the original target beside any replacement. Use existing administrative records first. Estimate the time, accessibility costs and staff required for any new collection.

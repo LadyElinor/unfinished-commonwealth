@@ -86,6 +86,8 @@ Consider Indiana’s 2025 Senate Bill 480. Follow the proposed code provision, I
 
 End with a public record of the objection, the change made or the reason for declining it, the person with authority to act next, the due date and the evidence still owed. Give the affected person a route to challenge that account.
 
+Use the [public consultation record](../examples/public-consultation-record.md) to test an attribution. If a patient organization objected to the proposed exception, record the dated objection, the sponsor’s answer and the amendment that followed. A difference between two texts alone leaves the cause unknown. Give the organization and patients outside it separate routes to correct the account.
+
 ## Compare the promise with the resources
 
 For a second exercise, take one line from [Indiana’s monthly Medicaid reports](https://www.in.gov/fssa/monthly-medicaid-financial-reporting/). Identify the forecast vintage and reconcile timing, changes in policy and the source of the state share before estimating a shortfall. Use [Utah’s stress test](UTAH_LAWMAKING.md) to vary the federal match and the cost of a service separately. The insurance bill above and this Medicaid exercise concern distinct legal and financial arrangements.
