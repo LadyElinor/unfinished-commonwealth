@@ -6,6 +6,10 @@ For the implemented components, reproduction commands and bounded contribution t
 
 The [fixed-trace timing comparison](docs/CHARGED_WORKSHOP_RESULTS.md) and the D1 external policy control now run alongside the historical evaluations. The [N1 warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests paid, fallible consultation against unconditional reservation, a coin and a matched instrument. A communal benefit beyond a fixed policy with equivalent information and independently held-out cases remain open gates.
 
+## Voluntary participation and institutional habits
+
+The [Thursday reading group](docs/THURSDAY_READING_GROUP.md) adds a small deterministic comparison. Its repeated choices follow fixed rules. To study formation, hold tools, authority, observations and costs constant, change only the incentives for resolving a cross-office problem, then test what successors actually do on new cases after the incentive ends. Report missed opportunities, voluntary exits, labor shifted to other people and contrary evidence separately. Keep private relationships outside the evaluator.
+
 ## Decision authority and continuing obligations: proposed procedure
 
 The [procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) and [participant worksheet](examples/decision-review-worksheet.md) assign judgment, finite review, emergency authority and continuing duties under the proposed constitution. They add no runtime authority or new evaluation result. The next work should begin with one bounded service and an identified adopting institution.

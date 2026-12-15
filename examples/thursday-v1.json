@@ -1,0 +1,55 @@
+{
+  "version": "thursday-1",
+  "case": "The other Thursday",
+  "session_minutes": 60,
+  "minimum_continuous_minutes": 45,
+  "budget_credits": 160,
+  "readers": {
+    "Nora": {
+      "account": "I’ve got the book. I want to know what Arthur said when he found out who wrote the letter.",
+      "has_book": true,
+      "busy": [[510, 1050]],
+      "on_call": [],
+      "choices": {"room": "yes", "remote": "yes"}
+    },
+    "Arthur": {
+      "account": "Of course, I’m free to make arrangements.",
+      "has_book": true,
+      "busy": [],
+      "on_call": [[780, 1200]],
+      "choices": {"room": "yes", "remote": "yes"}
+    }
+  },
+  "steps": {
+    "route": {"party": "library", "minutes": 35, "credits": 8, "paid": true},
+    "booking": {"party": "library", "minutes": 20, "credits": 20, "paid": true},
+    "host": {"party": "library", "minutes": 60, "credits": 12, "paid": true},
+    "connection": {"party": "library", "minutes": 15, "credits": 4, "paid": true},
+    "setup": {"party": "Arthur", "minutes": 10, "credits": 0, "paid": false},
+    "key": {"party": "caretaker", "minutes": 15, "credits": 5, "paid": true},
+    "lift": {"party": "engineer", "minutes": 90, "credits": 100, "paid": true},
+    "arrange": {"party": "library", "minutes": 15, "credits": 3, "paid": true},
+    "shift_swap": {"party": "daughter", "minutes": 120, "credits": 0, "paid": false},
+    "respite": {"party": "relief worker", "minutes": 120, "credits": 36, "paid": true}
+  },
+  "coverage": {
+    "shift_swap": {"reader": "Arthur", "start": 1050, "accepted": true, "confirmed": true},
+    "respite": {"reader": "Arthur", "start": 1050, "accepted": true, "confirmed": true}
+  },
+  "plans": {
+    "delivery": {"mode": "delivery", "start": 600, "steps": ["route"], "ready": true, "support": null},
+    "relocation": {"mode": "room", "start": 600, "steps": ["booking", "host"], "ready": true, "support": null},
+    "remote": {"mode": "remote", "start": 1080, "steps": ["connection", "setup", "host"], "ready": true, "support": null},
+    "repair": {"mode": "room", "start": 1080, "steps": ["key", "lift", "arrange", "host"], "ready": true, "support": "shift_swap"}
+  },
+  "rehearsal": [
+    {"swap": true, "respite": true, "remote": true},
+    {"swap": false, "respite": true, "remote": true},
+    {"swap": false, "respite": true, "remote": false},
+    {"swap": false, "respite": false, "remote": true}
+  ],
+  "prior_obligations": [
+    {"id": "missed-discussion", "owner": "librarian", "due": "Tuesday", "evidence": null},
+    {"id": "review-access-next-week", "owner": "branch manager", "due": "Friday", "evidence": null}
+  ]
+}

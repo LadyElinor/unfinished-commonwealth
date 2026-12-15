@@ -14,6 +14,8 @@ The separate [decision procedure supplement](DECISION_AUTHORITY_AND_REVIEW.md) a
 
 We associate to do work that requires more than one intelligence. We may entrust a common budget, elect delegates, commission inquiry, divide work and learn from failure. Those who give a power retain the right to define its limits and recover it. Those who bear its consequences have standing to challenge its use. The office that causes an injury owes an answer while correction can still help. We owe the dead remembrance, the living attention, and the unborn the freedom to become.
 
+The accompanying [guiding principles](PREAMBLE_AND_GUIDING_PRINCIPLES.md) extend this promise to voluntary participation and the habits public institutions cultivate. The [Thursday study](THURSDAY_READING_GROUP.md) illustrates the proposal. Existing delegations, voting rights, qualification tests and machine standing remain unchanged.
+
 ## Article I. Where authority begins
 
 **The Commonwealth has two jurisdictions.** Within the association, members may direct their agents to govern a shared workshop, schedule scarce computing time, adopt methods and commission research under a ratified charter. In public affairs, a community may commission a specified service through its own institutions. A decision affecting a person’s public entitlement, property or liberty requires a named human office with authority for that decision. A machine may assist that office and carry out a precisely authorized ministerial step. It cannot cast the official’s vote or assume the official’s discretion.[^found]

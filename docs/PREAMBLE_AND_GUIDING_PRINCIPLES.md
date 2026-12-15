@@ -14,6 +14,10 @@ Those who grant power retain the right to define its limits and withdraw it. Tho
 
 **We owe the dead remembrance, the living attention, and the unborn the freedom to become themselves.**
 
+We inherit a world we did not make. We received care before we could return it. Each person has worth independent of what they can contribute. Some of the best things in a life, from friendship to shared discovery, can come into being only through the free participation of others.
+
+We will ask what our institutions teach us to become, whose work sustains our conveniences and what our intelligence makes possible. May it enlarge our capacity to understand, to care, to cooperate and to love.
+
 ## Guiding Principles
 
 ### I. Attend to the Overlooked
@@ -40,12 +44,20 @@ When an error is established, its correction must follow the path of its propaga
 
 The completion of an administrative procedure does not signify the end of responsibility. Institutions must remain attentive to uncompensated losses, unmet needs, and outstanding obligations.
 
+### VII. Protect the freedom to join and to leave
+
+Give people a practical opportunity to begin something together. People may decline, disagree, rest or leave without losing essential services or standing. No one owes companionship, affection or a report on their private life.
+
+### VIII. Examine what institutions teach
+
+Follow one person’s journey across offices. Ask which habits the rules reward, who can correct a mistake and what the next person in the job will inherit. Protect the person who takes time to resolve a problem that crosses desks.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**
 
 The purpose of a commonwealth is to create and safeguard the conditions under which every person can more fully realize their humanity and potential, while preserving their freedom to discover for themselves what that means.
 
-Every person should possess sufficient security to refuse, sufficient standing to change public decisions, and sufficient time to live a life of their own choosing.
+Every person should possess sufficient security to refuse, sufficient standing to change public decisions, sufficient time to live a life of their own choosing, and a real opportunity to create something with others.
 
 **May the intelligence we create expand human freedom. May the institutions we establish always remain open to human challenge. May the world we leave to future generations have room for ways of living we have never imagined.**

@@ -6,6 +6,7 @@ The Unfinished Commonwealth studies whether bounded cooperation practices change
 
 | Component | What it establishes | Entry point and evidence |
 | --- | --- | --- |
+| Thursday reading group | Shared time, consent, coverage and cost under four plans and matched alternatives | [Run and challenge the example](THURSDAY_READING_GROUP.md) |
 | Workshop 0.1.3 | A repair and scoped succession retain the original peer deadline miss | `commonwealth/pipeline.py`, [historical evaluation](EVALUATION.md) |
 | D1 contrasting-contract harness | Different contracts require different answers; consultation and refusals consume synthetic time | `commonwealth/study_v1/`, [design](STUDY_V1_DESIGN.md), [results](STUDY_V1_RESULTS.md) |
 | C1c charged comparison | The same fifteen historical traces have different timing consequences under two declared schedules | `commonwealth/measurement_v1/workshop.py`, [results](CHARGED_WORKSHOP_RESULTS.md) |

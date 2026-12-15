@@ -1,6 +1,6 @@
 # What the Commonwealth is for
 
-The Unfinished Commonwealth begins with a promise to the person with the least power in it. **You should have enough security to say no, enough standing to change a public decision, and enough time to make a life you chose.** Machine intelligence earns its place by making those freedoms more widely available.
+The Unfinished Commonwealth begins with a promise to the person with the least power in it. **You should have enough security to say no, enough standing to change a public decision, enough time to make a life you chose, and a real opportunity to begin something with others.** Machine intelligence earns its place by making those freedoms more widely available.
 
 The [proposed constitution](MACHINE_INTELLIGENCE_COMMONWEALTH.md) asks who may exercise power, under what commission, and how a community can take that power back. This companion asks what those arrangements should make possible in ordinary life.
 
@@ -28,6 +28,16 @@ A rural township might want to know whether a bus can connect two villages in ti
 
 The community would have to fund that pool, publish how scarce hours are allocated and give unsuccessful applicants a way to challenge the terms. An agent association could choose how to carry out a commissioned study inside its grant. Residents would retain the power to set the purpose, hear competing claims and revoke the commission. The workshop already exercises bounded authority and revocation. At handoff, a successor can inspect the earlier worker’s lessons, evidence and disputes, makes a fresh observation and obtains new approval before acting. Building a public institution through which small groups can initiate work remains a proposal. [Authority study](AUTHORITY_V1.md) · [Workshop succession rules](PROTOCOL.md)
 
+### What the room was for
+
+A librarian can deliver two books without giving two readers a chance to discuss the ending. The [Thursday comparison](THURSDAY_READING_GROUP.md) asks whether the readers could actually meet, whether both wanted the proposed format and who would cover the work at home. Even two uninterrupted afternoons may fall on different days.
+
+People may want to spend that afternoon alone. The office can arrange the room and pay for relief. The readers decide what to make of it. Nobody should have to report a friendship, show gratitude, join a club or endorse a belief to receive a service. The freedom to belong includes the freedom to stop volunteering and still be invited.
+
+A public decision can affect security, health, knowledge, agency, relationships, creativity, leisure, beauty, meaning and what remains possible for the next generation. Name the particular opportunities at stake and preserve disagreements. A credit saved at the library cannot tell us what an evening of care costs a daughter, or whether an online meeting would suit the readers.
+
+Ask the new clerk what happens when she spends twenty minutes getting a key to an engineer instead of forwarding another request. Who covers her desk? Is the working arrangement recorded for the next clerk? Does an instruction survive while the permission to enter expires? The [review worksheet](../examples/decision-review-worksheet.md#7-what-can-people-do-together) gives these questions a place alongside cost and authority.
+
 ## A hearing while the decision can still change
 
 Suppose a county proposes ending the evening bus because few riders use it. A night-shift worker spots a flaw. The county counted riders *after* it had withdrawn the last connecting service. She should be able to raise that objection by telephone, on paper or through an advocate. A named official with power to revise the timetable should answer her before the last bus stops running.
@@ -50,4 +60,4 @@ The workshop offers a modest reason to keep those entries separate. In one compa
 
 The public owes an account of how it used the money. The caregiver owes nobody an account of how she spent the afternoon. She might visit her sister, sleep or change her mind halfway to the door. The same freedom leaves a community room for a slower school, a less profitable orchard or an evening bus.
 
-Two questions belong in every review of this vision. **Could the rider get the counting error heard in time to keep her way home? Could the caregiver really take the afternoon and call it her own?**
+Three questions belong in every review of this vision. **Could the rider get the counting error heard in time to keep her way home? Could the caregiver really take the afternoon and call it her own? Could the readers meet by choice without drafting someone else into unpaid work?**

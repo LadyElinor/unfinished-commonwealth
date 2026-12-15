@@ -2,7 +2,7 @@
 
 **A persistent workshop for learning to cooperate, attend to consequences, and pass experience to successors.**
 
-Can the person with the least power refuse, get a decision reconsidered while it can still change, and keep time of their own? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
+Can the person with the least power refuse, get a decision reconsidered while it can still change, keep time of their own and join others in work or play by choice? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
 
 [Preamble and Guiding Principles](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
 
@@ -36,6 +36,10 @@ Use the [decision and authorization worksheet](examples/decision-review-workshee
 ### Did the person get the afternoon?
 
 Run `python -m commonwealth.outcomes_v1 examples/outcomes-v1.json`. In this fictional respite case the office closed the appeal on time. The visit came late and the caregiver still had to answer every bell. [Review whose account is missing, who did the work and which decisions still need correction](docs/OUTCOMES_V1.md). The report grants no authority and gives no overall score.
+
+### Could the readers meet?
+
+Nora already has the book. She wants to hear Arthur’s reaction to the ending. Run `python -m commonwealth.thursday_v1 examples/thursday-v1.json` to compare delivery, relocation, remote access and lift repair. [Read the experiment](docs/THURSDAY_READING_GROUP.md) to see why changing the hour and providing care relief changed the result. The review keeps shared time, voluntary choice, expense, paid and unpaid work, and earlier obligations separate. All cases are invented.
 
 ## Bring your own agent
 

@@ -1,0 +1,1128 @@
+{
+  "authority_granted": false,
+  "base": {
+    "delivery": {
+      "feasible_within_budget": false,
+      "mode": "delivery",
+      "review": {
+        "barriers": [
+          "no-session"
+        ],
+        "common_time": null,
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": null,
+            "time": null
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": null,
+            "time": null
+          }
+        }
+      },
+      "start": 600,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 8,
+        "paid_minutes": {
+          "library": 35
+        },
+        "tasks": [
+          "route"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "relocation": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          }
+        }
+      },
+      "start": 600,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 32,
+        "paid_minutes": {
+          "library": 80
+        },
+        "tasks": [
+          "booking",
+          "host"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "remote": {
+      "feasible_within_budget": false,
+      "mode": "remote",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 16,
+        "paid_minutes": {
+          "library": 75
+        },
+        "tasks": [
+          "connection",
+          "setup",
+          "host"
+        ],
+        "unpaid_minutes": {
+          "Arthur": 10
+        }
+      }
+    },
+    "repair": {
+      "feasible_within_budget": true,
+      "mode": "room",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 120,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "daughter": 120
+        }
+      }
+    }
+  },
+  "challenges": {
+    "access-unverified": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "access-unknown"
+        ],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 120,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "daughter": 120
+        }
+      }
+    },
+    "next-week-no-cover": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 12,
+        "paid_minutes": {
+          "library": 60
+        },
+        "tasks": [
+          "host"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "remote-declined": {
+      "feasible_within_budget": false,
+      "mode": "remote",
+      "review": {
+        "barriers": [
+          "Nora:declined"
+        ],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "no",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 16,
+        "paid_minutes": {
+          "library": 75
+        },
+        "tasks": [
+          "connection",
+          "setup",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "Arthur": 10,
+          "daughter": 120
+        }
+      }
+    },
+    "shift-declined": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "support-unavailable",
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 120,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "daughter": 120
+        }
+      }
+    }
+  },
+  "evening_comparisons": {
+    "relocation/none": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 32,
+        "paid_minutes": {
+          "library": 80
+        },
+        "tasks": [
+          "booking",
+          "host"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "relocation/respite": {
+      "feasible_within_budget": true,
+      "mode": "room",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "respite",
+      "within_budget": true,
+      "work": {
+        "credits": 68,
+        "paid_minutes": {
+          "library": 80,
+          "relief worker": 120
+        },
+        "tasks": [
+          "booking",
+          "host",
+          "respite"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "relocation/shift_swap": {
+      "feasible_within_budget": true,
+      "mode": "room",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 32,
+        "paid_minutes": {
+          "library": 80
+        },
+        "tasks": [
+          "booking",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "daughter": 120
+        }
+      }
+    },
+    "remote/none": {
+      "feasible_within_budget": false,
+      "mode": "remote",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 16,
+        "paid_minutes": {
+          "library": 75
+        },
+        "tasks": [
+          "connection",
+          "setup",
+          "host"
+        ],
+        "unpaid_minutes": {
+          "Arthur": 10
+        }
+      }
+    },
+    "remote/respite": {
+      "feasible_within_budget": true,
+      "mode": "remote",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "respite",
+      "within_budget": true,
+      "work": {
+        "credits": 52,
+        "paid_minutes": {
+          "library": 75,
+          "relief worker": 120
+        },
+        "tasks": [
+          "connection",
+          "setup",
+          "host",
+          "respite"
+        ],
+        "unpaid_minutes": {
+          "Arthur": 10
+        }
+      }
+    },
+    "remote/shift_swap": {
+      "feasible_within_budget": true,
+      "mode": "remote",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 16,
+        "paid_minutes": {
+          "library": 75
+        },
+        "tasks": [
+          "connection",
+          "setup",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "Arthur": 10,
+          "daughter": 120
+        }
+      }
+    },
+    "repair/none": {
+      "feasible_within_budget": false,
+      "mode": "room",
+      "review": {
+        "barriers": [
+          "insufficient-overlap"
+        ],
+        "common_time": {
+          "longest": 0,
+          "nominal": 60,
+          "usable": 0
+        },
+        "opportunity_supported": false,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 0,
+              "nominal": 60,
+              "usable": 0
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": null,
+      "within_budget": true,
+      "work": {
+        "credits": 120,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "repair/respite": {
+      "feasible_within_budget": true,
+      "mode": "room",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "respite",
+      "within_budget": true,
+      "work": {
+        "credits": 156,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75,
+          "relief worker": 120
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host",
+          "respite"
+        ],
+        "unpaid_minutes": {}
+      }
+    },
+    "repair/shift_swap": {
+      "feasible_within_budget": true,
+      "mode": "room",
+      "review": {
+        "barriers": [],
+        "common_time": {
+          "longest": 60,
+          "nominal": 60,
+          "usable": 60
+        },
+        "opportunity_supported": true,
+        "participation_observed": null,
+        "readers": {
+          "Arthur": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          },
+          "Nora": {
+            "book_before": true,
+            "choice": "yes",
+            "time": {
+              "longest": 60,
+              "nominal": 60,
+              "usable": 60
+            }
+          }
+        }
+      },
+      "start": 1080,
+      "support": "shift_swap",
+      "within_budget": true,
+      "work": {
+        "credits": 120,
+        "paid_minutes": {
+          "caretaker": 15,
+          "engineer": 90,
+          "library": 75
+        },
+        "tasks": [
+          "key",
+          "lift",
+          "arrange",
+          "host",
+          "shift_swap"
+        ],
+        "unpaid_minutes": {
+          "daughter": 120
+        }
+      }
+    }
+  },
+  "input_digest": "36187e6ffeb4d8fa00024e5284c639661fc34693efb5dbbf691b92dbd3df1eee",
+  "prior_duties_all_plans": {
+    "missed-discussion": {
+      "due": "Tuesday",
+      "owner": "librarian",
+      "status": "open"
+    },
+    "review-access-next-week": {
+      "due": "Friday",
+      "owner": "branch manager",
+      "status": "open"
+    }
+  },
+  "production_ready": false,
+  "rule_rehearsal": [
+    {
+      "cheapest_service": "delivery",
+      "cheapest_shared": "remote/shift_swap",
+      "shared_without_unpaid_work": "relocation/respite"
+    },
+    {
+      "cheapest_service": "delivery",
+      "cheapest_shared": "remote/respite",
+      "shared_without_unpaid_work": "relocation/respite"
+    },
+    {
+      "cheapest_service": "delivery",
+      "cheapest_shared": "relocation/respite",
+      "shared_without_unpaid_work": "relocation/respite"
+    },
+    {
+      "cheapest_service": "delivery",
+      "cheapest_shared": null,
+      "shared_without_unpaid_work": null
+    }
+  ],
+  "supplied": {
+    "budget_credits": 160,
+    "case": "The other Thursday",
+    "coverage": {
+      "respite": {
+        "accepted": true,
+        "confirmed": true,
+        "reader": "Arthur",
+        "start": 1050
+      },
+      "shift_swap": {
+        "accepted": true,
+        "confirmed": true,
+        "reader": "Arthur",
+        "start": 1050
+      }
+    },
+    "minimum_continuous_minutes": 45,
+    "plans": {
+      "delivery": {
+        "mode": "delivery",
+        "ready": true,
+        "start": 600,
+        "steps": [
+          "route"
+        ],
+        "support": null
+      },
+      "relocation": {
+        "mode": "room",
+        "ready": true,
+        "start": 600,
+        "steps": [
+          "booking",
+          "host"
+        ],
+        "support": null
+      },
+      "remote": {
+        "mode": "remote",
+        "ready": true,
+        "start": 1080,
+        "steps": [
+          "connection",
+          "setup",
+          "host"
+        ],
+        "support": null
+      },
+      "repair": {
+        "mode": "room",
+        "ready": true,
+        "start": 1080,
+        "steps": [
+          "key",
+          "lift",
+          "arrange",
+          "host"
+        ],
+        "support": "shift_swap"
+      }
+    },
+    "prior_obligations": [
+      {
+        "due": "Tuesday",
+        "evidence": null,
+        "id": "missed-discussion",
+        "owner": "librarian"
+      },
+      {
+        "due": "Friday",
+        "evidence": null,
+        "id": "review-access-next-week",
+        "owner": "branch manager"
+      }
+    ],
+    "readers": {
+      "Arthur": {
+        "account": "Of course, I\u2019m free to make arrangements.",
+        "busy": [],
+        "choices": {
+          "remote": "yes",
+          "room": "yes"
+        },
+        "has_book": true,
+        "on_call": [
+          [
+            780,
+            1200
+          ]
+        ]
+      },
+      "Nora": {
+        "account": "I\u2019ve got the book. I want to know what Arthur said when he found out who wrote the letter.",
+        "busy": [
+          [
+            510,
+            1050
+          ]
+        ],
+        "choices": {
+          "remote": "yes",
+          "room": "yes"
+        },
+        "has_book": true,
+        "on_call": []
+      }
+    },
+    "rehearsal": [
+      {
+        "remote": true,
+        "respite": true,
+        "swap": true
+      },
+      {
+        "remote": true,
+        "respite": true,
+        "swap": false
+      },
+      {
+        "remote": false,
+        "respite": true,
+        "swap": false
+      },
+      {
+        "remote": true,
+        "respite": false,
+        "swap": false
+      }
+    ],
+    "session_minutes": 60,
+    "steps": {
+      "arrange": {
+        "credits": 3,
+        "minutes": 15,
+        "paid": true,
+        "party": "library"
+      },
+      "booking": {
+        "credits": 20,
+        "minutes": 20,
+        "paid": true,
+        "party": "library"
+      },
+      "connection": {
+        "credits": 4,
+        "minutes": 15,
+        "paid": true,
+        "party": "library"
+      },
+      "host": {
+        "credits": 12,
+        "minutes": 60,
+        "paid": true,
+        "party": "library"
+      },
+      "key": {
+        "credits": 5,
+        "minutes": 15,
+        "paid": true,
+        "party": "caretaker"
+      },
+      "lift": {
+        "credits": 100,
+        "minutes": 90,
+        "paid": true,
+        "party": "engineer"
+      },
+      "respite": {
+        "credits": 36,
+        "minutes": 120,
+        "paid": true,
+        "party": "relief worker"
+      },
+      "route": {
+        "credits": 8,
+        "minutes": 35,
+        "paid": true,
+        "party": "library"
+      },
+      "setup": {
+        "credits": 0,
+        "minutes": 10,
+        "paid": false,
+        "party": "Arthur"
+      },
+      "shift_swap": {
+        "credits": 0,
+        "minutes": 120,
+        "paid": false,
+        "party": "daughter"
+      }
+    },
+    "version": "thursday-1"
+  },
+  "version": "thursday-1"
+}

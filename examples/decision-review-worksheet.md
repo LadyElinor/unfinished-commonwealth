@@ -112,3 +112,36 @@ Use the [outcome review](../docs/OUTCOMES_V1.md) with fictional cases. For actua
 | unknown | unknown | unconfirmed | pending | unknown | unconfirmed |
 
 Trace each further use. Return to the original audience and check whether the correction reached them. Keep the old account and the grounds for revision. Identify any decision still relying on it.
+
+## 7. What can people do together?
+
+Use these questions when a change affects a shared opportunity. A person can decline any invitation or conversation and retain standing. Ask only for information needed to arrange access. Never grade affection, participation or character.
+
+| Movement | Question for the reviewer |
+| --- | --- |
+| Awareness | What am I assuming a successful outcome would look like? |
+| Attention | Follow the whole route across offices. Who stopped trying? Who covers the shift, arranges transport or fixes an error? |
+| Truth | Which parts of the account would the participants correct? What evidence would change the decision? |
+| Love | Whose good have we overlooked? What can a person still receive if they cannot contribute? |
+| Wisdom | Can people use the opportunity together at a time and in a form each freely accepts? Which alternatives protect solitude and dissent? |
+| Responsibility | Who can arrange help now, fund it and check that it worked before the opportunity passes? |
+| Communion | What can people make together here? What must remain theirs alone to decide or disclose? |
+
+### Follow the work across desks
+
+| Step and office | What the person must do next | Paid and unpaid work, by whom | Delay or conflict with another step | Who can change the arrangement and by when? |
+| --- | --- | --- | --- | --- |
+| unknown | unknown | unknown | unknown | unassigned |
+
+Keep the costs of access separate from the shared activity itself. Check the overlap of usable hours, including travel and interruptions. Compare a different hour or venue with the same support. Who is free to refuse the extra work? Who can fund a substitute? What opportunities for security, health, learning, agency, relationships, creation, rest, beauty, meaning or future choice change? Preserve competing accounts without a total score.
+
+### Separate justice, mercy and repair
+
+1. What happened, according to whom, and what remains disputed?
+2. Which actions, omissions or arrangements contributed?
+3. Who could reasonably have acted otherwise, with what knowledge and authority? Leave blame open when evidence runs out.
+4. Who can provide immediate protection or relief while responsibility is disputed?
+5. What restoration remains due, who owes it and what would demonstrate delivery? Nobody owes forgiveness, renewed contact or trust.
+6. What must change to prevent recurrence? What habits does today’s rule reward? Could a successor sustain the improvement without inheriting expired permissions or assuming another volunteer shift?
+
+Carry each unresolved duty back to section 5 with its original deadline. See the [Thursday case](../docs/THURSDAY_READING_GROUP.md) and [seven movements in The Commonplace](https://the-commonplace-book.owonm.chatgpt.site/#/what-we-can-only-make-together/seven-movements).
