@@ -186,3 +186,11 @@ Keep the costs of access separate from the shared activity itself. Check the ove
 6. What must change to prevent recurrence? What habits does today’s rule reward? Could a successor sustain the improvement without inheriting expired permissions or assuming another volunteer shift?
 
 Carry each unresolved duty back to section 5 with its original deadline. See the [Thursday case](../docs/THURSDAY_READING_GROUP.md) and [seven movements in The Commonplace](https://the-commonplace-book.owonm.chatgpt.site/#/what-we-can-only-make-together/seven-movements).
+
+### Who still owes follow-up? · Principle XII
+
+- Who still owes follow-up? Identify the sending office, proposed successor, specific work, deadline and fallback if nobody answers.
+- What dated evidence shows the successor accepted this task, has authority and can deliver in time? Separate a promise from staffed capacity.
+- Who relied on the promise? Which alternative might close, and when must someone check or restore it?
+- If the plan changed, who corrected the message, who received it and who still needs to be reached safely?
+- What did the affected person receive and when? Separate dispatch, arrival and usable help. Record outstanding loss, responsible office and next review.

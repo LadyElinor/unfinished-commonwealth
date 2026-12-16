@@ -68,6 +68,10 @@ People under review have a right to answer. They must never have the last word o
 
 When a decision harms someone, follow responsibility as far as the power to change it reached. Ask who gave the order, who could object safely and who paid the price while the case was heard. Give everyone a fair hearing. Require an independent explanation when protection, costs or consequences differ. Even where no one merits punishment, someone may still be owed repair.
 
+### XII. Keep responsibility through a handoff
+
+A person waiting for help should know who will call back. The sending office remains answerable until a named successor accepts the specific work, has current authority and shows it can act in time. Preserve a fallback while it can still help. When a promise fails, reach the people who relied on it and check what they actually received. A late service can leave a loss that someone still owes them help to repair.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

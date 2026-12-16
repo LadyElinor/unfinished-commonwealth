@@ -181,3 +181,11 @@ to see Conditional. A later acknowledgment also leaves that dispute open.
 Dispatch alone gives Unknown. Acknowledgment means separate evidence of
 awareness, such as direct contact, independent of the disputed delivery channel.
 Source identifiers and independence are supplied by the operator.
+
+## Who still owes the ride?
+
+A fictional rider needs a lift by tick 10. At tick 6 the duty office must check the backup, which needs four ticks. A dispatcher promises a ride. If the backup closes while two desks each assume the other has taken over, the rider loses a real option.
+
+Run `python examples/continuity_review.py` from the repository root. The example holds the original deadline fixed. It checks a single proposed transfer from the local desk to the regional desk. Compare the review at tick 6 with a later observation. Once accepted, the receiving desk owns follow-up even if it subsequently loses capacity. It must escalate or arrange a fresh handoff. The example cannot authorize either desk to act. It illustrates the proposed rule separately from the SQLite workshop and its verified keeper transitions.
+
+**Historical motivation.** In [Senate hearing 109-591, pp. 28–29](https://www.govinfo.gov/content/pkg/CHRG-109shrg26744/pdf/CHRG-109shrg26744.pdf#page=32), Philip Parr described waiting for orders during the Katrina evacuation. The [Senate investigation, p. 512, note 478](https://www.govinfo.gov/content/pkg/CRPT-109srpt322/pdf/CRPT-109srpt322.pdf#page=518) found he misunderstood who was in charge of the Superdome evacuation. This is evidence of a reported expectation. It cannot establish a personal cancellation order or how much earlier a particular person could have left. The example’s times and offices are invented.
