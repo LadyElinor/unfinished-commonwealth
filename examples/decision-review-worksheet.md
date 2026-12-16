@@ -194,3 +194,10 @@ Carry each unresolved duty back to section 5 with its original deadline. See the
 - Who relied on the promise? Which alternative might close, and when must someone check or restore it?
 - If the plan changed, who corrected the message, who received it and who still needs to be reached safely?
 - What did the affected person receive and when? Separate dispatch, arrival and usable help. Record outstanding loss, responsible office and next review.
+
+## Reciprocal urgency
+
+- What opportunity closes first for the institution and for the person affected? Record both deadlines and the evidence for each.
+- Who could pause expansion or change the terms? Record the original objection, the answer, the resulting change or reason for declining it, and who can review that answer.
+- What interim protection can start today? Count shared staff and systems once under simultaneous demand. Record any shortfall and the last time a fallback can still work.
+- Compare time to approve with time from credible warning to protection. What arrived before the deadline? Who owns any unresolved loss, and when will they check again?

@@ -2,6 +2,8 @@
 
 **A persistent workshop for learning to cooperate, attend to consequences, and pass experience to successors.**
 
+[Who could tell him no?](docs/INDIANA_DECISIONS.md) tests reciprocal urgency against three Indiana decisions and a shared staffing exercise.
+
 Can the person with the least power refuse, get a decision reconsidered while it can still change, keep time of their own and join others in work or play by choice? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
 
 [Preamble and Guiding Principles](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)

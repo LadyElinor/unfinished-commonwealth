@@ -189,3 +189,10 @@ A fictional rider needs a lift by tick 10. At tick 6 the duty office must check 
 Run `python examples/continuity_review.py` from the repository root. The example holds the original deadline fixed. It checks a single proposed transfer from the local desk to the regional desk. Compare the review at tick 6 with a later observation. Once accepted, the receiving desk owns follow-up even if it subsequently loses capacity. It must escalate or arrange a fresh handoff. The example cannot authorize either desk to act. It illustrates the proposed rule separately from the SQLite workshop and its verified keeper transitions.
 
 **Historical motivation.** In [Senate hearing 109-591, pp. 28–29](https://www.govinfo.gov/content/pkg/CHRG-109shrg26744/pdf/CHRG-109shrg26744.pdf#page=32), Philip Parr described waiting for orders during the Katrina evacuation. The [Senate investigation, p. 512, note 478](https://www.govinfo.gov/content/pkg/CRPT-109srpt322/pdf/CRPT-109srpt322.pdf#page=518) found he misunderstood who was in charge of the Superdome evacuation. This is evidence of a reported expectation. It cannot establish a personal cancellation order or how much earlier a particular person could have left. The example’s times and offices are invented.
+
+
+## Reciprocal urgency
+
+Apply [principle XIII](PREAMBLE_AND_GUIDING_PRINCIPLES.md) whenever a decision accelerates a launch, rollout or transfer. A warning can warrant temporary protection before responsibility is settled. Record who has authority to provide it. Urgency alone grants no new powers. Compare the consequence of each delay, without assuming that two tasks should take the same number of hours.
+
+[Who could tell him no?](INDIANA_DECISIONS.md) pairs a recorded objection with a pilot failure and a tuition claim. Use the [worksheet](../examples/decision-review-worksheet.md) before reading the worked exercise.

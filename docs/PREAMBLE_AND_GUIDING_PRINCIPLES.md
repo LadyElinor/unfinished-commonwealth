@@ -72,6 +72,10 @@ When a decision harms someone, follow responsibility as far as the power to chan
 
 A person waiting for help should know who will call back. The sending office remains answerable until a named successor accepts the specific work, has current authority and shows it can act in time. Preserve a fallback while it can still help. When a promise fails, reach the people who relied on it and check what they actually received. A late service can leave a loss that someone still owes them help to repair.
 
+### XIII. Act in time and correct harm with equal urgency
+
+When delay can cost someone a real opportunity, weigh the cost of waiting alongside the risk of acting. Name who can change course and when the chance to help expires. Give credible warnings the urgency given to launch. Preserve objections, explain what changed and check that help reached the person in time. When several people rely on the same staff or equipment, show how many can actually be served together and who will cover the gap.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**
