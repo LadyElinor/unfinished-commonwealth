@@ -52,6 +52,12 @@ Give people a practical opportunity to begin something together. People may decl
 
 Follow one person’s journey across offices. Ask which habits the rules reward, who can correct a mistake and what the next person in the job will inherit. Protect the person who takes time to resolve a problem that crosses desks.
 
+### IX. Keep the evidence within reach
+
+No institution exercising consequential power over another person should have exclusive control of the evidence by which its conduct may later be judged.
+
+A person who challenges a decision must be able to reach someone independent who can recover the reasons, hear what was left out and seek a remedy while it can still help. Keep dissent and corrections with the decision. Protect private lives by retaining only what the law permits and the review requires, for a limited time.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

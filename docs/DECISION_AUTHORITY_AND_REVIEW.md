@@ -23,6 +23,12 @@ The proposed constitution has two jurisdictions. Association decisions use the v
 
 Appointments to evidence and review offices require published competence and conflict rules. Examine effective control over their funding, records, credentials, staffing and publication, as Article VI requires. An assertion of independence is evidence to examine. Affected people need practical help to submit information, challenge the framing and reach the reviewer.
 
+### Can the evidence survive a refusal?
+
+Apply Article VI before relying on a custodian. In a rehearsal with synthetic records, have the deciding office withdraw access to its systems. Ask the custodian to retrieve the original decision, a contrary account and a later correction, and to give the affected person a lawful, usable explanation before the consequence deadline. Check who can revoke credentials, erase copies or block disclosure. A second copy under the same administrator fails this test. A successful retrieval establishes availability. The reviewer must still check accuracy and omissions.
+
+**Worked example.** A respite provider records a visit as complete. The caregiver says she remained on call. When the provider closes its portal, the reviewer can retrieve only an invoice. The invoice supports billing. Whether the caregiver had time off remains unresolved. The reviewer accepts her account directly, records the missing handover and asks the duty officer to consider substitute care before the next shift. A later correction stays linked to the original entry. The duty to check what relief reached her remains open.
+
 ### Finality and reopening
 
 The founding schedule must identify the last ordinary administrative reviewer and the judicial route before a case begins. It must state what each can change. Repeated disagreement alone does not restart a completed case indefinitely. Material new evidence, changed circumstances or a qualifying rights violation can justify reopening under published rules. A challenge to an individual application and a proposal to amend the policy have different routes.

@@ -39,6 +39,14 @@ Fill this for one proposed change. Record `unknown`, `unassigned` or `not observ
 - Emergency trigger, authorized temporary scope, notice, independent review and expiry:
 - Resources for review, interim help and continuity; what happens if capacity is unavailable:
 
+### Independent custody of evidence (Article VI)
+
+- Who accepted the minimum lawful record, when, and with what receipt? Identify the original reasons, sources, dissent, replies and linked corrections by reference.
+- Who controls deletion, credentials and release? In a synthetic refusal test, what could the custodian retrieve without the deciding office, and when?
+- How can the person submit missing evidence directly, get a usable account and challenge withheld material before the consequence deadline?
+- What is missing or disputed? Who will seek other evidence, consider interim relief and return to the person by what date?
+- Who may inspect the record? State the purpose, lawful disposal date, independent reviewer and grounds and expiry for any extension.
+
 ## 3. Evidence and a specific pathway to harm
 
 | Claim or step in the pathway | Dated source or observation | Status: observed / established mechanism / extrapolated / unresolved | Contrary evidence, dependency and missing condition |
