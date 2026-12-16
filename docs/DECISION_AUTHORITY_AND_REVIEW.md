@@ -69,6 +69,18 @@ Use Principle X and Article VI. Keep a dated chain from submitted finding to pro
 
 A missing signature leaves authorship open. A difference between versions establishes a change. A finding of improper interference requires evidence of the duty, the actor’s conduct and its effect.
 
+### Who bore the consequences?
+
+Apply Principle XI across connected decisions. Start with the person harmed. Trace the decisions on either side of the published finding. Was a disputed factual premise used first to authorize conduct and later to excuse it? Who could test it independently? Record what actually passed between offices. Shared employment alone cannot establish influence.
+
+**Continue the fictional respite case.** The provider paid for its manager’s lawyer. A worker who reported the missed visit lost shifts during an inquiry into how she shared a record. The family spent another night without relief. Open three separate questions about service delivery, confidentiality and possible retaliation. Preserve the rota, earlier staffing plans, messages, invoices and a protected account from the family. Make safe replacement care available while review proceeds.
+
+- If an earlier rota already cut the shifts, revise the inference of retaliation. Check who could restore earnings and whether the family received care.
+- If a dated instruction links the cut to the report, preserve it and seek independent review of the manager and any authorizer. Allow a response. Keep patient details protected.
+- If a junior worker followed instructions, trace who wrote and supervised them. Give reasons for closing each branch. A decision to forgo discipline leaves repair open until delivery is verified.
+
+The [Atlas case](https://relay-evidence-atlas.owonm.chatgpt.site/consequences.html) illustrates the method. This is a manual review standard. No draft can establish liability or authorize a sanction.
+
 ## 2. A fair allocation can leave an outstanding obligation
 
 Equal standing remains unconditional even when capacity is insufficient. A dependable promise needs resources and a plan for shortage. Investigate which constraints are physical, which are temporary and which might be relieved through changes in organization or access. Allocate what exists fairly while working to improve capacity.

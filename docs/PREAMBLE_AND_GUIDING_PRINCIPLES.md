@@ -64,6 +64,10 @@ An office must gain no advantage from unjustifiably failing to make, keep or sha
 
 People under review have a right to answer. They must never have the last word over what investigators conclude or whether the findings reach those entitled to hear them. Keep the original, explain material changes and protect dissent. Let an independent reviewer hear challenges to secrecy or delay. Check what people actually received.
 
+### XI. Symmetry of accountability
+
+When a decision harms someone, follow responsibility as far as the power to change it reached. Ask who gave the order, who could object safely and who paid the price while the case was heard. Give everyone a fair hearing. Require an independent explanation when protection, costs or consequences differ. Even where no one merits punishment, someone may still be owed repair.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

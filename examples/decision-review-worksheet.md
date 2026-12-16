@@ -70,6 +70,16 @@ Repeat for each material finding. Use safe references to protected records.
 - Where can investigators lodge dissent safely? Record lawful limits, the least restrictive alternative, appeal route, expiry and substitute publisher.
 - What version actually reached which audience, when and with what proof? Who will notify earlier recipients of corrections and check delivery?
 
+### Who bore the consequences? (Principle XI)
+
+Repeat for each affected party. Use safe record references. Distinguish allegations, admissions, decisions and delivered remedies. Mark missing evidence unknown.
+
+- Which decisions shaped the outcome? For each, name the actor, date, power to intervene, evidence and actual use of that power.
+- Which cases are comparable? Contrast authority, conduct, harm, evidence, forum and standard. What would justify different treatment?
+- Who paid for counsel or lost time, income, privacy or liberty? Who received protection, advances or reimbursement? Separate eligibility, billing and payment.
+- Who set the scope, selected records, referred or declined action, or overruled a recommendation? Trace supervision, dissent, conflicts and dated recusals.
+- Who still bears a loss? Record the independent reviewer, safe challenge route, remedy owner, deadline, proof of delivery and evidence that would reopen review.
+
 ## 3. Evidence and a specific pathway to harm
 
 | Claim or step in the pathway | Dated source or observation | Status: observed / established mechanism / extrapolated / unresolved | Contrary evidence, dependency and missing condition |
