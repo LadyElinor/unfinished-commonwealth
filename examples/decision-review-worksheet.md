@@ -60,6 +60,16 @@ Use safe references only. Repeat for each contested decision.
 
 Record separate findings on the duty to keep evidence and the underlying claim. A missing record alone settles neither. Carry unresolved questions and the original deadline to the successor.
 
+### Independence of findings (Principle X)
+
+Repeat for each material finding. Use safe references to protected records.
+
+- What did investigators submit? Give the finding ID, dated version, evidence, uncertainty, dissent and independent receipt.
+- Compare the earlier and released wording, including omissions. Who proposed, approved or disputed each change, when and why? Cite each attribution or mark it unknown.
+- Who can delay, redact, replace or release the report in practice? Who independently decides objections, under what authority and by what deadline?
+- Where can investigators lodge dissent safely? Record lawful limits, the least restrictive alternative, appeal route, expiry and substitute publisher.
+- What version actually reached which audience, when and with what proof? Who will notify earlier recipients of corrections and check delivery?
+
 ## 3. Evidence and a specific pathway to harm
 
 | Claim or step in the pathway | Dated source or observation | Status: observed / established mechanism / extrapolated / unresolved | Contrary evidence, dependency and missing condition |

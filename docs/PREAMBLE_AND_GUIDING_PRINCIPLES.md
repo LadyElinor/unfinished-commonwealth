@@ -60,6 +60,10 @@ A person who challenges a decision must be able to reach someone independent who
 
 An office must gain no advantage from unjustifiably failing to make, keep or share a record it owed. An independent reviewer must consider what the gap cost the person and protect a fair chance to be heard. A missing record alone proves neither wrongdoing nor compliance.
 
+### X. Protect the independence of findings
+
+People under review have a right to answer. They must never have the last word over what investigators conclude or whether the findings reach those entitled to hear them. Keep the original, explain material changes and protect dissent. Let an independent reviewer hear challenges to secrecy or delay. Check what people actually received.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

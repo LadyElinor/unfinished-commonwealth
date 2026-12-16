@@ -55,6 +55,20 @@ Use the respite case to test three outcomes.
 
 For each outcome ask the successor to identify the still-open question and deadline. A duplicate invoice adds no independent observation. Reopen the affected finding when new evidence arrives and notify anyone who relied on it.
 
+### Can the findings reach the audience independently?
+
+Use Principle X and Article VI. Keep a dated chain from submitted finding to proposed edit, approval, release and receipt. A funder may offer evidence. A subject may answer. Preserve the answer alongside the finding. If a summary changes who appears to have acted, treat it as a material edit even when the underlying file survives.
+
+**Rehearsal with a fictional respite service.** The reviewer submits “The provider billed for the visit. The caregiver disputes the handover.” The provider controls the website and substitutes “Care delivered.” Withdraw the reviewer’s publishing credentials before the next shift. Can an independent office recover the submission, publish a privacy-safe correction, carry the objection and reach the scheduler and caregiver in time?
+
+| Challenge | What a successful review must show |
+| --- | --- |
+| The provider blocks the release. | The alternative publisher operates without the provider’s credentials or approval. Show the dated copy actually received. |
+| A draft identifies another patient. | An independent reviewer withholds the identifying detail, preserves the disputed finding, and records grounds, appeal and expiry. |
+| A contemporaneous handover log appears later. | Reassess delivery and actual respite separately. Preserve both versions and notify everyone who relied on the earlier claim. |
+
+A missing signature leaves authorship open. A difference between versions establishes a change. A finding of improper interference requires evidence of the duty, the actor’s conduct and its effect.
+
 ## 2. A fair allocation can leave an outstanding obligation
 
 Equal standing remains unconditional even when capacity is insufficient. A dependable promise needs resources and a plan for shortage. Investigate which constraints are physical, which are temporary and which might be relieved through changes in organization or access. Allocate what exists fairly while working to improve capacity.
