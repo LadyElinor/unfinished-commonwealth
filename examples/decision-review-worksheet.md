@@ -47,6 +47,19 @@ Fill this for one proposed change. Record `unknown`, `unassigned` or `not observ
 - What is missing or disputed? Who will seek other evidence, consider interim relief and return to the person by what date?
 - Who may inspect the record? State the purpose, lawful disposal date, independent reviewer and grounds and expiry for any extension.
 
+### Review the act and the record separately
+
+Use safe references only. Repeat for each contested decision.
+
+- Who authorized and carried out the act? Give the date, affected party and source for each step.
+- Who created, classified, held, interpreted, released or disposed of each record? Give dated references, duties and limits on access.
+- Who can block retrieval or review? Test independent access after refusal. Which copies trace to the same observation?
+- What was expected? Record the search scope, dates and replies. Distinguish unsearched, unlocated, withheld, never created and destroyed. Cite evidence for each status.
+- Who independently reviews the gap? Record the duty, justification, impact on the challenge, disputed facts and appeal route.
+- What alternate evidence or timely protection can the reviewer secure? Name the owner, deadline, delivery check and condition for reopening.
+
+Record separate findings on the duty to keep evidence and the underlying claim. A missing record alone settles neither. Carry unresolved questions and the original deadline to the successor.
+
 ## 3. Evidence and a specific pathway to harm
 
 | Claim or step in the pathway | Dated source or observation | Status: observed / established mechanism / extrapolated / unresolved | Contrary evidence, dependency and missing condition |

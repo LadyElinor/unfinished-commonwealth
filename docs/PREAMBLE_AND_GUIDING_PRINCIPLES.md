@@ -58,6 +58,8 @@ No institution exercising consequential power over another person should have ex
 
 A person who challenges a decision must be able to reach someone independent who can recover the reasons, hear what was left out and seek a remedy while it can still help. Keep dissent and corrections with the decision. Protect private lives by retaining only what the law permits and the review requires, for a limited time.
 
+An office must gain no advantage from unjustifiably failing to make, keep or share a record it owed. An independent reviewer must consider what the gap cost the person and protect a fair chance to be heard. A missing record alone proves neither wrongdoing nor compliance.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

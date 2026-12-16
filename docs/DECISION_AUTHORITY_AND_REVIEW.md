@@ -41,6 +41,20 @@ The deadline follows the threatened consequence. Name the last date relief can h
 
 Use Article VII's predelegated stop and continuity powers. A designated duty officer may act within those powers before an ordinary hearing when waiting threatens serious harm. Record the grounds, affected capability, continuing service, notification, review deadline and expiry. Renewal requires the independent decision specified in the mandate. A stop creates no new spending, surveillance or jurisdictional power; it must not wait for completion of this worksheet.
 
+### When the deciding office also controls the record
+
+Trace the act and the record separately. Link each step by decision ID, record ID, actor, date and source. A person may control a file without having authorized the act. Flag common control of action, evidence and appeal for independent review. Record a conflict as a reason to check independence. It establishes no motive.
+
+Use the respite case to test three outcomes.
+
+| What the reviewer can establish | Required response | What stays open |
+| --- | --- | --- |
+| A portal search returned nothing. | Record the query, period, custodian and next search. Accept the caregiver’s account now. | Whether the handover was recorded elsewhere. |
+| A privacy rule protects another patient’s details. | Check the basis independently and supply a lawful extract or confidential review before the shift. | Whether the handover took place. |
+| An audit establishes that the provider breached its duty to keep the handover. | Record the breach separately. Prevent denial based solely on the gap, obtain substitute evidence and decide interim care in time. | Whether the service was delivered, whether anyone intended concealment and what relief reached the caregiver. |
+
+For each outcome ask the successor to identify the still-open question and deadline. A duplicate invoice adds no independent observation. Reopen the affected finding when new evidence arrives and notify anyone who relied on it.
+
 ## 2. A fair allocation can leave an outstanding obligation
 
 Equal standing remains unconditional even when capacity is insufficient. A dependable promise needs resources and a plan for shortage. Investigate which constraints are physical, which are temporary and which might be relieved through changes in organization or access. Allocate what exists fairly while working to improve capacity.
