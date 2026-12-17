@@ -8,6 +8,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Preamble and Guiding Principles](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
 
+[Can the promises be kept together?](docs/JOINT_REALIZABILITY.md) supplements decision review with a joint resource and timing witness, without changing execution authority.
+
 ## Where to start
 
 | Part | What you can do here |

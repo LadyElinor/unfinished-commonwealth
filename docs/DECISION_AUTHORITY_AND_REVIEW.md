@@ -6,6 +6,8 @@ The [civic vision](WHAT_THE_COMMONWEALTH_IS_FOR.md) begins with the person who h
 
 Use the [decision and authorization worksheet](../examples/decision-review-worksheet.md) for one proposed change. Keep private records and credentials out of a public copy. Completing the worksheet does not satisfy an admission gate, establish legal validity, or create an execution capability.
 
+**Bundle feasibility:** Before relying on several commitments at once, apply the [typed relational coherence and joint-feasibility review](JOINT_REALIZABILITY.md). Preserve separate warrants; require one common resource/time witness or document an unresolved conflict and continuing duties. This review does not grant authority or delay a predelegated emergency stop.
+
 ## 1. Assign judgment before asking people to accept a duty
 
 Purpose, evidence, fair burdens and bounded authority are criteria. A procedure must also name the decision maker, the sequence, the review route and the point at which a decision takes effect.

@@ -76,6 +76,10 @@ A person waiting for help should know who will call back. The sending office rem
 
 When delay can cost someone a real opportunity, weigh the cost of waiting alongside the risk of acting. Name who can change course and when the chance to help expires. Give credible warnings the urgency given to launch. Preserve objections, explain what changed and check that help reached the person in time. When several people rely on the same staff or equipment, show how many can actually be served together and who will cover the gap.
 
+### XIV. Keep promises jointly realizable
+
+Before relying on several commitments, show how they can be kept together with the people, time, resources and authority actually available. Shared purpose does not erase individual distinction or standing. Where commitments conflict, preserve the unresolved claims, assign responsibility for correction and protect the freedom to refuse. A feasible plan does not establish consent, fairness or fulfillment.
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**
