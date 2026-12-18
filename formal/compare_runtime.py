@@ -442,6 +442,40 @@ def review_checks(checks):
                          f"{variant} {boolean(coin)} = ⟨{', '.join(coords)}⟩")
 
 
+def statutory_checks(checks):
+    from commonwealth.statutory_v1 import handoff, meeting, range_review
+    packet = json.loads((HERE.parent / "examples/statutory-change-v1.json").read_text())
+    work = packet["work"]
+    for tick, survival, variant in itertools.product(
+            (1, 4, 5, 6, 7, 8, 9, 10), ("preserved", "unresolved", "discharged"),
+            ("original", "overlap", "different", "rescued")):
+        grants = list(work["mandates"])
+        if variant == "overlap":
+            grants *= 2
+        elif variant == "different":
+            grants = [g | {"scope": g["scope"] | {"act": "discuss"}} for g in grants]
+        elif variant == "rescued":
+            grants[1] = grants[1] | {"valid_from": 6}
+        result = handoff(work | {"survival": survival, "mandates": grants}, tick)
+        w = f"⟨1,2,3,{work['due']},{work['useful_until']},.{survival},1⟩"
+        ms = ",".join(f"⟨{1 if g['scope'] == work['request'] else 2},{g['valid_from']},"
+                      f"{g['valid_until']},{option(g['revoked_at'])}⟩" for g in grants)
+        checks.assert_eq("statutory handoff",
+                         f"Statutory.timely {w} [{ms}] {tick} = {boolean(result['timely_scope_match'])} ∧ "
+                         f"Statutory.follows {w} = {boolean(result['follow_up'])}")
+    for p in range(1, 13):
+        for route, formula in (("ordinary", f"(2 * {p} + 2) / 3"),
+                               ("required_closure", f"{p} / 2 + 1")):
+            result = meeting(packet["meeting"] | {"present": p, "yes": 0, "route": route})
+            checks.assert_eq("statutory vote", f"{formula} = {result['closure_vote_threshold']}")
+    record = packet["citation"]
+    wanted = list(range(record["first"], record["last"] + 1))
+    for candidate, row in zip(record["candidates"], range_review(record)["comparisons"], strict=True):
+        complete = not row["missing"] and not row["repeated"]
+        checks.assert_eq("statutory range",
+                         f"Statutory.complete {candidate['children']} {wanted} = {boolean(complete)}")
+
+
 def main():
     subprocess.run(["lake", "build"], cwd=HERE, check=True)
     checks = Checks()
@@ -451,6 +485,7 @@ def main():
     assert checks.seen_actions == set(engine.FIELDS)
     institutions(checks)
     review_checks(checks)
+    statutory_checks(checks)
     checks.lines.append("end RuntimeComparison")
     path = HERE / ".lake" / "RuntimeComparison.lean"
     path.write_text("\n".join(checks.lines) + "\n", encoding="utf-8")

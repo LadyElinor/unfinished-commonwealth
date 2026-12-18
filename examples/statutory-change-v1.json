@@ -1,0 +1,27 @@
+{
+  "schema": "statutory-change-1",
+  "slot": 5,
+  "citation": {
+    "printed": "17-62-203", "first": 10, "last": 12,
+    "candidates": [
+      {"locator": "17-52a-203", "version": "Utah XML retrieved 2026-12-18", "children": [1,2,3,4,5,6,7,8,9]},
+      {"locator": "17-52a-204", "version": "Utah XML retrieved 2026-12-18", "children": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+    ]
+  },
+  "work": {
+    "original": "ride register 42", "proposed": "mobility register 87",
+    "owner": "Town service desk", "review_by": 8, "due": 9, "useful_until": 6,
+    "survival": "preserved", "basis": "Fictional transfer order, paragraph 2",
+    "request": {"actor":"dispatcher","act":"book","matter":"ride-42","revision":"r1"},
+    "mandates": [
+      {"scope":{"actor":"dispatcher","act":"book","matter":"ride-42","revision":"r1"},
+       "valid_from":1,"valid_until":9,"revoked_at":5},
+      {"scope":{"actor":"dispatcher","act":"book","matter":"ride-42","revision":"r1"},
+       "valid_from":8,"valid_until":10,"revoked_at":null}
+    ]
+  },
+  "meeting": {
+    "motion":"close_meeting","route":"ordinary","present":5,"yes":3,
+    "quorum":true,"noticed_open":true,"permitted_purpose":true
+  }
+}

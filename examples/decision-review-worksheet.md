@@ -201,3 +201,12 @@ Carry each unresolved duty back to section 5 with its original deadline. See the
 - Who could pause expansion or change the terms? Record the original objection, the answer, the resulting change or reason for declining it, and who can review that answer.
 - What interim protection can start today? Count shared staff and systems once under simultaneous demand. Record any shortfall and the last time a fallback can still work.
 - Compare time to approve with time from credible warning to protection. What arrived before the deadline? Who owns any unresolved loss, and when will they check again?
+
+## When the rule or office changes
+
+Use [the ride and the vote](../docs/STATUTORY_CHANGE.md) before relying on a changed reference.
+
+- Preserve the original passage, version, operative date and every cited subdivision. Who can settle a disputed replacement, and what evidence would reverse it?
+- Which duty survives, which prerequisite limits power, and who owns the unanswered question? Record the first deadline, last useful opportunity, earlier review time and fallback.
+- What exact act was voted on? Record quorum, eligible members, attendance, named votes, exceptions, notice and what remains prohibited.
+- Which current grant covers this actor, act, matter and revision? Who can intervene before a missed opportunity becomes a claim for repair?

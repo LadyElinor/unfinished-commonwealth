@@ -33,6 +33,8 @@ Real-world benefit remains an open question. A small transit pilot could follow 
 
 ## Decisions, risk and remaining duties
 
+[Who still owes the ride?](docs/STATUTORY_CHANGE.md) tests what survives a change of register, why the next mandate may arrive too late and what a meeting vote actually covers.
+
 The [decision procedure supplement](docs/DECISION_AUTHORITY_AND_REVIEW.md) assigns evidence assessment, policy choice, case authorization and rights review to explicit offices under the proposed constitution. It specifies a finite review route, an account of severe-risk claims, and proposed AI permission, stop, fallback and renewal responsibilities. **Even a justified decision can leave a serious loss and an outstanding obligation.**
 
 Use the [decision and authorization worksheet](examples/decision-review-worksheet.md) to examine one proposed change and record who still owes what. These are design and participant-review tools; they grant no authority, change no runtime controls and establish no production or real-world efficacy claim.

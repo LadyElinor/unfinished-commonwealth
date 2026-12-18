@@ -18,6 +18,7 @@ The arithmetic and succession witnesses are in [Cases.lean](Commonwealth/Cases.l
 | [Procedure, authority and Assembly](Commonwealth/Institutions.lean) | Material-bound notice, a full response window, local mandate scope and timing, chamber quorum, the seat denominator for overrides and amendments, and member ratification. Each belongs to its own extension. |
 | [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. Advance disclosure requires a documented departure and a dated notice covering the exact promise and change revision. Equal ticks leave order unknown. |
 | [Source structure](Commonwealth/Corpus.lean) | Each mapped claim binds a document heading, a Python declaration, the reviewed Lean theorem, and its expected proposition. |
+| [Statutory change](Commonwealth/Statutory.lean) | Continuing follow-up, scoped authority, competing clocks, range coverage and voting thresholds. [Exercise](../docs/STATUTORY_CHANGE.md) |
 
 A time boundary matters here. A workshop proposal expires **at** its expiry tick. An A1 mandate is still active **through** its last valid slot, subject to its other conditions. Applying one comparison operator to both rules changes behavior.
 
@@ -60,7 +61,7 @@ The proof regression runs in a disposable copy. It verifies that ordinary builds
 
 ## Verification record
 
-All 42 public named theorems in the core Commonwealth modules checked with Lean 4.19.0. There are no proof placeholders, project-declared axioms or native decision shortcuts. The source audit checked 23 claim-to-theorem mappings against an index of 368 Python declarations and 231 document headings in 80 Python files and 51 documents. The 554 Python unit tests passed locally.
+The core modules now contain 51 named theorems, including nine on statutory change. Lean 4.19.0 checks the authored proofs and their transitive dependencies. The source audit links 27 reviewed propositions across 85 Python files and 61 documents. The local regression suite passed 596 tests with optional GeometricReasoner available. The answerable-care bridge was checked locally against a tree-matched archive of its pinned dependency.
 
 | Compared with the Python implementation | Checks |
 | --- | ---: |
@@ -72,7 +73,8 @@ All 42 public named theorems in the core Commonwealth modules checked with Lean 
 | Financial totals / commitments / repair / reviewer eligibility | 10 / 432 / 72 / 24 |
 | Commitment disclosure timing and advance-notice flag | 197 |
 | Neighbor timing episodes | 1,008 |
-| **Total** | **2,353** |
+| Statutory handoffs / vote thresholds / citation ranges | 96 / 24 / 2 |
+| **Total** | **2,475** |
 
 The workshop runs include the five-tick demonstration, all 15 scripted comparisons and targeted boundary sequences. The 1,008 N1 episodes cover the complete published fixture grid. Other families use selected inputs. The five deliberate rule changes were all detected. The ordinary Python suite includes expected refusals for privileged opt-in facilities.
 
