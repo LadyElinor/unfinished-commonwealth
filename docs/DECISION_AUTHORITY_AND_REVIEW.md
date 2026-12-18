@@ -198,3 +198,39 @@ Run `python examples/continuity_review.py` from the repository root. The example
 Apply [principle XIII](PREAMBLE_AND_GUIDING_PRINCIPLES.md) whenever a decision accelerates a launch, rollout or transfer. A warning can warrant temporary protection before responsibility is settled. Record who has authority to provide it. Urgency alone grants no new powers. Compare the consequence of each delay, without assuming that two tasks should take the same number of hours.
 
 [Who could tell him no?](INDIANA_DECISIONS.md) pairs a recorded objection with a pilot failure and a tuition claim. Use the [worksheet](../examples/decision-review-worksheet.md) before reading the worked exercise.
+
+
+## What could the reviewer know at that moment?
+
+A dated record may carry an undated annotation, a later disposition or a
+summary written after the fact. Showing only records dated before the
+decision is not enough if the retained record includes those later fields.
+Distinguish the event time, record creation, annotation availability,
+actual delivery to the named reviewer and the deadline at which relief
+could still help.
+
+**Fictional rehearsal.** At tick 2 a desk receives a request for a ride. At
+tick 5 the dispatcher records a cancellation and at tick 7 a reviewer
+adds the replacement journey. A reconstructed tick-3 packet may show
+the request; it must not reveal either later disposition as if the desk
+already knew it. Retain the later material in the full audit history.
+An undated note remains unknown at tick 3 rather than being silently
+backdated. A later discovery is not proof of earlier personal awareness.
+
+For a retrospective exercise, freeze the field-level release policy,
+including nested fields, source descriptions, prompts, annotations and
+links. Test two otherwise identical packets carrying different later
+outcomes: their earlier reviewer-visible projections should be identical.
+Inspect the actual serialized input, not just the list of admitted record
+IDs. Record any accessible future material separately; a staged display
+is not a sealed study if the reader can retrieve the complete fixture.
+A field allowlist also cannot identify hindsight embedded in an allowed
+free-text summary; inspect the content and its provenance.
+
+A genuinely reviewed, immutable contemporaneous packet may make repeated
+field checks unnecessary. An intentionally open-book exercise may use
+later material, provided it is described as retrospective learning rather
+than a blinded measure of earlier judgment. Neither projection nor
+blinding establishes actual receipt, lawful authority, the duty to act or
+a prevented loss. This is a proposed review discipline, not a new runtime
+gate or a claim about any historical officer.
