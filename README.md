@@ -318,3 +318,5 @@ records strict local admission, a WSGI adapter and verified recovery tools.
 **Production remains blocked**: the real workflow, deployment gateway/access
 policy and operational acceptance have not been established. No deployment or
 package-index release is performed.
+
+[Did they get to talk?](docs/after-the-visit.md) compares Thursday arrangements, follows who carries the work and keeps disputed participation visible.
