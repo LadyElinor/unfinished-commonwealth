@@ -100,6 +100,9 @@ def main():
                          "client_dist/pyproject.toml", "client_dist/src/commonwealth_client_v2/store.py",
                          "commonwealth/operations_v1/app.py", "commonwealth/operations_v1/backup.py",
                          "docs/PRODUCTION_READINESS.md", "tests/test_operations_v1.py",
+                         "examples/continuity_review.py", "tests/test_continuity_review.py",
+                         "commonwealth/statutory_v1.py", "docs/STATUTORY_CHANGE.md",
+                         "tests/test_statutory_v1.py", "examples/statutory-change-v1.json",
                          "commonwealth/outcomes_v1.py", "docs/OUTCOMES_V1.md",
                          "tests/test_outcomes_v1.py", "examples/outcomes-v1.json",
                          "commonwealth/remediation_v1/review.py", "docs/REMEDIATION_V1.md",
@@ -134,6 +137,14 @@ def main():
             "'distribution_version': version('unfinished-commonwealth')}))"], smoke))
         if installed["module_version"] != "0.1.3" or installed["distribution_version"] != "0.1.4rc1":
             raise RuntimeError("Installed historical runtime or prerelease distribution version mismatch")
+        statutory = json.loads(run([str(executable), "-m", "commonwealth.statutory_v1",
+            str(source / "examples/statutory-change-v1.json")], smoke))
+        if (statutory["work"]["follow_up"] is not True
+                or statutory["work"]["timely_scope_match"] is not False
+                or statutory["meeting"]["closure_screen"] != "failed"
+                or statutory["citation"]["adopted_replacement"] is not None
+                or statutory["permits_execution"] is not False):
+            raise RuntimeError("Installed statutory review lost an unresolved duty or scope limit")
         outcomes = json.loads(run([str(executable), "-m", "commonwealth.outcomes_v1",
             str(source / "examples/outcomes-v1.json")], smoke))
         if (outcomes["authority_granted"] is not False
