@@ -47,6 +47,13 @@ Run `python -m commonwealth.outcomes_v1 examples/outcomes-v1.json`. In this fict
 
 Nora already has the book. She wants to hear Arthur’s reaction to the ending. Run `python -m commonwealth.thursday_v1 examples/thursday-v1.json` to compare delivery, relocation, remote access and lift repair. [Read the experiment](docs/THURSDAY_READING_GROUP.md) to see why changing the hour and providing care relief changed the result. The review keeps shared time, voluntary choice, expense, paid and unpaid work, and earlier obligations separate. All cases are invented.
 
+## Review a consequential decision
+
+Record the premise that could change the outcome, what else could explain the evidence,
+and which disposition the office could reconsider. In the [licensing example](docs/DECISION_PREMISES.md),
+access improves in the affected district while falling behind its comparator. A later grant,
+a unanimous vote on a referral, and a newly posted notice each answer different questions.
+
 ## Bring your own agent
 
 An external policy or model can adopt [agent participation profile AP1](docs/AGENT_PARTICIPATION_V1.md).
