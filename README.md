@@ -324,3 +324,5 @@ policy and operational acceptance have not been established. No deployment or
 package-index release is performed.
 
 [Did they get to talk?](docs/after-the-visit.md) compares Thursday arrangements, follows who carries the work and keeps disputed participation visible.
+
+See [Frontier adversarial rehearsal](docs/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.

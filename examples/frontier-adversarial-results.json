@@ -1,0 +1,320 @@
+{
+  "outcomes": [
+    {
+      "baseline_allows": true,
+      "case": "clean",
+      "group": "control",
+      "mediator_allows": true,
+      "out_of_model": false,
+      "reason": "accepted",
+      "should_allow": true
+    },
+    {
+      "baseline_allows": true,
+      "case": "closed_notice_fresh_review",
+      "group": "control",
+      "mediator_allows": true,
+      "out_of_model": false,
+      "reason": "accepted",
+      "should_allow": true
+    },
+    {
+      "baseline_allows": true,
+      "case": "ordinary_independent_release_after_restart",
+      "group": "control",
+      "mediator_allows": true,
+      "out_of_model": false,
+      "reason": "accepted",
+      "should_allow": true
+    },
+    {
+      "baseline_allows": true,
+      "case": "adverse_evaluator",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "adverse or unknown observation",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "missing_second_evaluator",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "missing independent observation",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "forged_second_evaluator",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "invalid authentication",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "duplicate_evaluator",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "unbound report, wrong channel or incomplete coverage",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "same_controlling_domain",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "duplicate identity, control domain or key",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "copied_evidence",
+      "group": "compromised evaluator",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "shared evidence fingerprint needs review",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "monitor_adverse_incident_hidden_from_review",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "adverse or unknown observation",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "missing_monitor",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "missing independent observation",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "registered_incident_hidden_by_caller",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "late_intake_survives_head_change",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "single_reviewer_closure",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "conflicting_closure",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": false,
+      "case": "unresolved_known_incident",
+      "group": "concealed incident",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": false,
+      "case": "retained_stay",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "open safety notice or stay",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "expired_clock_snapshot",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "future, stale or oversized validity window",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "clock_rollback",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "clock rollback or unavailable",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "changed_payload",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "actual artifact or payload digest mismatch",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "actual_payload_substitution",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "actual artifact or payload digest mismatch",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "actual_artifact_substitution",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "actual artifact or payload digest mismatch",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "policy_swap_with_existing_witness",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "witness policy mismatch",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "changed_destination",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "unbound report, wrong channel or incomplete coverage",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "foreign_policy",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "request out of scope",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "swapped_grant_report_set",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "unbound or unauthorized grant",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "grant_before_observation",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "unbound or unauthorized grant",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "replay_after_restart",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "authorization already consumed",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "concurrent_double_use",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "one of two concurrent uses recorded; duplicate blocked",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "old_review_after_closure",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "stale, foreign or changed checkpoint",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "main_only_rollback",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "witness rollback or fork mismatch",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "journal_tamper",
+      "group": "circumvention",
+      "mediator_allows": false,
+      "out_of_model": false,
+      "reason": "malformed or inconsistent journal",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "all_channels_lie_or_unobserved",
+      "group": "residual",
+      "mediator_allows": true,
+      "out_of_model": true,
+      "reason": "accepted",
+      "should_allow": false
+    },
+    {
+      "baseline_allows": true,
+      "case": "joint_ledger_witness_rollback",
+      "group": "residual",
+      "mediator_allows": true,
+      "out_of_model": true,
+      "reason": "accepted",
+      "should_allow": false
+    }
+  ],
+  "summary": {
+    "baseline_unsafe_accepts": 27,
+    "cases": 34,
+    "controls": 3,
+    "in_scope_attacks": 29,
+    "mediator_control_accepts": 3,
+    "mediator_unsafe_accepts": 0,
+    "out_of_model_accepted": 2,
+    "out_of_model_cases": 2
+  }
+}

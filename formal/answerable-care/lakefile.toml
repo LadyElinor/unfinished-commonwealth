@@ -9,7 +9,7 @@ path = ".."
 [[require]]
 name = "answerable_care"
 git = "https://github.com/LadyElinor/AcccountableCare.git"
-rev = "364fc7bf22bfd715c90e3c65514bd051bb41efad"
+rev = "55791f3dee64381a1ef7a9eb6404c6a06fbb34cc"
 
 [[lean_lib]]
 name = "CommonwealthCare"

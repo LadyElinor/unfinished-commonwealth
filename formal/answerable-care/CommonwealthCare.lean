@@ -1,6 +1,8 @@
 import Commonwealth.Institutions
 import Commonwealth.Review
 import Commonwealth.FrontierWarrant
+import Commonwealth.FrontierMediator
+import AnswerableCare.SafetyDisposition
 import AnswerableCare.SafetyNotice
 import AnswerableCare.CareUnderPressure
 import AnswerableCare.PressureCases
@@ -178,5 +180,23 @@ theorem material_notice_stays_frontier
     (relevant : material) (pending : w.resolved = false) :
     ¬ Commonwealth.FrontierWarrant.Eligible r s := by
   exact Commonwealth.FrontierWarrant.objection_blocks r s (bound.mpr ⟨relevant, pending⟩)
+
+end Commonwealth.Care.SafetyBridge
+
+namespace Commonwealth.Care.SafetyBridge
+
+/-- The association between the independent work register and the mediator's
+hold register is an explicit implementation obligation. A missing authenticated
+disposition must not be bypassed by supplying resolved=true. -/
+theorem outstanding_notice_stays_mediator
+    (w : AnswerableCare.SafetyNotice.Work)
+    (d : Option AnswerableCare.SafetyDisposition.Disposition)
+    (s : Commonwealth.FrontierMediator.State)
+    (p : Commonwealth.FrontierMediator.Packet)
+    (bound : AnswerableCare.SafetyDisposition.Outstanding w d s.checkpoint s.now →
+      s.holds ≠ [])
+    (pending : AnswerableCare.SafetyDisposition.Outstanding w d s.checkpoint s.now) :
+    ¬ Commonwealth.FrontierMediator.Eligible s p :=
+  Commonwealth.FrontierMediator.open_hold_blocks s p (bound pending)
 
 end Commonwealth.Care.SafetyBridge
