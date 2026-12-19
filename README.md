@@ -331,6 +331,11 @@ See [Outcome integrity adversarial rehearsal](examples/outcome-integrity/README.
 
 ## Reconstructing consequential decisions
 
-[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+[Review standard and worked example](DECISION_REVIEW.md) · [Evidence check](decision_review.py)
+
+Run `python3 -m commonwealth.decision_review packet.json` to inspect a case without executing it. Generate a sample with `python3 decision_review.py --example > packet.json`. See the guide for limits.
+
+[Lean model](formal/Commonwealth/DecisionReview.lean) — Dispatch and handoff preserve an open duty. Only a verified receipt for the same case and epoch settles this simplified journal predicate. Verification itself is an input. These theorems concern the model. They do not verify the Python parser.
+
 
 A deterministic replay establishes what the workshop recorded. Check outside delivery and the condition of the crossing separately. Carry the open duty into the next handoff.
