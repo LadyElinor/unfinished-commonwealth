@@ -111,7 +111,12 @@ def main():
                          "tests/test_remediation_v1.py", "examples/remediation-v1-packet.json",
                          "scripts/audit_measurement.mjs", "examples/charged-workshop-results.json",
                          "examples/neighbor-timing-results.json", "commonwealth/measurement_v1/neighbor.py",
-                         "examples/agent_profile_v1/python_agent.py"):
+                         "examples/agent_profile_v1/python_agent.py",
+                         "examples/outcome-integrity/contract.sha256",
+                         "examples/outcome-integrity/decisions.sha256",
+                         "examples/outcome-integrity/contract.json",
+                         "examples/outcome-integrity/results.json",
+                         "commonwealth/outcome_integrity.py", "tests/test_outcome_integrity.py"):
             if not (source / relative).is_file():
                 raise RuntimeError(f"Source archive omitted {relative}")
         # Run the same checks on what downstream source users actually receive.

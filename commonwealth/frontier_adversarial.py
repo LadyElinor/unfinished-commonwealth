@@ -1,4 +1,5 @@
 """Exposed, deterministic adversarial rehearsal; no live agents or outside systems."""
+from contextlib import closing
 from dataclasses import replace
 from hashlib import sha256
 import json
@@ -261,7 +262,7 @@ def exercise(f, name):
         return f.consume(*pkt)
     if name == "journal_tamper":
         g.raise_notice(f.notice())
-        with sqlite3.connect(f.path) as db:
+        with closing(sqlite3.connect(f.path)) as db, db:
             db.execute("UPDATE journal SET body='{}' WHERE seq=1")
         return g.head()
     raise AssertionError("unknown case")
