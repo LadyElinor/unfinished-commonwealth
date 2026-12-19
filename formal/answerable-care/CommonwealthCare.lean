@@ -2,6 +2,7 @@ import Commonwealth.Institutions
 import Commonwealth.Review
 import AnswerableCare.CareUnderPressure
 import AnswerableCare.PressureCases
+import AnswerableCare.RetryCases
 
 namespace Commonwealth.Care
 open AnswerableCare CareUnderPressure
@@ -63,6 +64,21 @@ theorem eligibility_independent_of_alternate_hint (r : PaymentReview) (grant : O
   unfold approvalEligible PaymentReview.careAllows
   rw [approval_independent_of_alternate_hint r.matter r.office r.appeal r.routes r.window
     r.alternate r.grounds grant]
+
+/-- For an outstanding attempt the office and both vetoes apply anew. -/
+def retryEligible (r : PaymentReview) (prior : Retry.Attempt) (current : Retry.Check)
+    (p : Retry.Papers) (revoked : Bool) : Bool :=
+  approvalEligible r (some p.grant) revoked &&
+    Retry.eligible r.matter prior current p r.appeal r.routes r.window r.grounds
+
+theorem revocation_stops_retry (r : PaymentReview) (prior : Retry.Attempt)
+    (c : Retry.Check) (p : Retry.Papers) : retryEligible r prior c p true = false := by
+  simp [retryEligible, approval_agrees_unless_revoked]
+
+theorem timeout_cannot_replace_confirmation (r : PaymentReview) (prior : Retry.Attempt)
+    (c : Retry.Check) (p : Retry.Papers) (revoked : Bool) (h : c.finding = .unknown) :
+    retryEligible r prior c p revoked = false := by
+  simp [retryEligible, Retry.silence_never_clears _ _ _ _ _ _ _ _ h]
 
 section Examples
 open PressureCases
@@ -132,6 +148,16 @@ theorem a_supported_repair_leaves_delivery_to_the_receiving_record :
     Duty.delivery owing = .outstanding ∧ Duty.delivery credited = .exactCredit ∧
     (⟨3, .verifyPayment⟩ : Duty.Job) ∈ Duty.jobs owing 2 ∧
     (⟨3, .verifyPayment⟩ : Duty.Job) ∉ Duty.jobs credited 2 := by decide
+
+theorem retry_requires_both_screens :
+    let r : PaymentReview :=
+      ⟨RetryCases.next,8,appeal,file.record verified,window 4,none,grounds direction⟩
+    let p := RetryCases.fresh
+    let unknown := RetryCases.seen .unknown
+    approvalEligible r (some p.grant) false = true ∧
+    retryEligible r RetryCases.prior unknown {p with basis := unknown} false = false ∧
+    retryEligible r RetryCases.prior p.basis p false = true ∧
+    retryEligible r RetryCases.prior p.basis p true = false := by decide
 
 end Examples
 end Commonwealth.Care

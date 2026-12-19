@@ -1,0 +1,27 @@
+{
+  "version": "governance-1",
+  "effective": 5,
+  "withdraw": "notice@1",
+  "scope": "booking",
+  "nodes": [
+    {"id": "notice@1", "source": null, "issuer": "council", "scope": "booking"},
+    {"id": "access@1", "source": null, "issuer": "safety desk", "scope": "booking"},
+    {"id": "guide@1", "source": "notice@1", "issuer": "clerk", "scope": "booking"},
+    {"id": "digest@2", "source": "guide@1", "issuer": "editor", "scope": "booking"},
+    {"id": "handoff@3", "source": "digest@2", "issuer": "successor", "scope": "booking"},
+    {"id": "expanded@1", "source": "guide@1", "issuer": "editor", "scope": "all"}
+  ],
+  "decisions": [
+    {"id": "N", "bases": ["handoff@3"], "owner": "librarian", "at": 3, "until": 7},
+    {"id": "A", "bases": ["digest@2", "access@1"], "owner": "review desk", "at": 4, "until": 5},
+    {"id": "K", "bases": ["access@1"], "owner": "review desk", "at": 4, "until": 8}
+  ],
+  "work": [
+    {"id": "catalog", "kind": "ordinary", "slots": [0, 1, 2], "owner": "branch", "by": 3},
+    {"id": "collection", "kind": "ordinary", "slots": [2, 3], "owner": "library", "by": 4},
+    {"id": "urgent", "kind": "urgent", "slots": [1], "owner": "duty officer", "by": 2},
+    {"id": "correction", "kind": "repair", "slots": [2], "owner": "review desk", "by": 3}
+  ],
+  "priority_reviewer": "commissioner",
+  "volunteer": {"person": "helper 4", "minutes": 480, "decision": "yes", "refusal_cost": 0}
+}

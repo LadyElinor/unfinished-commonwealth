@@ -101,6 +101,8 @@ def main():
                          "commonwealth/operations_v1/app.py", "commonwealth/operations_v1/backup.py",
                          "docs/PRODUCTION_READINESS.md", "tests/test_operations_v1.py",
                          "examples/continuity_review.py", "tests/test_continuity_review.py",
+                         "commonwealth/governance_v1.py", "docs/GOVERNANCE_V1.md",
+                         "tests/test_governance_v1.py", "examples/governance-v1.json",
                          "commonwealth/statutory_v1.py", "docs/STATUTORY_CHANGE.md",
                          "tests/test_statutory_v1.py", "examples/statutory-change-v1.json",
                          "commonwealth/outcomes_v1.py", "docs/OUTCOMES_V1.md",
@@ -137,6 +139,13 @@ def main():
             "'distribution_version': version('unfinished-commonwealth')}))"], smoke))
         if installed["module_version"] != "0.1.3" or installed["distribution_version"] != "0.1.4rc1":
             raise RuntimeError("Installed historical runtime or prerelease distribution version mismatch")
+        rehearsal = json.loads(run([str(executable), "-m", "commonwealth.governance_v1",
+            str(source / "examples/governance-v1.json")], smoke))
+        if (rehearsal["permits_execution"] is not False
+                or rehearsal["rules"][1]["follow_up"]["A"]["remaining"] != ["access@1"]
+                or rehearsal["capacity"][1]["open"]["catalog"]["owner"] != "branch"
+                or sum(row["screen_passes"] for row in rehearsal["rotation"]) != 1):
+            raise RuntimeError("Installed governance rehearsal lost a safeguard or an open duty")
         statutory = json.loads(run([str(executable), "-m", "commonwealth.statutory_v1",
             str(source / "examples/statutory-change-v1.json")], smoke))
         if (statutory["work"]["follow_up"] is not True

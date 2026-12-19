@@ -57,7 +57,9 @@ lake build
 python ../proof_mutation_check.py
 ```
 
-The proof regression runs in a disposable copy. It verifies that ordinary builds reject an unfinished bridge proof and an admitted dependency. Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.4.0](https://github.com/LadyElinor/AcccountableCare/tree/4c145ff13433813922538c00e52ac037e5969d9c) on the first build. Its pinned sources include the [Care Under Pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/4c145ff13433813922538c00e52ac037e5969d9c/audit/Care_Under_Pressure.md).
+The proof regression runs in a disposable copy. It verifies that ordinary builds reject an unfinished bridge proof and an admitted dependency. Lake uses the adjacent Commonwealth sources and fetches [Answerable Care 0.4.0](https://github.com/LadyElinor/AcccountableCare/tree/dd03fdb9f9494bd24dcb1c8984984c75d298e011) on the first build. Its pinned sources include the [Care Under Pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/dd03fdb9f9494bd24dcb1c8984984c75d298e011/audit/Care_Under_Pressure.md).
+
+For an already submitted payment, `retryEligible` requires the live Commonwealth check and the [additional Care review](https://github.com/LadyElinor/AcccountableCare/blob/dd03fdb9f9494bd24dcb1c8984984c75d298e011/AnswerableCare/Retry.lean). The example first passes ordinary approval while delivery is unknown. It withholds a retry until the exact operation has adequate protection. A live veto still wins. The read-only [rehearsal](../docs/GOVERNANCE_V1.md) is separate from the 2,475 historical comparisons.
 
 ## Verification record
 
