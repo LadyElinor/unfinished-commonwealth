@@ -1,5 +1,7 @@
 import Commonwealth.Institutions
 import Commonwealth.Review
+import Commonwealth.FrontierWarrant
+import AnswerableCare.SafetyNotice
 import AnswerableCare.CareUnderPressure
 import AnswerableCare.PressureCases
 import AnswerableCare.RetryCases
@@ -161,3 +163,20 @@ theorem retry_requires_both_screens :
 
 end Examples
 end Commonwealth.Care
+
+namespace Commonwealth.Care.SafetyBridge
+
+/-- A notice assessed material and still open must enter the live objection
+register. This premise has to be established by the responsible office, not
+inferred from the report's existence. -/
+theorem material_notice_stays_frontier
+    (w : AnswerableCare.SafetyNotice.Work)
+    (r : Commonwealth.FrontierWarrant.Review)
+    (s : Commonwealth.FrontierWarrant.Live)
+    (material : Prop)
+    (bound : s.objectionOpen ↔ (material ∧ w.resolved = false))
+    (relevant : material) (pending : w.resolved = false) :
+    ¬ Commonwealth.FrontierWarrant.Eligible r s := by
+  exact Commonwealth.FrontierWarrant.objection_blocks r s (bound.mpr ⟨relevant, pending⟩)
+
+end Commonwealth.Care.SafetyBridge
