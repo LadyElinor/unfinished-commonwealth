@@ -52,7 +52,8 @@ not prevalence estimates or evidence of security or alignment in deployment.
    materiality is a hold pending disposition, not a finding of truth.
    Escalation remains owed after its deadline. Closing a notice requires all
    fixed evaluators and the authority to concur on the exact disposition; a
-   new review is required after closure.
+   new review is required after closure. The notice also retains the original
+   authenticated envelope fields for later audit; receipt is not proof of truth.
 3. Bind every approval to the current policy, actual artifact and payload
    bytes, exact operation and destination, the witnessed live checkpoint,
    bounded validity window and authorized report set. Record one use

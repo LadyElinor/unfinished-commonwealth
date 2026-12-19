@@ -25,7 +25,8 @@ class FrontierMediatorTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             f = Fixture(tmp)
             try:
-                f.gate.raise_notice(f.notice())
+                notice = f.notice()
+                f.gate.raise_notice(notice)
                 f.tick += 2
                 head = f.gate.head()
                 with self.assertRaises(Blocked):
@@ -33,6 +34,7 @@ class FrontierMediatorTests(unittest.TestCase):
                 self.assertEqual(f.gate.head(), head)
                 self.assertEqual(len(f.gate.pending()), 1)
                 self.assertTrue(f.gate.pending()[0]["overdue"])
+                self.assertEqual(f.gate.pending()[0]["authentication"], notice["mac"])
             finally:
                 f.gate.close()
 

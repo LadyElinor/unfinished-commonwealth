@@ -280,7 +280,8 @@ class Mediator:
                      body["owner"] in self.policy.members("authority") and
                      _tick(body["deadline"]) and _hash(body["evidence"]),
                      "notice not authorized or malformed")
-            return self._append(head, now, "open", {**body, "signer": p.identifier})
+            return self._append(head, now, "open", {**body, "signer": p.identifier,
+                                                     "authentication": envelope["mac"]})
         return self._transaction(act)
 
     def resolve(self, envelopes):
