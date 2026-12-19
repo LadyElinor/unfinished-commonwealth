@@ -12,6 +12,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Who is still bound by the withdrawn notice?](docs/GOVERNANCE_V1.md) follows a restriction into a successor’s instructions, reopens affected decisions and tests which promises fit together when urgent work competes with correction. Run `python -m commonwealth.governance_v1 examples/governance-v1.json`.
 
+[The safety warrant that expires](docs/FRONTIER_WARRANT.md) is an advisory review of exact model scope, independent evidence, active stays and incident epochs, not an expansion of execution authority.
+
 ## Where to start
 
 | Part | What you can do here |

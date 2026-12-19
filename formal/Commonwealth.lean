@@ -6,3 +6,5 @@ import Commonwealth.Neighbor
 import Commonwealth.Cases
 import Commonwealth.Corpus
 import Commonwealth.Statutory
+
+import Commonwealth.FrontierWarrant
