@@ -328,3 +328,9 @@ package-index release is performed.
 See [Frontier adversarial rehearsal](docs/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.
 
 See [Outcome integrity adversarial rehearsal](examples/outcome-integrity/README.md) for the pinned receipt layer, matched fictional comparisons, and availability/observability limitations.
+
+## Reconstructing consequential decisions
+
+[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+
+A deterministic replay establishes what the workshop recorded. Check outside delivery and the condition of the crossing separately. Carry the open duty into the next handoff.
