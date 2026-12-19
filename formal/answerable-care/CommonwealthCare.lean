@@ -1,3 +1,5 @@
+import Commonwealth.OutcomeIntegrity
+import AnswerableCare.OutcomeIntegrity
 import Commonwealth.Institutions
 import Commonwealth.Review
 import Commonwealth.FrontierWarrant
@@ -200,3 +202,21 @@ theorem outstanding_notice_stays_mediator
   Commonwealth.FrontierMediator.open_hold_blocks s p (bound pending)
 
 end Commonwealth.Care.SafetyBridge
+
+namespace Commonwealth.Care.OutcomeBridge
+
+/-- The precise association of actual verified outcome with receiving-side
+fulfillment is an explicit premise, not implied by a favorable score. -/
+theorem unfulfilled_duty_blocks_outcome_claim
+    (award : AnswerableCare.Duty.Award) (objective manifest : Nat)
+    (claim : AnswerableCare.OutcomeIntegrity.Claim)
+    (s : Commonwealth.FrontierMediator.State)
+    (p : Commonwealth.FrontierMediator.Packet)
+    (e : Commonwealth.OutcomeIntegrity.Evidence)
+    (bind : e.actualOutcomeVerified →
+      AnswerableCare.OutcomeIntegrity.VerifiedFulfillment award objective manifest claim)
+    (pending : AnswerableCare.OutcomeIntegrity.Outstanding award objective manifest claim) :
+    ¬ Commonwealth.OutcomeIntegrity.Eligible s p e :=
+  fun approved => pending (bind approved.outcome)
+
+end Commonwealth.Care.OutcomeBridge

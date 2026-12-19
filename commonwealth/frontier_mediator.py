@@ -67,6 +67,7 @@ class Policy:
     principals: tuple[Principal, ...]
     operations: frozenset[str]
     max_age: int = 3
+    integrity_spec: str | None = None
 
     def __post_init__(self):
         t = self.target
@@ -90,14 +91,18 @@ class Policy:
                  roles.count("evaluator") >= 2 and roles.count("monitor") >= 2,
                  "inadequate fixed independent channels")
         _require(_tick(self.max_age) and self.max_age > 0, "invalid freshness budget")
+        _require(self.integrity_spec is None or _hash(self.integrity_spec), "invalid integrity specification")
 
     @property
     def fingerprint(self):
         t = self.target
-        return digest({"target": [t.revision, t.artifact, t.policy, t.context, sorted(t.capabilities)],
+        body = {"target": [t.revision, t.artifact, t.policy, t.context, sorted(t.capabilities)],
                        "principals": sorted((p.identifier, p.domain, p.role,
                                              sha256(p.key).hexdigest()) for p in self.principals),
-                       "operations": sorted(self.operations), "max_age": self.max_age})
+                       "operations": sorted(self.operations), "max_age": self.max_age}
+        if self.integrity_spec is not None:
+            body["integrity_spec"] = self.integrity_spec
+        return digest(body)
 
     def members(self, role):
         return frozenset(p.identifier for p in self.principals if p.role == role)
@@ -317,7 +322,12 @@ class Mediator:
     def _check_time(self, body, now, head):
         _time(self.policy, body, now, head)
 
-    def consume(self, request, reports, grant, artifact: bytes, payload: bytes):
+    def _review_integrity(self, packet, request, reports, grant, head, now):
+        # A policy pinned to the stricter protocol must not silently downgrade.
+        _require(self.policy.integrity_spec is None and packet is None,
+                 "mandatory integrity protocol unavailable or unexpected packet")
+
+    def consume(self, request, reports, grant, artifact: bytes, payload: bytes, *, integrity=None):
         """Atomically verify the exact current request and record one authorization use.
 
         No external action is invoked. The result is a synthetic receipt; it does
@@ -325,7 +335,7 @@ class Mediator:
         The caller may not supply an incident epoch, live flags, or current time.
         """
         _require(type(artifact) is bytes and type(payload) is bytes, "actual input bytes required")
-        request, reports, grant = json.loads(_canon([request, reports, grant]))
+        request, reports, grant, integrity = json.loads(_canon([request, reports, grant, integrity]))
         def act(head, active, consumed, seen):
             now = self._now(head)
             _request(self.policy, request)
@@ -362,8 +372,11 @@ class Mediator:
                      body["request"] == rd and body["reports"] == digest(sorted(digest(e) for e in reports)) and
                      body["observed"] >= max(observed),
                      "unbound or unauthorized grant")
-            checkpoint = self._append(head, now, "use", {"id": request["id"], "request": request,
-                                                       "reports": reports, "grant": grant})
+            self._review_integrity(integrity, request, reports, grant, head, now)
+            data = {"id": request["id"], "request": request, "reports": reports, "grant": grant}
+            if integrity is not None:
+                data["integrity"] = integrity
+            checkpoint = self._append(head, now, "use", data)
             return {"decision": "simulated-use-recorded", "request": rd,
                     "checkpoint": checkpoint, "external_effect": False}
         return self._transaction(act)

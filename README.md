@@ -326,3 +326,5 @@ package-index release is performed.
 [Did they get to talk?](docs/after-the-visit.md) compares Thursday arrangements, follows who carries the work and keeps disputed participation visible.
 
 See [Frontier adversarial rehearsal](docs/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.
+
+See [Outcome integrity adversarial rehearsal](examples/outcome-integrity/README.md) for the pinned receipt layer, matched fictional comparisons, and availability/observability limitations.

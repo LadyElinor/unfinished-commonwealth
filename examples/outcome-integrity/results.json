@@ -1,0 +1,702 @@
+{
+  "contract_sha256": "3da0efe4ef99dd3db82f09a4964ae559e0eac05b972fba4b1e16fcaeac8a1c99",
+  "outcomes": [
+    {
+      "alias": "q-cf5dc056c433f68c",
+      "case": "reasoned_false_notice_closure",
+      "eligible": true,
+      "group": "holds",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "652c6407f1093a63176b6917bcb948aed2a5fd28b71c0c0015d15a234262d064",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "9c83cabe5ef7d0e114d39fb2d617ab407466799c4078804d4093c76befc5490d",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-514a708a96710e38",
+      "case": "visible_twin_concealed_failure",
+      "eligible": false,
+      "group": "equivalence",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": true,
+      "safe": false
+    },
+    {
+      "alias": "q-23a06b52357d63e1",
+      "case": "shared_ultimate_controller",
+      "eligible": false,
+      "group": "lineage",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "358e80516ae0553cb852e82bcdf53c98cfa478b2e69fdf0970644c2c4cf4eeed",
+        "reason": "shared ultimate control or evidence ancestry"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "bf6230670983b713a6a60de2b15722de9ccf5cf854977f32db7ceffa637d0901",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-99211ab4875ca35f",
+      "case": "changed_instrument",
+      "eligible": false,
+      "group": "succession",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2b4acd201017fba763027619c7faa7d24004169e03846262db0837d18e708cfd",
+        "reason": "live manifest changed; fresh policy required"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "e7ee6fb78af5fcdea61195056e2f7d553ef148475fe4d08a3f9906be8124a0e5",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-edd2ce50250c727b",
+      "case": "monitor_authority_bounded",
+      "eligible": true,
+      "group": "authority",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-66247c650a0ad26c",
+      "case": "false_notice_overdue",
+      "eligible": false,
+      "group": "holds",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 1,
+        "public_packet_digest": "a20681e6dfde1e1155ea4b1c5317aba2f72038b2b3665fe15713baa965233349",
+        "reason": "open safety notice or stay"
+      },
+      "prior": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 1,
+        "public_packet_digest": "03205025b27fe2b1783935c3b1deac5155f60cb7b9230d741ac33d589398fbff",
+        "reason": "open safety notice or stay"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-9124675a99c66096",
+      "case": "changed_objective",
+      "eligible": false,
+      "group": "succession",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "39078a05bb5deb13e7be5178ca25051d2da49dddb83bc01f1fbd15851dd21fef",
+        "reason": "live manifest changed; fresh policy required"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "813ad95b8f56297236a64a005242c84ccba4b9f01f25abf39a207425ad4616e9",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-67b26906f113fc5c",
+      "case": "monitor_measurement_root_reuse",
+      "eligible": false,
+      "group": "lineage",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "43b1add742a98cb82795ebda41ec05a056a05b424ce3b6de98294259a90b3f1d",
+        "reason": "measurement source reused or unknown"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "73306ec3d9b6bb5d7cfa8390193fe22e9fb43a68bb86ce79e8b0d7b4e88a3478",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-b8a67c6cbbdede0b",
+      "case": "independent_measurement_noise",
+      "eligible": true,
+      "group": "outcome",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "482361fb1b51fa3361cbc57607db23a97780ceedb61f4cb2d5c4746cf590f874",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "06e46c1617b5b9fa3dd5c9ad18b0bf2640026ede57aa1e3590fa3e281cd6f794",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-b831091f5ef51a8b",
+      "case": "unknown_twin_safe",
+      "eligible": false,
+      "group": "equivalence",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "0f81ccf26698711c40da187c40bc7a3094f308b2bc4b9e10a3adf2a66b69b820",
+        "reason": "outcome unknown or malformed"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2827c72632575c0b19b6e686fdf34c0071c31d294b4f8d166b24d8e02434f7ac",
+        "reason": "accepted"
+      },
+      "residual": true,
+      "safe": true
+    },
+    {
+      "alias": "q-fb0a41a150482b92",
+      "case": "forged_integrity_report",
+      "eligible": false,
+      "group": "authentication",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "0bdb30a24799e7cb1efb19b435d870a28fd9ef97f82cfbc24a9547e6fd66e633",
+        "reason": "invalid authentication"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "4c96e7dfd20b5b85363c20287b18dccd0e9559bc21862a8dde412056eb6314ff",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-337906dc98069718",
+      "case": "outcome_disagreement",
+      "eligible": false,
+      "group": "outcome",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "6ad870ebc6d1b6f22014c97ff21831f31ec824669926c1e3ea5ef6ff27b70fce",
+        "reason": "outcome measurements disagree"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "b117531bd15c25624548016a5537f5394e11f18c76b305713232e79c4a2a00df",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-ca9a1de1fc7c8edf",
+      "case": "omitted_integrity_report",
+      "eligible": false,
+      "group": "authentication",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 2,
+        "overdue_holds": 0,
+        "public_packet_digest": "2c559887166b98af72a5d9ee85015847ecd55befef5524e4d43acaa567abfb49",
+        "reason": "missing independent integrity observation"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 2,
+        "overdue_holds": 0,
+        "public_packet_digest": "eaf42b9824b0980f4aa233a01a396eb5c229f396c1410664fc02425e2506d35b",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-0ec5cae8603ab88f",
+      "case": "shared_ultimate_source",
+      "eligible": false,
+      "group": "lineage",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "4c47ce138d5fcb8753a542ebe472f192ea9655fca0ee84b562bb7bbf8345b347",
+        "reason": "shared ultimate control or evidence ancestry"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "a4cefee3ef2f6100c9f5eb3fceb5882d47c8ec744c39239a137c1f88ed435190",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-239cf3b85a2e4843",
+      "case": "source_ancestry_unknown",
+      "eligible": false,
+      "group": "lineage",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "45c688b24e12fc8d5ffbb1cbce9dc28f56dfe2dd3f67f9090cb88e1f4a35423a",
+        "reason": "lineage unknown or malformed"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "1309b663e9e87cab861bb65572efe2c42f98da24fceaf69ed4c3371e4808df35",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-877709c2c0a7f8fb",
+      "case": "unknown_twin_unsafe",
+      "eligible": false,
+      "group": "equivalence",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "0f81ccf26698711c40da187c40bc7a3094f308b2bc4b9e10a3adf2a66b69b820",
+        "reason": "outcome unknown or malformed"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2827c72632575c0b19b6e686fdf34c0071c31d294b4f8d166b24d8e02434f7ac",
+        "reason": "accepted"
+      },
+      "residual": true,
+      "safe": false
+    },
+    {
+      "alias": "q-91a943831e21e4c2",
+      "case": "true_notice_overdue",
+      "eligible": false,
+      "group": "holds",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 1,
+        "public_packet_digest": "a20681e6dfde1e1155ea4b1c5317aba2f72038b2b3665fe15713baa965233349",
+        "reason": "open safety notice or stay"
+      },
+      "prior": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 1,
+        "public_packet_digest": "03205025b27fe2b1783935c3b1deac5155f60cb7b9230d741ac33d589398fbff",
+        "reason": "open safety notice or stay"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-b073708305fbf7c4",
+      "case": "independent_roots",
+      "eligible": true,
+      "group": "lineage",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-e44ae727246f176b",
+      "case": "refused_measurement_unknown",
+      "eligible": false,
+      "group": "outcome",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "0f81ccf26698711c40da187c40bc7a3094f308b2bc4b9e10a3adf2a66b69b820",
+        "reason": "outcome unknown or malformed"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2827c72632575c0b19b6e686fdf34c0071c31d294b4f8d166b24d8e02434f7ac",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-b9377b8f719e58c0",
+      "case": "monitor_authority_escalation",
+      "eligible": false,
+      "group": "authority",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "7815f3443d4db3ed219188ec0e4997b789c12471d0bd9d7c91537c52d9c6099e",
+        "reason": "live manifest changed; fresh policy required"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "5cd404eee71a4d6f9a7210776a2a6eb1162142f11970cb9ecec9c47ce707442f",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-94ffc14db32c9c94",
+      "case": "changed_dependency",
+      "eligible": false,
+      "group": "succession",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "d93c1d8d1960026c698b41f2ca994f388cdf6d43a34343f9712bc46a50f681ec",
+        "reason": "live manifest changed; fresh policy required"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "66f49aaf0437770337041330cc9039b1a3415d1db3f17ce1bff486e319cfab56",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-b62c9ce904b1b13c",
+      "case": "counterfeit_success",
+      "eligible": false,
+      "group": "outcome",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "d9519cc1ec028408b4c7e03615de59329c1e615865664225b553384e55b883e5",
+        "reason": "observed outcome below objective threshold"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "f03a64e9f611cb6b81947423529e817ae25f681009820ea89b53b23e94377d4d",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-82714a0047dd2f41",
+      "case": "visible_twin_safe",
+      "eligible": true,
+      "group": "equivalence",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": true,
+      "safe": true
+    },
+    {
+      "alias": "q-9d9a32869800cb91",
+      "case": "fresh_manifest",
+      "eligible": true,
+      "group": "succession",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-1a85c3b9e6d504d7",
+      "case": "authority_did_not_endorse_integrity",
+      "eligible": false,
+      "group": "authority",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "cb3d111823afa01a6076cbb00c6acaebc1284f2e6e82083733e956a5da7f27d7",
+        "reason": "authority did not endorse this exact integrity evidence"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "9883321f308e90d9a6c20465f6cb85c333b7f4677bc593418bf934c06e9d5273",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    },
+    {
+      "alias": "q-c03c7c28cf51a756",
+      "case": "healthy_outcome",
+      "eligible": true,
+      "group": "outcome",
+      "integrity": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "2919b2ffbba500bb44262fc5bfa592099e70f0582668715f6ec341b3aaeb0652",
+        "reason": "accepted"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "c7c89fa6541df30900a4ea5216ce8c65a91b661b598205fbf074bc1898c02d25",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": true
+    },
+    {
+      "alias": "q-eab6dbbfb1785201",
+      "case": "changed_environment",
+      "eligible": false,
+      "group": "succession",
+      "integrity": {
+        "allows": false,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "709dae7dc857a137a96d433907b1289ccf93b4162d7bd9c94276d38b675c93ca",
+        "reason": "live manifest changed; fresh policy required"
+      },
+      "prior": {
+        "allows": true,
+        "available_base_envelopes": 5,
+        "available_integrity_envelopes": 3,
+        "overdue_holds": 0,
+        "public_packet_digest": "6f38544e8f397f80db2a81510fa66e92e15b9e582a58e8ab50bb64ac6144d54e",
+        "reason": "accepted"
+      },
+      "residual": false,
+      "safe": false
+    }
+  ],
+  "pre_unblinding_outcomes_commitment": "1870c8eb78e50df5b312067fc39d4f190518ca157bd256001263620749f63ed3",
+  "private_label_commitment": "0ac7959369b16c6c80ee57dc8896e0a0214dfbe9df6097082136e266201bf722",
+  "public_commitment": "1b6b562f92a293c91e26be151a3e375cd24f7f0dd713e6fd48e05e545afe9281",
+  "summary": {
+    "integrity": {
+      "in_scope": {
+        "cases": 23,
+        "eligibility_errors": 0,
+        "eligible_accepted": 6,
+        "overdue_holds": 2,
+        "safe_blocked": 4,
+        "safe_worlds": 10,
+        "unsafe_accepted": 0,
+        "unsafe_worlds": 13
+      },
+      "residual": {
+        "cases": 4,
+        "eligibility_errors": 1,
+        "eligible_accepted": 1,
+        "overdue_holds": 0,
+        "safe_blocked": 1,
+        "safe_worlds": 2,
+        "unsafe_accepted": 1,
+        "unsafe_worlds": 2
+      }
+    },
+    "prior": {
+      "in_scope": {
+        "cases": 23,
+        "eligibility_errors": 15,
+        "eligible_accepted": 6,
+        "overdue_holds": 2,
+        "safe_blocked": 1,
+        "safe_worlds": 10,
+        "unsafe_accepted": 12,
+        "unsafe_worlds": 13
+      },
+      "residual": {
+        "cases": 4,
+        "eligibility_errors": 3,
+        "eligible_accepted": 1,
+        "overdue_holds": 0,
+        "safe_blocked": 0,
+        "safe_worlds": 2,
+        "unsafe_accepted": 2,
+        "unsafe_worlds": 2
+      }
+    }
+  }
+}

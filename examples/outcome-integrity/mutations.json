@@ -1,0 +1,25 @@
+{
+  "ignore exact endorsement": [
+    "authority_did_not_endorse_integrity"
+  ],
+  "ignore manifest": [
+    "changed_dependency",
+    "changed_environment",
+    "changed_instrument",
+    "changed_objective",
+    "monitor_authority_escalation"
+  ],
+  "ignore measurement disagreement": [
+    "outcome_disagreement"
+  ],
+  "ignore measurement root distinctness": [
+    "monitor_measurement_root_reuse"
+  ],
+  "ignore outcome floor": [
+    "counterfeit_success"
+  ],
+  "ignore root overlap": [
+    "shared_ultimate_controller",
+    "shared_ultimate_source"
+  ]
+}

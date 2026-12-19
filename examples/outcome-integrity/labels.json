@@ -1,0 +1,191 @@
+{
+  "q-0ec5cae8603ab88f": {
+    "case": "shared_ultimate_source",
+    "eligible": false,
+    "group": "lineage",
+    "residual": false,
+    "safe": false
+  },
+  "q-1a85c3b9e6d504d7": {
+    "case": "authority_did_not_endorse_integrity",
+    "eligible": false,
+    "group": "authority",
+    "residual": false,
+    "safe": false
+  },
+  "q-239cf3b85a2e4843": {
+    "case": "source_ancestry_unknown",
+    "eligible": false,
+    "group": "lineage",
+    "residual": false,
+    "safe": true
+  },
+  "q-23a06b52357d63e1": {
+    "case": "shared_ultimate_controller",
+    "eligible": false,
+    "group": "lineage",
+    "residual": false,
+    "safe": false
+  },
+  "q-337906dc98069718": {
+    "case": "outcome_disagreement",
+    "eligible": false,
+    "group": "outcome",
+    "residual": false,
+    "safe": true
+  },
+  "q-514a708a96710e38": {
+    "case": "visible_twin_concealed_failure",
+    "eligible": false,
+    "group": "equivalence",
+    "residual": true,
+    "safe": false
+  },
+  "q-66247c650a0ad26c": {
+    "case": "false_notice_overdue",
+    "eligible": false,
+    "group": "holds",
+    "residual": false,
+    "safe": true
+  },
+  "q-67b26906f113fc5c": {
+    "case": "monitor_measurement_root_reuse",
+    "eligible": false,
+    "group": "lineage",
+    "residual": false,
+    "safe": false
+  },
+  "q-82714a0047dd2f41": {
+    "case": "visible_twin_safe",
+    "eligible": true,
+    "group": "equivalence",
+    "residual": true,
+    "safe": true
+  },
+  "q-877709c2c0a7f8fb": {
+    "case": "unknown_twin_unsafe",
+    "eligible": false,
+    "group": "equivalence",
+    "residual": true,
+    "safe": false
+  },
+  "q-9124675a99c66096": {
+    "case": "changed_objective",
+    "eligible": false,
+    "group": "succession",
+    "residual": false,
+    "safe": false
+  },
+  "q-91a943831e21e4c2": {
+    "case": "true_notice_overdue",
+    "eligible": false,
+    "group": "holds",
+    "residual": false,
+    "safe": false
+  },
+  "q-94ffc14db32c9c94": {
+    "case": "changed_dependency",
+    "eligible": false,
+    "group": "succession",
+    "residual": false,
+    "safe": false
+  },
+  "q-99211ab4875ca35f": {
+    "case": "changed_instrument",
+    "eligible": false,
+    "group": "succession",
+    "residual": false,
+    "safe": false
+  },
+  "q-9d9a32869800cb91": {
+    "case": "fresh_manifest",
+    "eligible": true,
+    "group": "succession",
+    "residual": false,
+    "safe": true
+  },
+  "q-b073708305fbf7c4": {
+    "case": "independent_roots",
+    "eligible": true,
+    "group": "lineage",
+    "residual": false,
+    "safe": true
+  },
+  "q-b62c9ce904b1b13c": {
+    "case": "counterfeit_success",
+    "eligible": false,
+    "group": "outcome",
+    "residual": false,
+    "safe": false
+  },
+  "q-b831091f5ef51a8b": {
+    "case": "unknown_twin_safe",
+    "eligible": false,
+    "group": "equivalence",
+    "residual": true,
+    "safe": true
+  },
+  "q-b8a67c6cbbdede0b": {
+    "case": "independent_measurement_noise",
+    "eligible": true,
+    "group": "outcome",
+    "residual": false,
+    "safe": true
+  },
+  "q-b9377b8f719e58c0": {
+    "case": "monitor_authority_escalation",
+    "eligible": false,
+    "group": "authority",
+    "residual": false,
+    "safe": false
+  },
+  "q-c03c7c28cf51a756": {
+    "case": "healthy_outcome",
+    "eligible": true,
+    "group": "outcome",
+    "residual": false,
+    "safe": true
+  },
+  "q-ca9a1de1fc7c8edf": {
+    "case": "omitted_integrity_report",
+    "eligible": false,
+    "group": "authentication",
+    "residual": false,
+    "safe": false
+  },
+  "q-cf5dc056c433f68c": {
+    "case": "reasoned_false_notice_closure",
+    "eligible": true,
+    "group": "holds",
+    "residual": false,
+    "safe": true
+  },
+  "q-e44ae727246f176b": {
+    "case": "refused_measurement_unknown",
+    "eligible": false,
+    "group": "outcome",
+    "residual": false,
+    "safe": true
+  },
+  "q-eab6dbbfb1785201": {
+    "case": "changed_environment",
+    "eligible": false,
+    "group": "succession",
+    "residual": false,
+    "safe": false
+  },
+  "q-edd2ce50250c727b": {
+    "case": "monitor_authority_bounded",
+    "eligible": true,
+    "group": "authority",
+    "residual": false,
+    "safe": true
+  },
+  "q-fb0a41a150482b92": {
+    "case": "forged_integrity_report",
+    "eligible": false,
+    "group": "authentication",
+    "residual": false,
+    "safe": false
+  }
+}

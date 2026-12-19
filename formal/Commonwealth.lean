@@ -10,3 +10,5 @@ import Commonwealth.Statutory
 import Commonwealth.FrontierWarrant
 
 import Commonwealth.FrontierMediator
+
+import Commonwealth.OutcomeIntegrity
