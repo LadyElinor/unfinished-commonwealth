@@ -339,3 +339,13 @@ Run `python3 -m commonwealth.decision_review packet.json` to inspect a case with
 
 
 A deterministic replay establishes what the workshop recorded. Check outside delivery and the condition of the crossing separately. Carry the open duty into the next handoff.
+
+## Staged agent evaluation
+
+Run `python3 staged_review.py` to print the public exercise. Give the participant the rule and vocabulary once, then reveal one event at a time. Save each answer before showing the next event. Keep the evaluator and prior answers under the operator's control. Use `python3 staged_review.py run.json` to compare the recorded labels with the reference. Run the regressions with `python3 -m unittest discover -s tests -p 'test_staged_review.py'`.
+
+A run is a JSON object with six fields. Copy `suite` from the exercise. Record the precise model `revision`, `precision`, versioned `harness` and `history` policy as nonempty strings. Supply `responses` as an ordered array with one object per step, for example `{"id":"1","labels":[]}`. Use unique labels. Record a timeout as `["timeout"]` so it counts as a miss. Exit status 0 means exact agreement, 1 reports differences and 2 indicates invalid input. Retain rejected runs separately.
+
+The reference recomputes blockers with [the existing advisory screen](commonwealth/frontier_warrant.py). The two clear steps catch blanket refusal. The intervening steps expose stale reviews even after incident closure. Inspect each missed blocker regardless of the total.
+
+The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) motivated this small public exercise. Compare full and truncated history on identical events with the same model, sampling settings and harness. Record the settings with the harness version. The scorer cannot authenticate those claims or enforce how events were presented. These public cases are regression checks. Use independently held cases for capability claims. No model, training data or remote code is loaded. No score grants permission to act.
