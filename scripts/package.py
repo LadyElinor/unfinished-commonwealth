@@ -103,6 +103,8 @@ def main():
                          "examples/continuity_review.py", "tests/test_continuity_review.py",
                          "commonwealth/governance_v1.py", "docs/GOVERNANCE_V1.md",
                          "tests/test_governance_v1.py", "examples/governance-v1.json",
+                         "commonwealth/public_commitment.py", "docs/PUBLIC_COMMITMENT.md",
+                         "tests/test_public_commitment.py", "formal/Commonwealth/PublicCommitment.lean",
                          "commonwealth/statutory_v1.py", "docs/STATUTORY_CHANGE.md",
                          "tests/test_statutory_v1.py", "examples/statutory-change-v1.json",
                          "commonwealth/outcomes_v1.py", "docs/OUTCOMES_V1.md",
@@ -151,6 +153,13 @@ def main():
                 or rehearsal["capacity"][1]["open"]["catalog"]["owner"] != "branch"
                 or sum(row["screen_passes"] for row in rehearsal["rotation"]) != 1):
             raise RuntimeError("Installed governance rehearsal lost a safeguard or an open duty")
+        public = json.loads(run([str(executable), "-m", "commonwealth.public_commitment"], smoke))
+        if (not public["bounded_baseline"]["review_clear"]
+                or public["joint_stress"]["review_clear"]
+                or public["joint_stress"]["blockers"] != ["joint-funding-shortfall"]
+                or public["replacement"]["outstanding"][0]["issue"] != "unsafe-utility"
+                or any(row["execution"] is not False for row in public.values())):
+            raise RuntimeError("Installed public commitment rehearsal lost a safeguard")
         statutory = json.loads(run([str(executable), "-m", "commonwealth.statutory_v1",
             str(source / "examples/statutory-change-v1.json")], smoke))
         if (statutory["work"]["follow_up"] is not True

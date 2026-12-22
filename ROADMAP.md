@@ -2,6 +2,16 @@
 
 For the implemented components, reproduction commands and bounded contribution tasks, see [Start here](docs/START_HERE.md). The original workshop remains frozen at 0.1.3; the current distribution is an unpublished 0.1.4rc1 research candidate.
 
+## Public commitments and contingent loss
+
+The [bounded public-commitment exercise](docs/PUBLIC_COMMITMENT.md) adds
+stage-specific evidence, joint scenario funding with protected service,
+continuing material concerns, and a stipulated incentive comparison.
+Before any real use, obtain an independent, redacted dossier and review
+of actual authority, guarantees, interdependencies, alternatives and
+remedy. The exercise does not change the historical journal or authorize
+financial or physical action.
+
 ## Measurement before additional protocol work
 
 The [fixed-trace timing comparison](docs/CHARGED_WORKSHOP_RESULTS.md) and the D1 external policy control now run alongside the historical evaluations. The [N1 warning study](docs/NEIGHBOR_TIMING_RESULTS.md) tests paid, fallible consultation against unconditional reservation, a coin and a matched instrument. A communal benefit beyond a fixed policy with equivalent information and independently held-out cases remain open gates.

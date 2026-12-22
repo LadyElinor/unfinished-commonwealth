@@ -8,6 +8,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Preamble and Guiding Principles](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md) · [序言与指导原则（简体中文）](docs/PREAMBLE_AND_GUIDING_PRINCIPLES.zh-CN.md)
 
+[Who receives the benefit and who carries the risk?](docs/PUBLIC_COMMITMENT.md) rehearses stage-specific readiness, joint cash under contingent calls, continuing objections and incentives without enabling execution. Run `python -m commonwealth.public_commitment`.
+
 [Can the promises be kept together?](docs/JOINT_REALIZABILITY.md) supplements decision review with a joint resource and timing witness, without changing execution authority.
 
 [Who is still bound by the withdrawn notice?](docs/GOVERNANCE_V1.md) follows a restriction into a successor’s instructions, reopens affected decisions and tests which promises fit together when urgent work competes with correction. Run `python -m commonwealth.governance_v1 examples/governance-v1.json`.

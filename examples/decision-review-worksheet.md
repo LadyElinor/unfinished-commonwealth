@@ -210,3 +210,32 @@ Use [the ride and the vote](../docs/STATUTORY_CHANGE.md) before relying on a cha
 - Which duty survives, which prerequisite limits power, and who owns the unanswered question? Record the first deadline, last useful opportunity, earlier review time and fallback.
 - What exact act was voted on? Record quorum, eligible members, attendance, named votes, exceptions, notice and what remains prohibited.
 - Which current grant covers this actor, act, matter and revision? Who can intervene before a missed opportunity becomes a claim for repair?
+
+## 8. Public commitments, contingent exposure and protected service
+
+Use the [public-commitment supplement](../docs/PUBLIC_COMMITMENT.md).
+This is an ordinary review aid; it does not delay a separately
+authorized emergency action or authorize any commitment.
+
+- Exact workfront, scope revision, material financial/physical exposure:
+- Complete dependency roster and independent evidence (condition, source,
+  availability, validity, contradiction and next observation):
+- Shared dependencies, cross-stage liabilities, separable enabling work
+  and stopping conditions:
+- Matched continuation, redesigned or staged work, preservation,
+  alternative service and termination:
+- Current cash, dated usable receipts, ordinary obligations, contingent
+  payments, protected service and fallback obligations; include the
+  same cutoffs and nonduplicated amounts in every admitted scenario:
+- Retained versus transferred risk, upside, fee, security, recoveries,
+  legal payer, ultimate incidence and uncertainty:
+- Who is protected by the proposed intervention: service users,
+  workers, creditors, owners or other parties? Alternatives and lawful
+  authority for each:
+- Independent review of the terms and incentive effects, including the
+  strongest objection and explicit response:
+- Stable issue identifier, epoch, owner, useful deadline and disposition
+  evidence; carry objection and outstanding loss through replacement
+  contracts, task orders and handoffs:
+- What remains owed if a decision is delayed, refused or superseded?
+  Who will verify that the service or remedy actually reached people?

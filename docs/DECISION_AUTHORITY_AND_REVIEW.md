@@ -8,6 +8,8 @@ Use the [decision and authorization worksheet](../examples/decision-review-works
 
 **Bundle feasibility:** Before relying on several commitments at once, apply the [typed relational coherence and joint-feasibility review](JOINT_REALIZABILITY.md). Preserve separate warrants; require one common resource/time witness or document an unresolved conflict and continuing duties. This review does not grant authority or delay a predelegated emergency stop.
 
+**Public commitments and contingent risk:** Apply the [public-commitment review](PUBLIC_COMMITMENT.md) before an ordinary material commitment, financing arrangement or guarantee. Bind readiness to the actual workfront and revision, reconcile all jointly due flows including protected services, carry material concerns across substitutions, and distinguish independently reviewed risk allocation from authorization. Continuity protection and relief retain their own warrants; a missed deadline does not discharge a duty.
+
 ## 1. Assign judgment before asking people to accept a duty
 
 Purpose, evidence, fair burdens and bounded authority are criteria. A procedure must also name the decision maker, the sequence, the review route and the point at which a decision takes effect.

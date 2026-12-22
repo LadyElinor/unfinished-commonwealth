@@ -19,6 +19,7 @@ The arithmetic and succession witnesses are in [Cases.lean](Commonwealth/Cases.l
 | [Evidence, commitments and repair](Commonwealth/Review.lean) | F1 disjoint financial coverage, I1 commitment classification, disclosure timing, R1 reviewer eligibility and M1 outcome-check qualification. Advance disclosure requires a documented departure and a dated notice covering the exact promise and change revision. Equal ticks leave order unknown. |
 | [Source structure](Commonwealth/Corpus.lean) | Each mapped claim binds a document heading, a Python declaration, the reviewed Lean theorem, and its expected proposition. |
 | [Statutory change](Commonwealth/Statutory.lean) | Continuing follow-up, scoped authority, competing clocks, range coverage and voting thresholds. [Exercise](../docs/STATUTORY_CHANGE.md) |
+| [Public commitment](Commonwealth/PublicCommitment.lean) | Joint prefix funding including protected service and contingent calls, concern identity through contract substitution and reopening, the two-state incentive threshold, and noncompensatory review gates. [Scope](../docs/PUBLIC_COMMITMENT.md). |
 
 A time boundary matters here. A workshop proposal expires **at** its expiry tick. An A1 mandate is still active **through** its last valid slot, subject to its other conditions. Applying one comparison operator to both rules changes behavior.
 

@@ -476,6 +476,32 @@ def statutory_checks(checks):
                          f"Statutory.complete {candidate['children']} {wanted} = {boolean(complete)}")
 
 
+def public_commitment_checks(checks):
+    from commonwealth.public_commitment import (
+        Concern, Flow, Payoff, Resolution, Scenario, cash_schedule,
+        incentive_reversal, outstanding,
+    )
+    ns = "PublicCommitment"
+    for left, right in itertools.product(itertools.product(range(2), repeat=4), repeat=2):
+        schedule = Scenario("s", (Flow(3, *left), Flow(4, *right)))
+        ok = all(row["status"] == "covered" for row in cash_schedule(0, schedule))
+        flow = lambda xs: "⟨" + ",".join(map(str, xs)) + "⟩"
+        checks.assert_eq("public cash", f"decide ({ns}.covered 0 {flow(left)} {flow(right)}) = {boolean(ok)}")
+    c = Concern("1", 2, "office", 1, 2)
+    for issue, epoch, available, independent, verified in itertools.product(
+            (1, 2), (1, 2), range(4), (False, True), (False, True)):
+        r = Resolution(str(issue), epoch, available, independent, verified)
+        settled = not outstanding((c,), (r,), 2)
+        expr = f"⟨{issue},{epoch},{available},{boolean(independent)},{boolean(verified)}⟩"
+        checks.assert_eq("public concern", f"decide ({ns}.settles ⟨1,2,1,2⟩ {expr} 2) = {boolean(settled)}")
+    safe = Payoff(8, 8, 0, 0, 0)
+    for support, fee in itertools.product(range(11), repeat=2):
+        risky = Payoff(20, -10, 0, support, fee)
+        ok = incentive_reversal(safe, risky, True)
+        checks.assert_eq("public incentive", f"decide ({ns}.strictReversal ⟨8,8,0,0,0⟩ "
+                         f"⟨20,-10,0,{support},{fee}⟩) = {boolean(ok)}")
+
+
 def main():
     subprocess.run(["lake", "build"], cwd=HERE, check=True)
     checks = Checks()
@@ -486,6 +512,7 @@ def main():
     institutions(checks)
     review_checks(checks)
     statutory_checks(checks)
+    public_commitment_checks(checks)
     checks.lines.append("end RuntimeComparison")
     path = HERE / ".lake" / "RuntimeComparison.lean"
     path.write_text("\n".join(checks.lines) + "\n", encoding="utf-8")

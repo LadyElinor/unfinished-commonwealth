@@ -26,3 +26,6 @@ SC1	Revoking the only grant leaves a preserved undertaking open	docs/STATUTORY_C
 SC2	A later mandate cannot restore a missed opportunity	docs/STATUTORY_CHANGE.md	Keep the first letter	commonwealth/statutory_v1.py#handoff	Commonwealth.Statutory.too_late_for_opportunity
 SC3	Two thirds of members present uses a ceiling	docs/STATUTORY_CHANGE.md	Count the hands and name the act	commonwealth/statutory_v1.py#meeting	Commonwealth.Statutory.ordinary_threshold
 SC4	The supplied ranges differ and a missing middle fails	docs/STATUTORY_CHANGE.md	Follow every paragraph	commonwealth/statutory_v1.py#range_review	Commonwealth.Statutory.range_witness
+PC1	Joint coverage implies ordinary coverage	docs/PUBLIC_COMMITMENT.md	Joint funding and protected service	commonwealth/public_commitment.py#cash_schedule	Commonwealth.PublicCommitment.joint_covers_ordinary
+PC2	Contract substitution preserves an outstanding concern	docs/PUBLIC_COMMITMENT.md	The concern follows the obligation	commonwealth/public_commitment.py#outstanding	Commonwealth.PublicCommitment.contract_substitution_preserves_open
+PC3	Strict reversal requires an incentive wedge exceeding the positive base gap	docs/PUBLIC_COMMITMENT.md	Who is insured against what?	commonwealth/public_commitment.py#incentive_reversal	Commonwealth.PublicCommitment.reversal_threshold
