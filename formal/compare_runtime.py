@@ -492,8 +492,49 @@ def public_commitment_checks(checks):
             (1, 2), (1, 2), range(4), (False, True), (False, True)):
         r = Resolution(str(issue), epoch, available, independent, verified)
         settled = not outstanding((c,), (r,), 2)
-        expr = f"⟨{issue},{epoch},{available},{boolean(independent)},{boolean(verified)}⟩"
+        expr = f"⟨{issue},{epoch},{available},{boolean(independent)},{option(boolean(verified))}⟩"
         checks.assert_eq("public concern", f"decide ({ns}.settles ⟨1,2,1,2⟩ {expr} 2) = {boolean(settled)}")
+    # Keep the historical 64 single-record checks above. Compare the actual
+    # list-level status and continuing obligation, including unknown findings.
+    def compare_concern(concern, rows, now):
+        pending = outstanding((concern,), rows, now)
+        status = pending[0]["status"] if pending else "settled"
+        ce = f"⟨{concern.issue},{concern.epoch},{concern.opened_at},{concern.useful_by}⟩"
+        def resolution_expr(r):
+            finding = option(None if r.disposition_verified is None
+                             else boolean(r.disposition_verified))
+            return f"⟨{r.issue},{r.epoch},{r.available_at},{boolean(r.independent_verified)},{finding}⟩"
+        args = f"{ce} {array(map(resolution_expr, rows))} {now}"
+        expression = (f"{ns}.concernStatus {args} = .{status} ∧ "
+                      f"decide ({ns}.pending {args}) = {boolean(bool(pending))}")
+        if pending:
+            expression += f" ∧ {ns}.overdue {ce} {now} = {boolean(pending[0]['late'])}"
+        checks.assert_eq("public concern roster", expression)
+
+    positive = Resolution("1", 2, 2, True, True)
+    negative = Resolution("1", 2, 2, True, False)
+    missing = Resolution("1", 2, 2, True, None)
+    # Every exclusion is tested on both polarities, not just positives.
+    variants = tuple(Resolution(str(issue), epoch, available, independent, value)
+                     for issue, epoch, available, independent in
+                     ((2, 2, 2, True), (1, 1, 2, True), (1, 2, 0, True),
+                      (1, 2, 2, False), (1, 2, 3, True), (1, 3, 3, True))
+                     for value in (True, False))
+    bank = (positive, negative, missing, *variants)
+    # Cartesian powers include both orders, repeated records, empty and
+    # singleton rosters. The same records are compared at earlier/later cutoffs.
+    for now in (1, 2, 3, 4):
+        for length in (0, 1, 2):
+            for rows in itertools.product(bank, repeat=length):
+                compare_concern(c, rows, now)
+        for rows in itertools.product((positive, negative, missing, variants[-3]), repeat=3):
+            compare_concern(c, rows, now)
+    # Reopening leaves the old ledger intact; only the new epoch and
+    # observations available since reopening are eligible.
+    reopened = Concern("1", 3, "office", 3, 4)
+    for now in (3, 4):
+        for rows in itertools.product(bank, repeat=2):
+            compare_concern(reopened, (positive, negative, *rows), now)
     safe = Payoff(8, 8, 0, 0, 0)
     for support, fee in itertools.product(range(11), repeat=2):
         risky = Payoff(20, -10, 0, support, fee)

@@ -109,6 +109,56 @@ class PublicCommitmentTests(unittest.TestCase):
         self.assertEqual(outstanding((c,), (exact, replace(exact, disposition_verified=False)),
                                      2)[0]["status"], "conflict")
 
+    def test_disposition_roster_conflict_is_order_and_duplicate_invariant(self):
+        c = Concern("C", 2, "office", 1, 2)
+        positive = Resolution("C", 2, 2, True, True)
+        negative = replace(positive, disposition_verified=False)
+        missing = replace(positive, disposition_verified=None)
+        for order in itertools.permutations((positive, negative, missing)):
+            for rows in (order, order + (positive,), order + (negative,)):
+                with self.subTest(rows=rows):
+                    report = self.screen(concerns=(c,), resolutions=rows)
+                    self.assertEqual(report["blockers"], ["material-objection-open"])
+                    self.assertEqual(report["outstanding"], [
+                        {"issue": "C", "epoch": 2, "owner": "office",
+                         "useful_by": 2, "late": True, "status": "conflict"}
+                    ])
+                    self.assertFalse(report["review_clear"])
+                    self.assertFalse(report["execution"])
+        for rows, expected in (((positive, positive, missing), []),
+                               ((negative, negative, missing), ["unresolved"]),
+                               ((missing,), ["unresolved"]), ((), ["unresolved"])):
+            self.assertEqual([r["status"] for r in outstanding((c,), rows, 2)], expected)
+
+    def test_dispositions_recheck_cutoff_and_epoch_without_rewriting_history(self):
+        c = Concern("C", 2, "office", 1, 2)
+        positive = Resolution("C", 2, 2, True, True)
+        negative = replace(positive, disposition_verified=False, available_at=3)
+        rows = (positive, negative)
+        self.assertEqual(outstanding((c,), rows, 2), [])
+        self.assertEqual(outstanding((c,), rows, 3)[0]["status"], "conflict")
+        self.assertEqual(outstanding((c,), rows, 2), [])  # same historical cutoff
+        for polarity in (True, False):
+            no_effect = tuple(replace(positive, disposition_verified=polarity, **changes)
+                              for changes in ({"issue": "other"}, {"epoch": 1},
+                                              {"available_at": 0}, {"available_at": 4},
+                                              {"independent_verified": False}))
+            self.assertEqual(outstanding((c,), (positive, *no_effect), 3), [])
+        fresh = replace(c, epoch=3, opened_at=3, useful_by=4)
+        self.assertEqual(outstanding((fresh,), rows, 3)[0]["status"], "unresolved")
+        disposition = replace(positive, epoch=3, available_at=3)
+        self.assertEqual(outstanding((fresh,), (*rows, disposition), 3), [])
+        self.assertEqual(outstanding((fresh,), (*rows, disposition,
+                         replace(disposition, disposition_verified=False)), 3)[0]["status"], "conflict")
+        # Contract replacement does not select a favorable record or erase the issue.
+        for revision in ("v1", "v2"):
+            report = self.screen(stage=replace(self.stage, now=3, revision=revision),
+                                 receipts=tuple(replace(r, revision=revision) for r in self.receipts),
+                                 concerns=(c,), resolutions=rows)
+            self.assertEqual(report["outstanding"][0]["status"], "conflict")
+            self.assertFalse(report["review_clear"])
+            self.assertFalse(report["execution"])
+
     def test_incentive_change_and_terms_review(self):
         self.assertIs(incentive_reversal(self.safe, self.risky, True), True)
         self.assertIs(incentive_reversal(self.safe, replace(self.risky, bad_support=0), True), False)
