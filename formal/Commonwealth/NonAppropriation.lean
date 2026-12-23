@@ -8,7 +8,7 @@ structure Case where
   urgent : Bool
   necessary : Bool
   reviewed : Bool
-  scoped : Bool
+  withinScope : Bool
   live : Bool
   conscienceFree : Bool
   safeExit : Bool
@@ -16,7 +16,7 @@ structure Case where
   delivered : Bool
 
 def eligible (c : Case) : Bool :=
-  c.mandate && c.scoped && c.live && c.conscienceFree && c.safeExit &&
+  c.mandate && c.withinScope && c.live && c.conscienceFree && c.safeExit &&
     (c.consent || (c.urgent && c.necessary && c.reviewed))
 
 def outstanding (c : Case) : Bool := c.duty && !c.delivered
