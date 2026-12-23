@@ -68,13 +68,13 @@ structure Dissent where
   received : Nat
   lastUseful : Nat
   independentlyChecked : Option Bool
-  protected : Option Bool
+  protectedRoute : Option Bool
   evidenceRetained : Option Bool
   deriving Repr
 
 def dissentRoute (d : Dissent) : Bool :=
   d.challenged != d.reviewer && decide (d.received ≤ d.lastUseful) &&
-  verified d.independentlyChecked && verified d.protected && verified d.evidenceRetained
+  verified d.independentlyChecked && verified d.protectedRoute && verified d.evidenceRetained
 
 theorem selfReviewFails (d : Dissent) (h : d.challenged = d.reviewer) :
     dissentRoute d = false := by

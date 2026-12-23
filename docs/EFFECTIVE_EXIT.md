@@ -73,7 +73,7 @@ they fail to demonstrate readiness. Same-period inflows must precede expenses
 or be modeled on a finer grid. The release does not infer facts from a salary,
 and no grant is sufficient on its own.
 
-Run the deterministic adversarial fixture script `python exit_experiment.py`
+Run the deterministic adversarial fixture script `python -m commonwealth.exit_experiment`
 and `python -m unittest discover -s tests -p 'test_effective_exit.py'`.
 The synthetic cases include legitimate exit and ordinary post-service work,
 late windfall, missing downside, lost rights, retaliation, captured review,

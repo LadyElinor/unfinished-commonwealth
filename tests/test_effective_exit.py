@@ -1,7 +1,7 @@
 import itertools
 import unittest
 from commonwealth.effective_exit import *
-from exit_experiment import report
+from commonwealth.exit_experiment import report
 
 class EffectiveExitTest(unittest.TestCase):
     def test_adversarial_fixtures(self):
