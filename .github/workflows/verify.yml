@@ -37,6 +37,8 @@ jobs:
           python mutation_check.py
           python ../answerability_compare.py > .lake/AnswerabilityComparison.lean
           lake env lean .lake/AnswerabilityComparison.lean
+          python ../exit_compare.py > .lake/ExitComparison.lean
+          lake env lean -DwarningAsError=true .lake/ExitComparison.lean
       - name: Build the pinned Answerable Care integration
         working-directory: formal/answerable-care
         run: |

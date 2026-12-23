@@ -92,3 +92,7 @@ The workshop runs include the five-tick demonstration, all 15 scripted compariso
 ## Effective answerability
 
 [EffectiveAnswerability.lean](Commonwealth/EffectiveAnswerability.lean) models work conservation, non-erasure of unresolved notices and exact authority. [Scope, comparison and adversarial exercise](../docs/EFFECTIVE_ANSWERABILITY.md). The generated `AnswerabilityComparison.lean` checks 256 finite projections.
+
+## Effective exit and entrusted privilege
+
+[EffectiveExit.lean](Commonwealth/EffectiveExit.lean) tests dated prefix coverage, scenario completeness, protected dissent and scoped entrusted use; [scope and limitations](../docs/EFFECTIVE_EXIT.md).
