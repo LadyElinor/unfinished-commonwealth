@@ -18,6 +18,10 @@ MUTATIONS = (
      '.keeper (.handoff ⟨[.valid 2],2,1⟩)).map State.challenges) = some [("counterstory-3","observe-1")]'),
     ("post-budget review limit", "Workshop", "s.reviews < 32", "s.reviews ≤ 32",
      'debit {fixture := ⟨[],0,0⟩, count := 288, reviews := 32} .neighbor (.counterstory "observe-1") = none'),
+    ("positive-only discharge", "PublicCommitment",
+     "if hasDisposition c records now false then .conflict else .settled", ".settled",
+     "PublicCommitment.concernStatus ⟨1,2,1,2⟩ "
+     "[⟨1,2,2,true,some true⟩,⟨1,2,2,true,some false⟩] 2 = .conflict"),
     ("override denominator", "Institutions", "3*v.yes ≥ 2*v.seats", "3*v.yes ≥ 2*(v.yes + v.no)",
      "Assembly.passes true ⟨5,2,1,0⟩ = false"),
 )
@@ -46,6 +50,16 @@ def main():
                     start, stop = text.index("namespace Assembly"), text.index("theorem passage_requires_quorum")
                     text = ("import Commonwealth.Workshop\nnamespace Commonwealth\n" + text[start:stop]
                             + "end Assembly\nend Commonwealth\n")
+                if dependency == "PublicCommitment":
+                    # Extract just the actual disposition definitions; the mutation
+                    # must compile before checking the unchanged conflict witness.
+                    start = text.index("structure Concern")
+                    split = text.index("theorem hasDisposition_iff")
+                    resume = text.index("inductive ConcernStatus")
+                    stop = text.index("theorem settled_iff")
+                    text = ("import Std\nnamespace Commonwealth.PublicCommitment\n"
+                            + text[start:split] + text[resume:stop]
+                            + "end Commonwealth.PublicCommitment\n")
                 (root / "Commonwealth" / f"{dependency}.lean").write_text(text, encoding="utf-8")
             file = root / "Commonwealth" / f"{module}.lean"
             source = file.read_text(encoding="utf-8")

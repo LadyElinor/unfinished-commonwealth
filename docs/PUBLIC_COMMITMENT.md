@@ -74,10 +74,17 @@ Assign each material objection a stable identifier, an epoch, an
 owner, a documented opening time and the last useful response time.
 Changing a contract number, task order, subcontract, office or funding
 route does not establish a resolution. Retain the issue across the
-revision until an independent verified disposition for that issue
-and epoch is available. Preserve conflicts; reopening advances the
-epoch, so an old resolution does not settle the new question. When
-the useful time passes, record lost opportunity, outstanding duty,
+revision until the qualified dispositions
+for that issue and epoch contain a positive disposition and no negative
+disposition. A negative alone (or no determinate qualified observation)
+leaves it unresolved; a positive and a negative leave it in conflict.
+Duplicates and order do not change the result. Reopening advances the
+epoch and resets the opening time, so old dispositions do not settle
+the new question. An unavailable later receipt cannot alter an earlier
+as-of review, but a later eligible negative can reopen the *review
+finding* from settled to conflict without advancing the issue epoch.
+A new epoch is an explicit reopening, not an automatic consequence
+of chronological disagreement. When the useful time passes, record lost opportunity, outstanding duty,
 fallback and who still must answer. A verified disposition of an
 objection is not by itself evidence that every injured party has
 received relief. Follow the remedy separately.
@@ -136,14 +143,70 @@ three-condition/roster combinations, 256 small joint two-cutoff
 cash schedules, cutoff boundaries, wrong revision, inconsistent
 evidence, incomplete rosters, stale concerns and incentive controls.
 The [Lean specification](../formal/Commonwealth/PublicCommitment.lean)
-proves twelve conditional results. The existing source audit binds
-selected claims to their declared theorems. The runtime comparison
-checks 256 fully specified cash schedules, 64 single-resolution
-cases and 121 payoff/fee examples against Lean. Python additionally
-handles incomplete and conflicting observations; the simplified Lean
-pending predicate assumes a single qualified disposition can settle
-the issue and does not model conflicts among several dispositions.
-No whole-program refinement proof is claimed.
+preserves the historical funding, contract and incentive proofs. Its
+list-level disposition classifier now has three outcomes. A single
+positive record is only a candidate; closure requires positive evidence
+and absence of qualified negative evidence in the supplied roster.
+The source audit binds the conflict-preservation theorem to this
+section and the Python `outstanding` implementation. The classifier
+is invariant under equal membership (thus permutations and duplicates);
+ineligible and missing dispositions are inert. An explicitly reopened
+epoch cannot be settled by old-epoch records. Contradictions prevent
+the noncompensatory advisory gate from clearing.
+
+The runtime comparison retains its 256 complete cash schedules,
+64 single-resolution cases and 121 payoff/fee examples. It additionally
+checks 1,670 roster/cutoff examples: ordered pairs, repeated records,
+empty rosters, triples, both polarities of excluded records, missing
+observations, later evidence and reopened epochs. It compares status,
+pending duty and (when outstanding) lateness. Python tests also exercise
+the full review screen and non-authorizing result.
+
+Refinement limits: these checks quantify over supplied Lean lists and
+numeric identifiers or compare finite examples; they do not prove
+Python constructors, roster completeness, owner identity/assignment,
+authenticated independent verification, reliable availability times or
+a persistent revision history. Lean's reopen helper assumes a valid new
+opening/deadline; Python rejects malformed/future concerns and duplicate
+issue identities in the current roster. The formal deadline is not an
+expiry: later qualified dispositions remain relevant. A deliberate
+adjudication that sets evidence aside, changes its authority or resolves
+an actual conflict needs separate provenance and a justified epoch
+transition; neither implementation infers that from record order.
+Readiness, funding, actual relief and lawful authorization remain
+separate. No whole-program refinement proof is claimed.
+
+### Related specifications (source review)
+
+- [Eosphorus DispositionHistory](https://github.com/LadyElinor/Eosphorus/blob/da6868855d26e04f5efe686832aff603b03cf88e/formal/DispositionHistory.lean)
+  separates procedural closure from standing merits and keeps historical
+  findings. Its support/reject actions stipulate an authoritative event
+  order, not independent simultaneous evidence; a list-level conflict
+  gate belongs upstream of any promotion to a standing finding.
+  [StageReadiness](https://github.com/LadyElinor/Eosphorus/blob/da6868855d26e04f5efe686832aff603b03cf88e/formal/StageReadiness.lean)
+  tests scope and availability of individual receipts but receives
+  already assessed conditions. A qualified conflict reducer is warranted
+  at that input boundary, without treating old evidence as current.
+  [Continuity](https://github.com/LadyElinor/Eosphorus/blob/da6868855d26e04f5efe686832aff603b03cf88e/formal/Continuity.lean)
+  already separates ownership transfer from actual delivery; a favorable
+  disposition must not be treated as delivery.
+- [Answerable Care SafetyDisposition](https://github.com/LadyElinor/AcccountableCare/blob/c341dc9dbf2f6f008d1637664255b75fab64a889/AnswerableCare/SafetyDisposition.lean)
+  qualifies one optional disposition by notice, checkpoint, independent
+  reviewers, time, authority and nonretaliation. Extending its boundary
+  to multiple live positive and adverse dispositions is warranted before
+  a caller can select a favorable disposition; an adverse verdict is
+  not the same as a failed authentication check. Care's
+  [CareUnderPressure](https://github.com/LadyElinor/AcccountableCare/blob/c341dc9dbf2f6f008d1637664255b75fab64a889/AnswerableCare/CareUnderPressure.lean)
+  already retains conflicting equally dated authoritative challenge
+  rulings using the ledger, and requires new selection for verified
+  alternatives. Its explicitly adjudicated, most-recent-ruling semantics
+  must not be replaced wholesale with Commonwealth's same-epoch
+  observational rule. The Commonwealth/Care bridge should retain both
+  independent screens and never substitute a contract or route change
+  for delivery.
+
+These are scope comparisons against the named revisions, not findings
+of operational failure or modifications to the other repositories.
 
 Source basis: Eosphorus at revision
 [`da6868855d26e04f5efe686832aff603b03cf88e`](https://github.com/LadyElinor/Eosphorus/commit/da6868855d26e04f5efe686832aff603b03cf88e),
