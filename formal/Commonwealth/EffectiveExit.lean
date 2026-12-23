@@ -49,12 +49,20 @@ def scenarioOK (ticks : List Nat) (rightsCount : Nat) (s : Scenario) : Bool :=
   verified s.reachable && verified s.nonretaliation &&
   verified s.independentlyChecked && prefixCovered s.opening s.rows
 
-def uniqueIds (xs : List Nat) : Bool := decide xs.Nodup && !xs.isEmpty
+def noDuplicate : List Nat → Bool
+  | [] => true
+  | x :: xs => !xs.contains x && noDuplicate xs
+
+def uniqueIds (xs : List Nat) : Bool := noDuplicate xs && !xs.isEmpty
+
+def strictTicks : List Nat → Bool
+  | [] => true
+  | x :: xs => xs.all (fun y => decide (x < y)) && strictTicks xs
 
 def robustExit (required ticks : List Nat) (rightsCount : Nat)
     (ss : List Scenario) : Bool :=
   uniqueIds required && decide (2 ≤ required.length) &&
-  uniqueIds ticks && ticks == ticks.mergeSort (fun a b => decide (a ≤ b)) &&
+  uniqueIds ticks && strictTicks ticks &&
   decide (0 < rightsCount) &&
   ss.map Scenario.id == required && ss.all (scenarioOK ticks rightsCount)
 
