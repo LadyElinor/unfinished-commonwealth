@@ -53,7 +53,7 @@ def priority (r : Report) : Nat :=
   if r.triageVerified then r.priority else min r.priority 1
 
 theorem unverified_routine_protected (r : Report) (h : r.triageVerified = false) :
-    priority r ≤ 1 := by simp [priority, h]
+    priority r ≤ 1 := by simp [priority, h] <;> omega
 
 def qualified (r : Report) (d : Disposition) (now : Nat) : Bool :=
   (d.report == r.id) && (d.epoch == r.epoch) && (d.payload == r.payload) &&
