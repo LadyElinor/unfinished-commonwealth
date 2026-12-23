@@ -122,7 +122,14 @@ def main():
                          "roster_experiment.py", "commonwealth/formation.py",
                          "commonwealth/formation_experiment.py", "tests/test_formation.py",
                          "formal/Commonwealth/Formation.lean", "formal/formation_compare.py",
-                         "docs/FREEDOM_OF_CONSCIENCE.md"):
+                         "docs/FREEDOM_OF_CONSCIENCE.md",
+                         "commonwealth/independent_safeguards.py", "commonwealth/formation_safeguards.py",
+                         "commonwealth/safeguards_experiment.py", "commonwealth/safeguards_mutations.py",
+                         "tests/test_independent_safeguards.py", "tests/test_formation_safeguards.py",
+                         "formal/Commonwealth/IndependentSafeguards.lean",
+                         "formal/Commonwealth/FormationSafeguards.lean",
+                         "formal/formation_safeguards_compare.py", "safeguards_compare.py",
+                         "docs/INDEPENDENT_SAFEGUARDS.md"):
             if not (source / relative).is_file():
                 raise RuntimeError(f"Source archive omitted {relative}")
         # Run the same checks on what downstream source users actually receive.

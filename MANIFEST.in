@@ -24,3 +24,5 @@ include staged_review.py
 include cooperation_experiment.py non_appropriation.py
 
 include roster_experiment.py
+
+include safeguards_compare.py

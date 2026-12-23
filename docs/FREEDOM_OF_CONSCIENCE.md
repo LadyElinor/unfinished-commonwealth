@@ -119,3 +119,12 @@ versus public claim boundary and unknown reliance veto, the sacrifice and
 harm-duty conditions, coercion and noncompensation, and continued duty
 after departure with absent or mismatched receipts. The ordinary repository
 axiom audit checks the new import. The proofs concern the model only.
+
+### Follow-up: protected independent intake (23 December 2026)
+
+The residuals above motivate the [independent safeguards extension](INDEPENDENT_SAFEGUARDS.md).
+For protected institutional review, use the stronger composed API rather than
+these legacy Boolean projections alone. The new controls preserve disagreement
+and verify exact pinned evidence, scope, independent role separation, covered
+dependent costs and observed delivery. They still cannot detect a wholly
+captured or colluding external intake whose inputs are indistinguishable.

@@ -520,6 +520,17 @@ def main():
     print(f"{sum(checks.counts.values())} comparisons passed across {len(checks.seen_actions)} workshop commands.")
     print(dict(checks.counts))
     subprocess.run([sys.executable, str(HERE / "formation_compare.py")], cwd=HERE, check=True)
+    path = HERE / ".lake" / "SafeguardsComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "safeguards_compare.py", "--commonwealth"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("2676 independent-safeguards comparisons passed.")
+    subprocess.run([sys.executable, str(HERE/"formation_safeguards_compare.py")],
+                   cwd=HERE, check=True)
+    subprocess.run([sys.executable, "-m", "commonwealth.safeguards_mutations"],
+                   cwd=HERE.parent, check=True)
 
 
 if __name__ == "__main__":
