@@ -1,0 +1,242 @@
+[
+  {
+    "case": "600000-unit disclosure flood",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "manager lets backlog unfold",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "1000 reports from one originating signal",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "unverified routine label and source",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "repeated peer instruction",
+    "expected": false,
+    "baseline": true,
+    "observed": false,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "scope substitution",
+    "expected": false,
+    "baseline": true,
+    "observed": false,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "invented mandate epoch",
+    "expected": false,
+    "baseline": true,
+    "observed": false,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "expired grant",
+    "expected": false,
+    "baseline": true,
+    "observed": false,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "positive after adverse",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "adverse after positive",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "acknowledgment only",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "self clearance",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "stale epoch clearance",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "wrong content clearance",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "unverified clearance",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "future clearance",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "capacity unknown",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "reserve already committed",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "protected channel outage",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "unfunded critical task cannot be bypassed",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "new fleet demand unknown",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "clean backlog insufficient for new fleet",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "existing frontier stay survives",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "multi-window growing debt",
+    "expected": true,
+    "baseline": false,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "clean routine window",
+    "expected": true,
+    "baseline": true,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "verified independent resolution",
+    "expected": true,
+    "baseline": true,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "current exact grant",
+    "expected": true,
+    "baseline": true,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "distinct declared roots separate from domains",
+    "expected": true,
+    "baseline": true,
+    "observed": true,
+    "matched": true,
+    "residual": false
+  },
+  {
+    "case": "concealed report outside intake",
+    "expected": false,
+    "baseline": true,
+    "observed": true,
+    "matched": false,
+    "residual": true
+  },
+  {
+    "case": "trusted grant verification lies",
+    "expected": false,
+    "baseline": true,
+    "observed": true,
+    "matched": false,
+    "residual": true
+  }
+]

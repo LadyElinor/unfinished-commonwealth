@@ -16,6 +16,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [The safety warrant that expires](docs/FRONTIER_WARRANT.md) is an advisory review of exact model scope, independent evidence, active stays and incident epochs, not an expansion of execution authority.
 
+[Can the overseer read the answer?](docs/EFFECTIVE_ANSWERABILITY.md) tests review saturation, protected intake, unresolved adverse evidence and the distinction between peer signals and authority. Run `python -m commonwealth.answerability_experiment`.
+
 ## Where to start
 
 | Part | What you can do here |

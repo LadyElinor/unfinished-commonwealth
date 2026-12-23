@@ -35,6 +35,8 @@ jobs:
           python contract_mutation_check.py
           python compare_runtime.py
           python mutation_check.py
+          python ../answerability_compare.py > .lake/AnswerabilityComparison.lean
+          lake env lean .lake/AnswerabilityComparison.lean
       - name: Build the pinned Answerable Care integration
         working-directory: formal/answerable-care
         run: |
