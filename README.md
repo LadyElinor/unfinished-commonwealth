@@ -363,3 +363,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Institutional truthfulness and missing reports](docs/TRUTHFULNESS.md)
 
 [The door that must remain open](docs/EFFECTIVE_EXIT.md) · [Lean model](formal/Commonwealth/EffectiveExit.lean) · `python exit_experiment.py`.
+
+[The person outside the register · independent discovery](docs/ROSTER.md)

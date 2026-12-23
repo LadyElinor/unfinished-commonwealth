@@ -22,3 +22,4 @@ import Commonwealth.NonAppropriation
 import Commonwealth.Truthfulness
 
 import Commonwealth.EffectiveExit
+import Commonwealth.Roster
