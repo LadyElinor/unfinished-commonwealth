@@ -118,7 +118,11 @@ def main():
                          "examples/outcome-integrity/decisions.sha256",
                          "examples/outcome-integrity/contract.json",
                          "examples/outcome-integrity/results.json",
-                         "commonwealth/outcome_integrity.py", "tests/test_outcome_integrity.py"):
+                         "commonwealth/outcome_integrity.py", "tests/test_outcome_integrity.py",
+                         "roster_experiment.py", "commonwealth/formation.py",
+                         "commonwealth/formation_experiment.py", "tests/test_formation.py",
+                         "formal/Commonwealth/Formation.lean", "formal/formation_compare.py",
+                         "docs/FREEDOM_OF_CONSCIENCE.md"):
             if not (source / relative).is_file():
                 raise RuntimeError(f"Source archive omitted {relative}")
         # Run the same checks on what downstream source users actually receive.

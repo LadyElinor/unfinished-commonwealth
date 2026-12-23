@@ -519,6 +519,7 @@ def main():
     subprocess.run(["lake", "env", "lean", str(path)], cwd=HERE, check=True)
     print(f"{sum(checks.counts.values())} comparisons passed across {len(checks.seen_actions)} workshop commands.")
     print(dict(checks.counts))
+    subprocess.run([sys.executable, str(HERE / "formation_compare.py")], cwd=HERE, check=True)
 
 
 if __name__ == "__main__":

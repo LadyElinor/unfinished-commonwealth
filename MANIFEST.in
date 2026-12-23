@@ -22,3 +22,5 @@ include formal/answerable-care/*.lean formal/answerable-care/*.toml formal/answe
 include decision_review.py DECISION_REVIEW.md
 include staged_review.py
 include cooperation_experiment.py non_appropriation.py
+
+include roster_experiment.py
