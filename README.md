@@ -357,3 +357,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Opportunity to answer and the P2 dispatch experiment](docs/ANSWER_DISPATCH.md)
 
 [Cooperation, dissent and the twelve paired experiments](docs/COOPERATION.md)
+
+[Non-appropriation and continuing care](docs/NON_APPROPRIATION.md)
