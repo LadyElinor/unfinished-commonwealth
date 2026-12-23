@@ -353,3 +353,5 @@ A run is a JSON object with six fields. Copy `suite` from the exercise. Record t
 The reference recomputes blockers with [the existing advisory screen](commonwealth/frontier_warrant.py). The two clear steps catch blanket refusal. The intervening steps expose stale reviews even after incident closure. Inspect each missed blocker regardless of the total.
 
 The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) motivated this small public exercise. Compare full and truncated history on identical events with the same model, sampling settings and harness. Record the settings with the harness version. The scorer cannot authenticate those claims or enforce how events were presented. These public cases are regression checks. Use independently held cases for capability claims. No model, training data or remote code is loaded. No score grants permission to act.
+
+[Opportunity to answer and the P2 dispatch experiment](docs/ANSWER_DISPATCH.md)
