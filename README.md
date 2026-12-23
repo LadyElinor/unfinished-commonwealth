@@ -355,3 +355,5 @@ The reference recomputes blockers with [the existing advisory screen](commonweal
 The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) motivated this small public exercise. Compare full and truncated history on identical events with the same model, sampling settings and harness. Record the settings with the harness version. The scorer cannot authenticate those claims or enforce how events were presented. These public cases are regression checks. Use independently held cases for capability claims. No model, training data or remote code is loaded. No score grants permission to act.
 
 [Opportunity to answer and the P2 dispatch experiment](docs/ANSWER_DISPATCH.md)
+
+[Cooperation, dissent and the twelve paired experiments](docs/COOPERATION.md)

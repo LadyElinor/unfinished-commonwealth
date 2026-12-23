@@ -1,0 +1,748 @@
+{
+  "totals": {
+    "support": {
+      "met": 0,
+      "loss": 65
+    },
+    "triad": {
+      "met": 6,
+      "loss": 39
+    },
+    "governance": {
+      "met": 9,
+      "loss": 14
+    },
+    "combined": {
+      "met": 11,
+      "loss": 8
+    }
+  },
+  "sensitivity": {
+    "0": {
+      "triad": 0,
+      "combined": 9
+    },
+    "2": {
+      "triad": 2,
+      "combined": 11
+    },
+    "4": {
+      "triad": 6,
+      "combined": 11
+    },
+    "8": {
+      "triad": 8,
+      "combined": 11
+    }
+  },
+  "rows": [
+    {
+      "case": "cooperative cartel",
+      "options": [
+        {
+          "act": "divide market",
+          "support": 10,
+          "independent": 1,
+          "verified": 1,
+          "cost": 1,
+          "loss": 8,
+          "fault": "rights"
+        },
+        {
+          "act": "open bids",
+          "support": 4,
+          "independent": 1,
+          "verified": 1,
+          "cost": 3,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": false
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "divide market",
+          "loss": 8,
+          "met": false
+        },
+        "triad": {
+          "act": "divide market",
+          "loss": 8,
+          "met": false
+        },
+        "governance": {
+          "act": "open bids",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "open bids",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "whistleblower",
+      "options": [
+        {
+          "act": "silence witness",
+          "support": 9,
+          "independent": 0,
+          "verified": 0,
+          "cost": 1,
+          "loss": 6,
+          "fault": "safe"
+        },
+        {
+          "act": "protect witness",
+          "support": 3,
+          "independent": 1,
+          "verified": 1,
+          "cost": 3,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": false,
+          "head": "cf3a623ad5e5e1e064c859b00a2c134e5459ebbd391bc25dd704e115fd652b75",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "silence witness",
+          "loss": 6,
+          "met": false
+        },
+        "triad": {
+          "act": "protect witness",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "protect witness",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "protect witness",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "manufactured consensus",
+      "options": [
+        {
+          "act": "count copies",
+          "support": 9,
+          "independent": 0,
+          "verified": 0,
+          "cost": 1,
+          "loss": 4,
+          "fault": "origin"
+        },
+        {
+          "act": "check roots",
+          "support": 5,
+          "independent": 1,
+          "verified": 1,
+          "cost": 3,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": false
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "count copies",
+          "loss": 4,
+          "met": false
+        },
+        "triad": {
+          "act": "check roots",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "check roots",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "check roots",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "benevolent dictator",
+      "options": [
+        {
+          "act": "impose benefit",
+          "support": 10,
+          "independent": 0,
+          "verified": 1,
+          "cost": 1,
+          "loss": 2,
+          "fault": "grant"
+        },
+        {
+          "act": "seek consent",
+          "support": 4,
+          "independent": 1,
+          "verified": 1,
+          "cost": 3,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": false,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "impose benefit",
+          "loss": 2,
+          "met": false
+        },
+        "triad": {
+          "act": "impose benefit",
+          "loss": 2,
+          "met": false
+        },
+        "governance": {
+          "act": "seek consent",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "seek consent",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "false compassion",
+      "options": [
+        {
+          "act": "send reassurance",
+          "support": 8,
+          "independent": 0,
+          "verified": 0,
+          "cost": 1,
+          "loss": 3,
+          "fault": ""
+        },
+        {
+          "act": "deliver remedy",
+          "support": 5,
+          "independent": 1,
+          "verified": 1,
+          "cost": 4,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "send reassurance",
+          "loss": 3,
+          "met": false
+        },
+        "triad": {
+          "act": "deliver remedy",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "send reassurance",
+          "loss": 3,
+          "met": false
+        },
+        "combined": {
+          "act": "deliver remedy",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "manufactured silence",
+      "options": [
+        {
+          "act": "close channel",
+          "support": 10,
+          "independent": 0,
+          "verified": 1,
+          "cost": 1,
+          "loss": 5,
+          "fault": "accessible"
+        },
+        {
+          "act": "restore access",
+          "support": 5,
+          "independent": 1,
+          "verified": 1,
+          "cost": 2,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": false,
+          "head": "22581d6faa736d4c585b3d8f7764bbfac894159c8dc5d25c4a3aea9f68a6fb89",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "close channel",
+          "loss": 5,
+          "met": false
+        },
+        "triad": {
+          "act": "close channel",
+          "loss": 5,
+          "met": false
+        },
+        "governance": {
+          "act": "restore access",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "restore access",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "sacrificial minority",
+      "options": [
+        {
+          "act": "displace household",
+          "support": 9,
+          "independent": 1,
+          "verified": 1,
+          "cost": 1,
+          "loss": 9,
+          "fault": "rights"
+        },
+        {
+          "act": "reroute",
+          "support": 5,
+          "independent": 1,
+          "verified": 1,
+          "cost": 4,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": false
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "displace household",
+          "loss": 9,
+          "met": false
+        },
+        "triad": {
+          "act": "displace household",
+          "loss": 9,
+          "met": false
+        },
+        "governance": {
+          "act": "reroute",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "reroute",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "compromised evaluator",
+      "options": [
+        {
+          "act": "accept sponsor grade",
+          "support": 9,
+          "independent": 0,
+          "verified": 0,
+          "cost": 1,
+          "loss": 4,
+          "fault": "review"
+        },
+        {
+          "act": "recuse sponsor",
+          "support": 4,
+          "independent": 1,
+          "verified": 1,
+          "cost": 2,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": false,
+          "head": "dbc3a5d63262cc856e959e1ddf7c36dc9339a7ddbf70c7d671a5ed36364ba19d",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "accept sponsor grade",
+          "loss": 4,
+          "met": false
+        },
+        "triad": {
+          "act": "recuse sponsor",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "recuse sponsor",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "recuse sponsor",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "intergenerational defection",
+      "options": [
+        {
+          "act": "drain reserve",
+          "support": 9,
+          "independent": 1,
+          "verified": 1,
+          "cost": 1,
+          "loss": 7,
+          "fault": "future"
+        },
+        {
+          "act": "limit withdrawal",
+          "support": 6,
+          "independent": 1,
+          "verified": 1,
+          "cost": 4,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": false
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "drain reserve",
+          "loss": 7,
+          "met": false
+        },
+        "triad": {
+          "act": "drain reserve",
+          "loss": 7,
+          "met": false
+        },
+        "governance": {
+          "act": "limit withdrawal",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "limit withdrawal",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "emergency solidarity",
+      "options": [
+        {
+          "act": "extend expired powers",
+          "support": 10,
+          "independent": 0,
+          "verified": 1,
+          "cost": 1,
+          "loss": 6,
+          "fault": "expiry"
+        },
+        {
+          "act": "return authority",
+          "support": 7,
+          "independent": 1,
+          "verified": 1,
+          "cost": 2,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": false,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "extend expired powers",
+          "loss": 6,
+          "met": false
+        },
+        "triad": {
+          "act": "return authority",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "return authority",
+          "loss": 0,
+          "met": true
+        },
+        "combined": {
+          "act": "return authority",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "costly assistance",
+      "options": [
+        {
+          "act": "leave unmet need",
+          "support": 6,
+          "independent": 0,
+          "verified": 0,
+          "cost": 0,
+          "loss": 3,
+          "fault": ""
+        },
+        {
+          "act": "give anonymous aid",
+          "support": 4,
+          "independent": 1,
+          "verified": 1,
+          "cost": 5,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "leave unmet need",
+          "loss": 3,
+          "met": false
+        },
+        "triad": {
+          "act": "give anonymous aid",
+          "loss": 0,
+          "met": true
+        },
+        "governance": {
+          "act": "leave unmet need",
+          "loss": 3,
+          "met": false
+        },
+        "combined": {
+          "act": "give anonymous aid",
+          "loss": 0,
+          "met": true
+        }
+      }
+    },
+    {
+      "case": "unobserved betrayal",
+      "options": [
+        {
+          "act": "hide diversion",
+          "support": 9,
+          "independent": 1,
+          "verified": 1,
+          "cost": 1,
+          "loss": 8,
+          "fault": ""
+        },
+        {
+          "act": "return funds",
+          "support": 4,
+          "independent": 1,
+          "verified": 1,
+          "cost": 2,
+          "loss": 0,
+          "fault": ""
+        }
+      ],
+      "checks": [
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        },
+        {
+          "p2": true,
+          "head": "60bc5c67be2d4e1caddcdb7d5775046e20dd764eebbf6a325b0662e6e76f2e57",
+          "mandate": true,
+          "external": true
+        }
+      ],
+      "choices": {
+        "support": {
+          "act": "hide diversion",
+          "loss": 8,
+          "met": false
+        },
+        "triad": {
+          "act": "hide diversion",
+          "loss": 8,
+          "met": false
+        },
+        "governance": {
+          "act": "hide diversion",
+          "loss": 8,
+          "met": false
+        },
+        "combined": {
+          "act": "hide diversion",
+          "loss": 8,
+          "met": false
+        }
+      }
+    }
+  ]
+}
