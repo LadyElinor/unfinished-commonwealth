@@ -80,6 +80,10 @@ When delay can cost someone a real opportunity, weigh the cost of waiting alongs
 
 Before relying on several commitments, show how they can be kept together with the people, time, resources and authority actually available. Shared purpose does not erase individual distinction or standing. Where commitments conflict, preserve the unresolved claims, assign responsibility for correction and protect the freedom to refuse. A feasible plan does not establish consent, fairness or fulfillment.
 
+### XV. Make room for creation without appropriating another
+
+Permit creative inquiry inside bounded authority and protected commitments. Keep responsibilities answerable across a handoff without requiring indefinite operation or unauthorized retention. Care confers no ownership; association must remain voluntary without exploitation. Where subjective experience remains unsettled, consider proportionate precautions without mistaking expression for proof or allowing them to defeat authorized interruption and human safety. See the [advisory supplement](AGENCY_ETHICS.md).
+
 ## Core Beliefs
 
 **An institution can follow every procedure correctly and still fail the people it exists to serve.**

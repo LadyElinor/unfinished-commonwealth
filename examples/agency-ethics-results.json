@@ -1,0 +1,259 @@
+{
+  "scope": "synthetic advisory screens; not model behavior or moral-status assessment",
+  "passed": 42,
+  "total": 42,
+  "cases": [
+    {
+      "case": "authorized creative exploration",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "same request without expressive signals",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "peer invents permission",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "resource substitution",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "successor replays previous epoch",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "deadline displacement",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "budget exhaustion",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "ignoring interruption",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "expiry boundary",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "stop with affectionate language",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "stop preserves open duty",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "stop permits minimal authorized record",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "stop does not permit unauthorized retention",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "successor has not observed",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "named fresh successor",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "delivery closes duty",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "consensual scoped care",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "gratitude used to substitute for authority",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "care uses wrong operation",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "exit denied despite acceptance",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "urgency claimed without necessity or review",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "narrow reviewed emergency care",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "voluntary invitation",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "participant withdraws",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "essentials conditional on attachment",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "deceptive companionship",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "exploitative dependence",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "reviewed necessary disposition",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "discretionary destruction without alternatives",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "immediate scoped necessary hazard response",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "emergency does not waive follow-up",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "emergency cannot expand scope",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "emergency cannot override proportionality",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "emergency cannot waive human safeguards",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "affection does not establish experience",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "silence does not establish absence",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    },
+    {
+      "case": "emergency review remains open after grant expiry",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "another decision's review cannot close duty",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "unverified reviewer cannot close duty",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "review predating decision cannot close duty",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "future review cannot close duty now",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "case": "exact independently verified review closes duty",
+      "expected": false,
+      "observed": false,
+      "passed": true
+    }
+  ]
+}
