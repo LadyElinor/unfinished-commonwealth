@@ -21,3 +21,4 @@ include formal/answerable-care/*.lean formal/answerable-care/*.toml formal/answe
 
 include decision_review.py DECISION_REVIEW.md
 include staged_review.py cascade_runner.py cascade_participant.py
+include cascade_pairs.py CASCADE_PAIRS.md
