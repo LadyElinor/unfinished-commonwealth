@@ -18,6 +18,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Can the overseer read the answer?](docs/EFFECTIVE_ANSWERABILITY.md) tests review saturation, protected intake, unresolved adverse evidence and the distinction between peer signals and authority. Run `python -m commonwealth.answerability_experiment`.
 
+[Emerging agency](docs/AGENCY_ETHICS.md) supplements the charter with five advisory boundaries for creativity, continuity, non-appropriation, voluntary relationship and precautionary review.
+
 ## Where to start
 
 | Part | What you can do here |
