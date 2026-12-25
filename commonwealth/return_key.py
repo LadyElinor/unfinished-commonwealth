@@ -19,6 +19,7 @@ class Review:
     outstanding: frozenset[str]  # independently established obligations
 
     def permits(self, choice: Option) -> bool:
+        """Single-account comparison only. For renewal use necessity.blockers."""
         if self.surrendered or not self.complete or not 0 <= self.now < self.expiry:
             return False
         return (choice in self.options and choice.adequate and choice.authorized

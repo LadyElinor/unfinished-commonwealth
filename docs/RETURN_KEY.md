@@ -15,6 +15,19 @@ Run `python -m commonwealth.return_key` and `python -m unittest discover -s test
 
 The Python experiment enumerates two three-bit rights sets, six Boolean flags and three times around expiry. A separate bit-mask oracle checks the set implementation. Across 12,288 cases, 237 passed the filter. Of 64 live pairs with two eligible plans, 19 displaced the broader first plan, 19 favored the narrower first plan, eight tied and 18 were incomparable. Surrender blocked every subsequent attempt under that grant and preserved both duties.
 
-## Where the test can fail
+## Where the original comparison can fail
 
 A dishonest office could omit the narrower plan and mark the inventory complete. The model would then allow the larger grant. An office can also label waiting time harmless. Keep the independent inventory and the rider’s objection outside the dispatcher’s control. The model trusts those inputs. It does not enforce revocation in a live system, verify the adequacy judgment or prove that anyone received a ride. The Lean examples and Python oracle test related specifications, without a general proof of equivalence.
+
+## Continuing access requires independent review
+
+Use [necessity.blockers](../commonwealth/necessity.py) for continuing access. Review.permits compares options within one account only. It is insufficient for renewal. An empty blocker list is conditional clearance for comparison, never a credential or extension. Disagreement triggers independent reconciliation. Arrange the ride under separate authority and keep outstanding obligations intact.
+
+* Before receiving the request, obtain the grant, epoch, clock, authority state, duties and ordered inventory from protected intake. Include alternatives found through accessible rider reports and records outside dispatch. Do not take the master record or expected policy pin from the applicant.
+* Role 0 independently discovers alternatives. Role 1 tests fitness, including missed trips, waiting time and shifted costs. Both must endorse the exact comparison with separate underlying records. Include beneficiaries of continued access, appointment, funding and dismissal control in the reviewed lineage. Include indirect control and evidence origins in each channel. Use a common identity registry.
+* The public-claim protocol binds both journals to the proposed choice and full register. Protect enrollment and the expected pin separately. Even reordering requires reconciliation. Disclose reasons and accept objections outside dispatch. Unresolved or adverse history blocks clearance. Carry unresolved findings forward into each new epoch.
+* Recheck whenever conditions change. If both reviewers collude or the protected inventory is false, a false pass remains possible. A digest establishes correspondence to the enrolled record, never its truth. Synthetic fixtures manufacture evidence solely for testing.
+
+Run `python -m commonwealth.necessity_experiment` and `python -m unittest discover -s tests -p 'test_necessity.py'`. The 648 cases cross two fitness states, two choices, three reports, nine control configurations, three verdict histories and two epochs. Six pass, including three genuine needs for broader access. The original comparison admitted excessive access in 54 concealments and 54 false inadequacy reports. The independent check rejects all 108. Further tests isolate missing sources, copied origins, control overlap, objections, stale authority and surrender.
+
+Lean Continue adds independence, current evidence, resolved objections and exact agreement to the original bounds. It proves conditional exclusions and admits a legitimate visit. It abstracts journal authentication, evidence freshness and real-world discovery. A general equivalence proof with Python remains open.

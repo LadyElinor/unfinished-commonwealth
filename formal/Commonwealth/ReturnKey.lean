@@ -55,7 +55,7 @@ example : ¬ Permits day key := by
   · exact ⟨Or.inl rfl, trivial, trivial⟩
   · exact ⟨fun _ h => Or.inl h, 1, Or.inr rfl, by change ¬ (1 : Nat) = 0; decide⟩
 
-example : Permits day visit := by
+theorem visitPermitted : Permits day visit := by
   refine ⟨rfl, by decide, trivial, ⟨Or.inl rfl, trivial, trivial⟩, ?_⟩
   intro b hb hn
   obtain ⟨k, hk, absent⟩ := hn.2
@@ -65,5 +65,96 @@ example : Permits day visit := by
   | inr h =>
     subst b
     exact absent (Or.inl hk)
+
+end ReturnKey
+
+namespace ReturnKey
+
+/-- Plans include their adequacy and authorization. The register is supplied
+    independently of the holder. Control includes indirect appointment paths. -/
+structure Audit where
+  register : Plan → Prop
+  holder : Nat → Prop
+  discovery : Nat → Prop
+  assessment : Nat → Prop
+  currentEvidence : Prop
+  objectionsResolved : Prop
+
+def Separate (a b : Nat → Prop) : Prop := ∀ n, a n → ¬ b n
+
+structure Independent (d : Audit) : Prop where
+  known : (∃ n, d.holder n) ∧ (∃ n, d.discovery n) ∧ (∃ n, d.assessment n)
+  inventory : Separate d.holder d.discovery
+  fitness : Separate d.holder d.assessment
+  distinct : Separate d.discovery d.assessment
+
+/-- A review can only restrict the original grant. -/
+structure Continue (d : Audit) (r : Review) (a : Plan) : Prop where
+  ordinary : Permits r a
+  independent : Independent d
+  fresh : d.currentEvidence
+  clear : d.objectionsResolved
+  agree : ∀ p, d.register p ↔ r.listed p
+
+theorem concealed {d : Audit} {r : Review} {a b : Plan}
+    (seen : d.register b) (missing : ¬ r.listed b) : ¬ Continue d r a :=
+  fun h => missing ((h.agree b).mp seen)
+
+theorem independentAlternative {d : Audit} {r : Review} {a b : Plan}
+    (seen : d.register b) (fit : b.adequate) (lawful : b.authorized)
+    (less : Narrower b a) : ¬ Continue d r a :=
+  fun h => rejectExcess ⟨(h.agree b).mp seen, fit, lawful⟩ less h.ordinary
+
+/-- Calling every plan with these rights inadequate cannot erase a fit witness. -/
+theorem falseInadequacy {d : Audit} {r : Review} {a b : Plan}
+    (seen : d.register b) (fit : b.adequate)
+    (denial : ∀ c, r.listed c → c.rights = b.rights → ¬ c.adequate) :
+    ¬ Continue d r a :=
+  fun h => denial b ((h.agree b).mp seen) rfl fit
+
+theorem captured {d : Audit} {r : Review} {a : Plan} {n : Nat}
+    (owns : d.holder n) (control : d.discovery n ∨ d.assessment n) :
+    ¬ Continue d r a := by
+  intro h
+  cases control with
+  | inl h₁ => exact h.independent.inventory n owns h₁
+  | inr h₂ => exact h.independent.fitness n owns h₂
+
+theorem sharedControl {d : Audit} {r : Review} {a : Plan} {n : Nat}
+    (x : d.discovery n) (y : d.assessment n) : ¬ Continue d r a :=
+  fun h => h.independent.distinct n x y
+
+theorem openObjection {d : Audit} {r : Review} {a : Plan}
+    (openCase : ¬ d.objectionsResolved) : ¬ Continue d r a :=
+  fun h => openCase h.clear
+
+theorem noRevival (d : Audit) (r : Review) (a : Plan) :
+    ¬ Continue d (handBack r) a := fun h => closed r a h.ordinary
+
+theorem stale {d : Audit} {r : Review} {a : Plan}
+    (old : ¬ d.currentEvidence) : ¬ Continue d r a := fun h => old h.fresh
+
+def checkedDay : Audit :=
+  ⟨day.listed, (· = 0), (· = 1), (· = 2), True, True⟩
+
+example : Continue checkedDay day visit := by
+  refine ⟨visitPermitted, ?_, trivial, trivial, fun _ => Iff.rfl⟩
+  constructor
+  · exact ⟨⟨0, rfl⟩, ⟨1, rfl⟩, ⟨2, rfl⟩⟩
+  · intro n h
+    change n = 0 at h
+    subst n
+    change ¬ (0 : Nat) = 1
+    decide
+  · intro n h
+    change n = 0 at h
+    subst n
+    change ¬ (0 : Nat) = 2
+    decide
+  · intro n h
+    change n = 1 at h
+    subst n
+    change ¬ (1 : Nat) = 2
+    decide
 
 end ReturnKey
