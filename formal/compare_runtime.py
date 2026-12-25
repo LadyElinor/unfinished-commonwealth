@@ -532,6 +532,13 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "HearingComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "-m", "commonwealth.hearing", "--lean"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("1205 hearing comparisons passed.")
     print("1128 desire comparisons passed.")
     print("48 commission comparisons passed.")
     path = HERE / ".lake" / "SafeguardsComparison.lean"

@@ -25,3 +25,5 @@ Measure time after travel, care and waiting over the same period. The floor is a
 Run `python -m commonwealth.desires` and `python -m unittest discover -s tests -p 'test_desires.py'`. The five rule tables contain 16, 864, 36, 108 and 72 rows, with 1, 31, 3, 32 and 6 passes respectively. Another 32 combinations check that only five positive decisions pass together. The ordinary formal comparison script checks all 1,128 outputs against [Lean](../formal/Commonwealth/Desires.lean) using generated examples. The grid covers all flags and natural inputs 0 through 2. The named tests use larger values too.
 
 These are decision examples, not measurements of people. Concealed steering, false roster completeness or a colluding registry can still produce an unwarranted pass. A person can supply omitted evidence and ask for a new decision. The model neither detects private motives nor proves that the intake worked. A failed check is a reason to revisit an arrangement, never a finding that the person lacks agency.
+
+[Outside evidence and challenges to reviewer independence](HEARING.md) extend this comparison when the reported history may be incomplete.

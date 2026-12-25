@@ -375,3 +375,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Who can grant another hour?](docs/COMMISSION.md) compares 48 synthetic decisions on operator authority, initiative, refusal and welfare review.
 
 [Whose wish is it?](docs/DESIRES.md) tests five ways a successful programme can restrict a participant’s choices. Run `python -m commonwealth.desires`.
+
+[A receipt outside the office](docs/HEARING.md) tests omitted evidence, renewed pressure and challenges to the reviewers themselves. Run `python -m commonwealth.hearing`.

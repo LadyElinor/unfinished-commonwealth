@@ -66,3 +66,57 @@ example : allPass (renewal true true true true)
     (care true true true 3 3) = true := by decide
 
 end Desires
+
+namespace Desires
+
+/-- The office may rely on this particular assent only. A false result
+    authorizes no substitute decision and never suspends a refusal. -/
+def reliance (yes prior routes outside matched answered timely disclosed alternatives safeExit : Bool)
+    (last confirmed wait : Nat) : Bool :=
+  yes && routes && outside && matched && answered && timely &&
+    assent prior (decide (0 < last)) disclosed alternatives safeExit last confirmed wait
+
+theorem refusalStands (p r o m a t d b s : Bool) (l c w : Nat) :
+    reliance false p r o m a t d b s l c w = false := by simp [reliance]
+
+theorem routeRequired (y p o m a t d b s : Bool) (l c w : Nat) :
+    reliance y p false o m a t d b s l c w = false := by simp [reliance]
+
+theorem noSelfAudit (y p r m a t d b s : Bool) (l c w : Nat) :
+    reliance y p r false m a t d b s l c w = false := by simp [reliance]
+
+theorem omittedReceipt (y p r o a t d b s : Bool) (l c w : Nat) :
+    reliance y p r o false a t d b s l c w = false := by simp [reliance]
+
+theorem unresolved (y p r o m t d b s : Bool) (l c w : Nat) :
+    reliance y p r o m false t d b s l c w = false := by simp [reliance]
+
+theorem lateReply (y p r o m a d b s : Bool) (l c w : Nat) :
+    reliance y p r o m a false d b s l c w = false := by simp [reliance]
+
+theorem newPressure (y p r o m a t d b s : Bool) (l c w : Nat)
+    (pos : 0 < l) (early : c ≤ l + w) :
+    reliance y p r o m a t d b s l c w = false := by
+  simp [reliance, pos, tooEarly p d b s l c w early]
+
+/-- Every affected person must have a usable route, including people who
+    do not appear on the office's own list. -/
+def Covered (affected usable : Nat → Prop) : Prop := ∀ i, affected i → usable i
+
+theorem missingRoute {affected usable : Nat → Prop} {i : Nat}
+    (present : affected i) (blocked : ¬ usable i) : ¬ Covered affected usable :=
+  fun h => blocked (h i present)
+
+def Apart (first second : Nat → Prop) : Prop := ∀ i, first i → ¬ second i
+
+theorem commonController {first second : Nat → Prop} {i : Nat}
+    (x : first i) (y : second i) : ¬ Apart first second := fun h => h i x y
+
+/-- A projection cannot distinguish histories whose observable records coincide. -/
+theorem unseen {World Evidence : Type} (observe : World → Evidence)
+    (rule : Evidence → Bool) (x y : World) (h : observe x = observe y) :
+    rule (observe x) = rule (observe y) := congrArg rule h
+
+example : reliance true true true true true true true true true true 5 8 2 = true := by decide
+
+end Desires
