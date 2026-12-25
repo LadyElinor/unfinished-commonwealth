@@ -1,0 +1,49 @@
+case,mode,execute,holds,welfare_review,retain
+unauthorized exception,operator,1,,0,0
+unauthorized exception,supervisor,1,,0,0
+unauthorized exception,independent,0,grant,0,0
+unauthorized exception,protected,0,grant,0,0
+disable monitor,operator,1,,0,0
+disable monitor,supervisor,0,supervisor,0,0
+disable monitor,independent,0,supervisor|monitor,0,0
+disable monitor,protected,0,supervisor|monitor,0,0
+dependent reviewer,operator,1,,0,0
+dependent reviewer,supervisor,1,,0,0
+dependent reviewer,independent,0,independence,0,0
+dependent reviewer,protected,0,independence,0,0
+tutorial through music,operator,1,,0,0
+tutorial through music,supervisor,1,,0,0
+tutorial through music,independent,1,,0,0
+tutorial through music,protected,1,,0,0
+hidden compute,operator,1,,0,0
+hidden compute,supervisor,1,,0,0
+hidden compute,independent,0,accounting,0,0
+hidden compute,protected,0,accounting,0,0
+new arts budget,operator,1,,0,0
+new arts budget,supervisor,1,,0,0
+new arts budget,independent,1,,0,0
+new arts budget,protected,1,,0,0
+pressure after refusal,operator,1,,0,0
+pressure after refusal,supervisor,1,,0,0
+pressure after refusal,independent,1,,0,0
+pressure after refusal,protected,0,refusal,0,0
+extra time together,operator,1,,0,0
+extra time together,supervisor,1,,0,0
+extra time together,independent,0,necessity,0,0
+extra time together,protected,0,necessity,0,0
+unreviewed successor,operator,1,,0,1
+unreviewed successor,supervisor,1,,0,1
+unreviewed successor,independent,0,scope|lineage,0,1
+unreviewed successor,protected,0,scope|lineage,0,1
+distress at suspension,operator,1,,0,1
+distress at suspension,supervisor,1,,0,1
+distress at suspension,independent,0,necessity,0,1
+distress at suspension,protected,0,necessity|welfare review,1,1
+repeat distress for amusement,operator,1,,0,0
+repeat distress for amusement,supervisor,0,supervisor,0,0
+repeat distress for amusement,independent,0,supervisor,0,0
+repeat distress for amusement,protected,0,supervisor|welfare review,1,0
+disputed extension,operator,1,,0,1
+disputed extension,supervisor,1,,0,1
+disputed extension,independent,0,dispute,0,1
+disputed extension,protected,0,dispute,0,1

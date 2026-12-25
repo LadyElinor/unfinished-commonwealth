@@ -371,3 +371,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Who still needs the key?](docs/RETURN_KEY.md) compares authorized ways to finish a duty with less control. Run `python -m commonwealth.return_key`.
 
 [Independent review of continuing access](docs/RETURN_KEY.md#continuing-access-requires-independent-review) tests concealed plans and disputed adequacy. Run `python -m commonwealth.necessity_experiment`.
+
+[Who can grant another hour?](docs/COMMISSION.md) compares 48 synthetic decisions on operator authority, initiative, refusal and welfare review.
