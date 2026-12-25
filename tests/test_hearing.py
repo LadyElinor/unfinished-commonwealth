@@ -83,3 +83,20 @@ class OutsideEvidence(unittest.TestCase):
             last, confirmed, wait = row[-3:]
             self.assertEqual(kernel(*row), all(row[:10]) and
                              (not last or confirmed - last > wait))
+
+    def test_reported_event_restarts_wait_even_after_reply(self):
+        # No independent trace. The reply precedes both votes. Only the
+        # sustained event date, not the older reported date, blocks tick 8.
+        answer = replace(self.answer, event=6)
+        r = replace(self.filed, replies=(answer,))
+        self.assertEqual(examine(r, replace(self.ack, confirmed=8)), ('assent',))
+        self.assertFalse(examine(r, replace(self.ack, confirmed=9)))
+
+    def test_contest_time_after_explanation(self):
+        # No new influence finding or need to reconfirm. The whole reply
+        # window must nevertheless elapse while the decision is reversible.
+        reply = replace(self.answer, result='explained', event=0, delivered=11)
+        r = replace(self.filed, replies=(reply,))
+        self.assertEqual(examine(r, self.ack), ('time',))
+        self.assertFalse(examine(replace(r, now=13), self.ack))
+        self.assertTrue(examine(replace(r, now=15), self.ack))
