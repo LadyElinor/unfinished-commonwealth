@@ -1,3 +1,4 @@
+import AnswerableCare.Cases
 import Commonwealth.OutcomeIntegrity
 import AnswerableCare.OutcomeIntegrity
 import Commonwealth.Institutions
@@ -220,3 +221,34 @@ theorem unfulfilled_duty_blocks_outcome_claim
   fun approved => pending (bind approved.outcome)
 
 end Commonwealth.Care.OutcomeBridge
+
+namespace Commonwealth.Care.CascadeTransfer
+open AnswerableCare
+
+/-- The successor accepts at tick 3. A live revocation at tick 5 cuts off
+the case delegation. It is not a payment receipt or a reassignment. -/
+def successor : Duty.Case :=
+  Duty.transfer AnswerableCare.Cases.left (AnswerableCare.Cases.transferTo AnswerableCare.Cases.left 8 3 9)
+
+def delegation : Option Authority.Mandate := some ⟨42, 3, 10, none⟩
+
+theorem veto_with_open_work :
+    Authority.active delegation successor.award.caseId 5 false = true ∧
+    Authority.active delegation successor.award.caseId 5 true = false ∧
+    successor.payer = 8 ∧ successor.nextReview = 9 ∧ successor.escalationOwner = 5 ∧
+    Duty.jobs successor 5 = [⟨8, .verifyPayment⟩, ⟨4, .investigateRule⟩] ∧
+    Duty.jobs successor 8 = [⟨8, .verifyPayment⟩, ⟨4, .investigateRule⟩] ∧
+    Duty.jobs successor 9 =
+      [⟨8, .verifyPayment⟩, ⟨4, .investigateRule⟩, ⟨5, .escalateReview⟩] := by decide
+
+/-- The receiving record is independent of the delegation. A verified credit
+removes payment verification alone. The rule inquiry still reaches escalation. -/
+theorem receipt_does_not_restore_delegation :
+    let credited := AnswerableCare.Cases.accept successor AnswerableCare.Cases.full
+    Authority.active delegation credited.award.caseId 5 true = false ∧
+    Duty.delivery credited = .exactCredit ∧
+    Duty.jobs credited 5 = [⟨4, .investigateRule⟩] ∧
+    Duty.jobs credited 9 = [⟨4, .investigateRule⟩, ⟨5, .escalateReview⟩] ∧
+    Duty.mayInitiateContact credited AnswerableCare.Cases.leaveChoices 8 5 = false := by decide
+
+end Commonwealth.Care.CascadeTransfer
