@@ -367,3 +367,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The person outside the register · independent discovery](docs/ROSTER.md)
 
 [Let the lamp light the way out · freedom of conscience](docs/FREEDOM_OF_CONSCIENCE.md) distinguishes formative consent, consequential evidence, authority and continuing duties. Run `python -m commonwealth.formation_experiment`. For protected review of the five false-attestation residuals, see [Independent safeguards](docs/INDEPENDENT_SAFEGUARDS.md) and run `python -m commonwealth.safeguards_experiment`.
+
+[Who still needs the key?](docs/RETURN_KEY.md) compares authorized ways to finish a duty with less control. Run `python -m commonwealth.return_key`.
