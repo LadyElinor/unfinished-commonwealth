@@ -25,3 +25,5 @@ In the illustration 100 hypothetical reporting opportunities have willingness th
 ## Why test response as well as safety?
 
 A historical [U.S. Merit Systems Protection Board survey, p. 34](https://www.mspb.gov/studies/studies/Whistleblowing_and_the_Federal_Employee_Blowing_the_Whistle_on_Fraud_Waste_and_Mismanagement_Who_Does_it_and_What_Happens__317670.pdf#page=34) distinguished doubts about corrective action from the personal risk of reporting. The [NRC’s 2016 Watts Bar letter, ML16083A479](https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML16083A479) addressed perceived risk in the operations department separately from evidence of serious safety violations. Neither source supplies the model weights. See [The next witness](https://github.com/LadyElinor/Eosphorus/blob/main/book/IV/next-witness.md) for legal distinctions.
+
+[Before the last useful hour](FUTILITY.md) checks whether an answer arrived in time and who carried the work of obtaining it.
