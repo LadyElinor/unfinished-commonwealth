@@ -23,3 +23,5 @@ Run `python -m commonwealth.hearing` and `python -m unittest discover -s tests -
 With neither trace nor receipt, the hidden contact and the quiet week yield the same record. The example passes in both worlds. Add the caretaker’s receipt and reliance stops pending review. A report alone never establishes manipulation.
 
 This is an advisory simulation. The register, clock, consent, off-list route, custody, accessible delivery, honest classification and appeals infrastructure are external assumptions. No live hotline, authentication or persistent journal is provided. The model cannot tell whether a reason is sincere or a channel genuinely safe. Collusion, a suppressed outside docket, or reassignment on paper alone can still defeat it. It cannot authorize an act or decide someone’s authentic preference.
+
+[The missing shift](WITNESS.md) follows a refused filing and a witness whose work disappears.

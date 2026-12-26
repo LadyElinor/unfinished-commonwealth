@@ -538,6 +538,13 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "WitnessComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "-m", "commonwealth.witness", "--lean"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("256 witness comparisons passed.")
     print("1205 hearing comparisons passed.")
     print("1128 desire comparisons passed.")
     print("48 commission comparisons passed.")

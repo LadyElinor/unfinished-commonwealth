@@ -377,3 +377,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Whose wish is it?](docs/DESIRES.md) tests five ways a successful programme can restrict a participant’s choices. Run `python -m commonwealth.desires`.
 
 [A receipt outside the office](docs/HEARING.md) tests omitted evidence, renewed pressure and challenges to the reviewers themselves. Run `python -m commonwealth.hearing`.
+
+[The missing shift](docs/WITNESS.md) tests evidence suppression, witness protection and verified repair. Run `python -m commonwealth.witness`.
