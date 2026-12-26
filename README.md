@@ -379,3 +379,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [A receipt outside the office](docs/HEARING.md) tests omitted evidence, renewed pressure and challenges to the reviewers themselves. Run `python -m commonwealth.hearing`.
 
 [The missing shift](docs/WITNESS.md) tests evidence suppression, witness protection and verified repair. Run `python -m commonwealth.witness`.
+
+[Can the next person safely speak?](docs/CHILLING.md) tests reporting conditions without counting silence as recovery. Run `python -m commonwealth.chilling`.

@@ -544,6 +544,13 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "ChillingComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "-m", "commonwealth.chilling", "--lean"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("408 chilling comparisons passed.")
     print("256 witness comparisons passed.")
     print("1205 hearing comparisons passed.")
     print("1128 desire comparisons passed.")

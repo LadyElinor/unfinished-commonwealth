@@ -24,3 +24,5 @@ Run `python -m commonwealth.witness` and `python -m unittest discover -s tests -
 ## Limits to test in the field
 
 The advisory model assumes honest external custody, complete incident transfer, clocks, control ancestry, confidentiality and delivery evidence. It cannot detect off-record threats or erasure of every trace. Compare a quiet week with one in which both custodians suppressed the report. They produce identical inputs. A receipt held outside both chains may change that result. Establish whether a person could actually keep and use one safely before relying on the design. This repository supplies no live reporting service, surveillance, durable record store or physical protection.
+
+[Can the next person safely speak?](CHILLING.md) examines risks to others after individual repair.
