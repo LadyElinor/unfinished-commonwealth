@@ -36,3 +36,4 @@ import Commonwealth.Chilling
 import Commonwealth.Futility
 import Commonwealth.Obstruction
 import Commonwealth.Incidence
+import Commonwealth.Freedom
