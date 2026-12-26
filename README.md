@@ -391,3 +391,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The four questions on the clerk’s desk](docs/FREEDOM.md) applies the nine parts of Eosphorus to an unpaid obligation, shared hearing capacity, succession and voluntary time. Run `python -m unittest discover -s tests -p test_freedom.py`.
 
 [Can the service afford to succeed?](docs/DEPENDENCE.md) tests funding pressure, solvency and continuity. Run `python -m commonwealth.dependence`.
+
+[Changing providers without losing support](docs/AGENCY.md) tests practical choice, continuity and consent. Run `python -m commonwealth.agency`.
