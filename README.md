@@ -383,3 +383,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Can the next person safely speak?](docs/CHILLING.md) tests reporting conditions without counting silence as recovery. Run `python -m commonwealth.chilling`.
 
 [Before the last useful hour](docs/FUTILITY.md) follows a complaint across offices, preserving the original deadline and cumulative burden. Run `python -m commonwealth.futility`.
+
+[The economics of obstruction](docs/OBSTRUCTION.md) compares the price of pursuing correction with the incentives of those controlling the process. Run `python -m commonwealth.obstruction`.
