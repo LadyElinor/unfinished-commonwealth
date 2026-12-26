@@ -105,3 +105,14 @@ class FutilityTests(unittest.TestCase):
             valid = s and r <= min(n, k-b)
             expected = any((c, o, not valid and n >= k-b, w and not d and n >= k))
             self.assertEqual(assess(*row), (valid, expected, w and not d))
+
+    def test_pending_before_cutoff_blocks_positive_probe(self):
+        # Timely response, no intervention yet, performance still due.
+        c = replace(self.c, owed=True)
+        probe = replace(self.probe, tick=18)
+        out = replay(c, (self.good,), probe.tick)
+        self.assertTrue(out.useful and out.pending)
+        self.assertFalse(out.intervene)
+        self.assertFalse(checked_probe(probe, c, (self.good,)).answered)
+        delivered = Event(18, 'delivery', 'inspector', 'route', True)
+        self.assertTrue(checked_probe(probe, c, (self.good, delivered)).answered)
