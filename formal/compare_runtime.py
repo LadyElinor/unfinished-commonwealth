@@ -562,6 +562,13 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "IncidenceComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "-m", "commonwealth.incidence", "--lean"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("648 incidence comparisons passed.")
     print("648 obstruction comparisons passed.")
     print("576 futility comparisons passed.")
     print("408 chilling comparisons passed.")

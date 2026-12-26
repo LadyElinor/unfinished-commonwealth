@@ -51,3 +51,5 @@ The untreated baseline compared with itself has Δ = 0. At 195 minutes the chall
 [Python](../commonwealth/obstruction.py) links replay_comparison to the original case clock and cumulative requested minutes. Supply the residual value of a late remedy separately. The economics screen cannot clear a procedural flag or cancel a debt. [Lean](../formal/Commonwealth/Obstruction.lean) checks the comparison logic using nonnegative cross-products. The runtime comparison checks 648 combinations of three Boolean assumptions and four boundary values varied across three levels each. The Python tests separately cover the payoff arithmetic, replay and cash constraint. There is no full formal equivalence proof of the empirical inputs or the entire Python pipeline.
 
 [Research notes and primary references](https://github.com/LadyElinor/Eosphorus/blob/main/book/IV/obstruction-evidence.md)
+
+[Who keeps the difference?](INCIDENCE.md) follows principal and rewards separately.
