@@ -144,8 +144,7 @@ theorem stanceNoninterference (a : Action) (f : Facts) (s : Stance)
 /-- Even the associated recording and disclosure flags convey no other permission. -/
 theorem personalRecordNoninterference (a : Action) (f : Facts) (s : Stance)
     (b v w r p : Bool) (h₁ : a ≠ .acknowledge) (h₂ : a ≠ .publish) :
-    allows a { f with stance := s, personal_bound := b, personal_verified := v,
-      voluntary := w, record_consent := r, publish_consent := p } = allows a f := by
+    allows a { f with stance := s, personal_bound := b, personal_verified := v, voluntary := w, record_consent := r, publish_consent := p } = allows a f := by
   cases a <;> simp_all [allows]
 
 #print axioms silenceNotStatement
