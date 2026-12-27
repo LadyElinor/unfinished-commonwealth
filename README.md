@@ -395,3 +395,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Changing providers without losing support](docs/AGENCY.md) tests practical choice, continuity and consent. Run `python -m commonwealth.agency`.
 
 [Forgiveness belongs to the person](docs/FORGIVENESS.md) tests voluntary reconciliation, independent obligations and the right to remain silent. Run `python -m commonwealth.forgiveness`.
+
+[Verification without subordination; accountability for risk](docs/RISK_VERIFICATION.md) checks correction propagation and paired risk accounts. Run `python -m commonwealth.risk_verification`.
