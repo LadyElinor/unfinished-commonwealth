@@ -128,3 +128,5 @@ these legacy Boolean projections alone. The new controls preserve disagreement
 and verify exact pinned evidence, scope, independent role separation, covered
 dependent costs and observed delivery. They still cannot detect a wholly
 captured or colluding external intake whose inputs are indistinguishable.
+
+[Freedom to forgive or decline forgiveness](FORGIVENESS.md) separates protected personal testimony from independently verified disposition, renewed power, contact and support.

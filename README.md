@@ -393,3 +393,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Can the service afford to succeed?](docs/DEPENDENCE.md) tests funding pressure, solvency and continuity. Run `python -m commonwealth.dependence`.
 
 [Changing providers without losing support](docs/AGENCY.md) tests practical choice, continuity and consent. Run `python -m commonwealth.agency`.
+
+[Forgiveness belongs to the person](docs/FORGIVENESS.md) tests voluntary reconciliation, independent obligations and the right to remain silent. Run `python -m commonwealth.forgiveness`.
