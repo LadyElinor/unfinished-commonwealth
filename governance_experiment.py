@@ -76,9 +76,93 @@ def run(live=False, lean=None):
     return dict(results)
 
 
+def reservation_cases():
+    # Final policy level and five independent switches.
+    return product(range(3), *[(False, True)] * 5)
+
+
+def reservation_rule(level, verified, approved, bound, keyed, taken):
+    if level or not (verified and approved and bound and keyed):
+        return "deferred"
+    return "duplicate" if taken else "reserved"
+
+
+def assembly(case):
+    # Synthetic collaborators, real assembly, receipt, replay and reservation code.
+    # Each case gets its own registry. Never clear another caller's live keys.
+    from unittest.mock import patch, Mock
+    from trusted_runtime.integration import engine as e
+    from trusted_runtime.integration.governance import replay_guard
+    level, verified, approved, bound, keyed, taken = case
+    action = e.ProposedAction(
+        id="case", description="research governance", action_scope="network_fetch",
+        exact_approval_identity="owner", idempotency_key="key" if keyed else None,
+        exact_approval_target=dict(connector="synthetic", destination="local", arguments={"id": "t"}),
+        context={"meaning_case_key": "kor", "repo": ".", "changed_files": ["README.md"]})
+    allowed_digest = e.canonical_action_digest(action) if bound else "different-target"
+    def check(intent):
+        return approved and intent.authorization_binding_digest == allowed_digest
+    def council(self, proposal):
+        return e.CouncilAssessment(decision_id=proposal.id, receipt=e.ReceiptRef(sha256="synthetic"),
+            adapter_provenance=e.AdapterProvenance.REAL, irreversibility_score=.1,
+            contested=level == 1, suspension_triggers=["stay"] if level == 2 else [])
+    original = e._ATTEST_BRIDGE.verify_for_runtime
+    def ingress(*args, **kwargs):
+        return original(*args, **kwargs).model_copy(update={
+            "decision_effect": "PASS" if verified else "BLOCK",
+            "hard_fail": [] if verified else ["synthetic rejection"]})
+    keys = {"key"} if taken else set()
+    executor = Mock(wraps=e.StubRuntimeExecutor())
+    with (patch.object(e, "_IDEMPOTENCY_KEYS_SEEN", keys),
+          patch.object(e, "_RUNTIME_EXECUTOR", executor),
+          patch.object(e.EthicsCouncilAdapter, "assess", council),
+          patch.object(e._ATTEST_BRIDGE, "verify_for_runtime", ingress)):
+        d = e.assemble_execution_decision(action, authorize_reservation=check)
+        log = json.loads(json.dumps(d.vita_state["guard_event"]))
+        if log["guarded"] != LEVELS[level]:
+            raise AssertionError(("unexpected guard", case, log))
+        expected = reservation_rule(*case)
+        calls = int(expected != "deferred")
+        final = 2 if expected == "duplicate" else 0 if expected == "reserved" else max(1, level)
+        if (d.runtime_disposition.value != LEVELS[final] or
+                d.vita_state["idempotency"]["reservation_attempted"] != bool(calls)):
+            raise AssertionError(("wrong final decision or attempt", case))
+        for _ in range(2):
+            if replay_guard(log, d.vita_state["guard_digest"]) != d.runtime_disposition:
+                raise AssertionError("replay divergence")
+        if executor.reserve_idempotency.call_count != calls or keys != ({"key"} if taken or calls else set()):
+            raise AssertionError(("unexpected effect", case))
+        # A missing key has no executor reservation and is deferred in the policy.
+        status = log["reservation"]["status"]
+        if not keyed and status != "not_applicable":
+            raise AssertionError(("missing key", case, status))
+        return status if keyed else "deferred"
+
+
+def reservations(live=False, lean=None):
+    results = Counter()
+    examples = ["import Commonwealth.Governance", "open Governance"]
+    for case in reservation_cases():
+        observed = assembly(case) if live else reservation_rule(*case)
+        if observed != reservation_rule(*case):
+            raise AssertionError((case, observed))
+        results[observed] += 1
+        if lean:
+            level,verified,approved,bound,keyed,taken = case
+            flags = ",".join(str(b).lower() for b in [verified, approved, bound])
+            req = f"⟨{int(keyed)},{level},{flags}⟩"
+            registry = "[1]" if taken else "[]"
+            examples.append(f"example : (attempt {registry} {req}).1 = .{observed} := by decide")
+    if lean:
+        Path(lean).write_text("\n".join(examples)+"\n", encoding="utf-8")
+    return dict(results)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--runtime", action="store_true")
     parser.add_argument("--lean")
+    parser.add_argument("--reservations", action="store_true")
     args = parser.parse_args()
-    print(json.dumps({"source":"runtime" if args.runtime else "reference", "results":run(args.runtime,args.lean)}))
+    run_matrix = reservations if args.reservations else run
+    print(json.dumps({"source":"runtime" if args.runtime else "reference", "results":run_matrix(args.runtime,args.lean)}))

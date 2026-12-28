@@ -149,3 +149,138 @@ end Governance
 #print axioms Governance.receipt_translation_preserves_meaning
 #print axioms Governance.self_attestation_is_not_corroboration
 #print axioms Governance.replay_preserves_disposition
+
+namespace Governance
+
+-- Typed wire tokens, after JSON tokenization. Exact shape rejects missing,
+-- duplicated and reordered fields. Key order is canonicalized by the sender.
+inductive Field where
+  | version (n : Nat)
+  | caseId (n : Nat)
+  | source (n : Nat)
+  | stay (b : Bool)
+  | objections (ids : List Nat)
+  deriving DecidableEq, Repr
+
+structure Notice where
+  caseId : Nat
+  source : Nat
+  stay : Bool
+  objections : List Nat
+  deriving DecidableEq, Repr
+
+def encodeNotice (n : Notice) : List Field :=
+  [.version 1, .caseId n.caseId, .source n.source, .stay n.stay, .objections n.objections]
+
+def decodeNotice : List Field → Option Notice
+  | [.version 1, .caseId i, .source s, .stay b, .objections ds] => some ⟨i,s,b,ds⟩
+  | _ => none
+
+def acceptNotice (original : Notice) (wire : List Field) : Option Notice :=
+  if wire = encodeNotice original then decodeNotice wire else none
+
+theorem notice_roundtrip (n : Notice) : acceptNotice n (encodeNotice n) = some n := by
+  simp [acceptNotice, encodeNotice, decodeNotice]
+
+theorem translation_loss_rejected (n : Notice) (w : List Field)
+    (lost : decodeNotice w ≠ some n) : acceptNotice n w = none := by
+  unfold acceptNotice
+  split
+  · subst w
+    exact False.elim (lost rfl)
+  · rfl
+
+theorem translated_stay_preserved (n m : Notice) (w : List Field)
+    (h : acceptNotice n w = some m) (stop : n.stay = true) :
+    m.stay = true ∧ m.objections = n.objections := by
+  unfold acceptNotice at h
+  split at h
+  · subst w
+    simp [encodeNotice, decodeNotice] at h
+    subst m
+    exact ⟨stop,rfl⟩
+  · contradiction
+
+-- A consequential proposal uses a key in one atomic reservation domain.
+structure Request where
+  key : Nat
+  guarded : Nat
+  verified : Bool
+  approved : Bool
+  bound : Bool
+  deriving Repr
+
+def authorized (r : Request) : Bool :=
+  r.guarded == proceed && r.verified && r.approved && r.bound && r.key != 0
+
+inductive Outcome where
+  | deferred | reserved | duplicate
+  deriving DecidableEq, Repr
+
+abbrev Registry := List Nat
+
+def attempt (s : Registry) (r : Request) : Outcome × Registry :=
+  if authorized r then
+    if r.key ∈ s then (.duplicate, s) else (.reserved, r.key :: s)
+  else (.deferred, s)
+
+theorem reservation_requires_final_authorization (s : Registry) (r : Request)
+    (ok : (attempt s r).1 = .reserved) :
+    r.guarded = proceed ∧ r.verified = true ∧ r.approved = true ∧ r.bound = true ∧ r.key ≠ 0 := by
+  have a : authorized r = true := by
+    cases h : authorized r
+    · simp [attempt,h] at ok
+    · rfl
+  simp [authorized] at a
+  exact ⟨a.1.1.1.1,a.1.1.1.2,a.1.1.2,a.1.2,a.2⟩
+
+theorem denied_preserves_key (s : Registry) (r : Request) (deny : authorized r = false) :
+    attempt s r = (.deferred, s) := by simp [attempt,deny]
+
+theorem attempt_retains (s : Registry) (r : Request) (k : Nat) (h : k ∈ s) :
+    k ∈ (attempt s r).2 := by
+  cases a : authorized r <;> by_cases b : r.key ∈ s <;> simp [attempt,a,b,h]
+
+def advance (s : Registry) (rs : List Request) : Registry :=
+  rs.foldl (fun a r => (attempt a r).2) s
+
+theorem advance_retains (rs : List Request) (s : Registry) (k : Nat) (h : k ∈ s) :
+    k ∈ advance s rs := by
+  induction rs generalizing s with
+  | nil => exact h
+  | cons r rs ih => exact ih _ (attempt_retains _ r k h)
+
+theorem reservation_unique (s : Registry) (r next : Request) (between : List Request)
+    (first : (attempt s r).1 = .reserved) (same : next.key = r.key) :
+    (attempt (advance (attempt s r).2 between) next).1 ≠ .reserved := by
+  have taken : r.key ∈ (attempt s r).2 := by
+    cases a : authorized r <;> by_cases b : r.key ∈ s <;> simp [attempt,a,b] at first ⊢
+  have kept := advance_retains between _ _ taken
+  rw [attempt]
+  split
+  · rw [if_pos (show next.key ∈ _ by rw [same]; exact kept)]
+    simp
+  · simp
+
+-- The historical snapshot is distinct from the current registry.
+def audit (live historical : Registry) (r : Request) (logged : Outcome) : Bool × Registry :=
+  ((attempt historical r).1 == logged, live)
+
+theorem replay_spends_nothing (live old : Registry) (r : Request) (o : Outcome) :
+    (audit live old r o).2 = live := rfl
+
+theorem replay_detects_substitution (live old : Registry) (r : Request) (o : Outcome)
+    (bad : (attempt old r).1 ≠ o) : (audit live old r o).1 = false := by
+  simp [audit, bad]
+
+end Governance
+#print axioms Governance.notice_roundtrip
+#print axioms Governance.translation_loss_rejected
+#print axioms Governance.translated_stay_preserved
+#print axioms Governance.reservation_requires_final_authorization
+#print axioms Governance.denied_preserves_key
+#print axioms Governance.attempt_retains
+#print axioms Governance.advance_retains
+#print axioms Governance.reservation_unique
+#print axioms Governance.replay_spends_nothing
+#print axioms Governance.replay_detects_substitution

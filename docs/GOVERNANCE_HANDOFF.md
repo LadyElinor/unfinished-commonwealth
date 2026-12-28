@@ -24,3 +24,20 @@ lake env lean -DwarningAsError=true /tmp/Projection.lean
 ```
 
 Each generated example compares a runtime result with Lean. The Lean score is in integer hundredths. The application compares the original score without rounding. Lean assumes trusted evidence labels, policy version, original receipt and complete input lists. The replay result covers policy evaluation on recorded inputs. A missing original objection, fabricated provenance or a second external effect requires separate investigation.
+
+## A reservation can exclude another person
+
+Suppose a clerk marks a visit as assigned before anyone has permission to enter. A second clerk may then deny the person a visit on the ground that help is already on its way. Keep the request, assignment and completed visit separately visible. A denied request must leave a later authorized attempt possible. A second authorized attempt with a claimed key must establish whether the original assignment is outstanding before another effect is attempted.
+
+Use the same paths as above. Run the following in a disposable process with all sibling dependencies installed.
+
+```sh
+python governance_experiment.py --reservations --runtime --lean /tmp/ReservationGrid.lean
+cd formal
+lake build Commonwealth.Governance
+lake env lean -DwarningAsError=true /tmp/ReservationGrid.lean
+```
+
+The experiment varies three policy levels and five switches. These represent a successful verifier, an approving reviewer, an exact target match, a usable key and an earlier reservation. Each of the 96 cases uses a separate in-memory registry, a synthetic council and ingress verdict, a controlled approval callback, and the actual runtime assembly and receipt code. Each decision is replayed twice. Any additional executor call, unexpected registry change or wrong final disposition fails the experiment.
+
+The expected distribution is 94 deferrals, one new reservation and one duplicate halt. Deferral includes an absent key, which the executor marks inapplicable. It describes the absence of a new reservation and leaves a policy halt in force. A simulation supplies no authority over a real person. An in-memory reservation cannot protect a later process or prove delivery.

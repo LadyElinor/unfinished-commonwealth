@@ -14,3 +14,7 @@ class GovernanceTest(unittest.TestCase):
                     self.assertEqual(outcome, 2)
                 if disputed or dissent or dense or mock or failed or not independent:
                     self.assertGreaterEqual(outcome, 1)
+
+    def test_reservation_matrix(self):
+        from governance_experiment import reservations
+        self.assertEqual(reservations(), {"reserved": 1, "duplicate": 1, "deferred": 94})
