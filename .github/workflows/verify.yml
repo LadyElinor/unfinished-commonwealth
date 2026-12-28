@@ -39,6 +39,8 @@ jobs:
           lake env lean .lake/AnswerabilityComparison.lean
           python ../exit_compare.py > .lake/ExitComparison.lean
           lake env lean -DwarningAsError=true .lake/ExitComparison.lean
+          python ../commonwealth/inclusion.py --lean Commonwealth.Inclusion > .lake/InclusionComparison.lean
+          lake env lean -DwarningAsError=true .lake/InclusionComparison.lean
       - name: Build the pinned Answerable Care integration
         working-directory: formal/answerable-care
         run: |
