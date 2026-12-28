@@ -54,3 +54,32 @@ class AgencyTests(TestCase):
 
     def test_no_request_still_review(self):
         self.assertTrue(example(replace(base, veto=True), requested=False)["barrier"])
+
+    def test_ai_renewal_handoff_cases(self):
+        # Synthetic cases derived from the CSU/Solano documentation.
+        # An archive is present but the destination cannot use required work.
+        archive_only = example(replace(base, restored=False))
+        self.assertTrue(archive_only["barrier"])
+        self.assertFalse(archive_only["ready"])
+        # A new institutional account in the same control group is not an
+        # independently controlled successor, even if the task works there.
+        same_vendor = example(replace(base, group="old"))
+        self.assertFalse(same_vendor["usable"])
+        self.assertFalse(same_vendor["ready"])
+        # Six days without guaranteed service: inclusive last day 10, start 17.
+        delayed = example(replace(base, starts=17))
+        self.assertEqual(delayed["bridge_days"], 6)
+        self.assertFalse(delayed["ready"])
+        # An export limited for privacy is sufficient if the actual task and
+        # all chosen support survive, and the successor is independent.
+        safe = example()
+        self.assertTrue(safe["ready"])
+        self.assertFalse(safe["barrier"])
+        # A privacy-mismatched comparator cannot establish a barrier.
+        uncertain = example(replace(base, restored=False), matched=False)
+        self.assertIsNone(uncertain["barrier"])
+        # A person choosing to stay retains a usable option, without transfer.
+        stay = example(requested=False)
+        self.assertTrue(stay["usable"])
+        self.assertFalse(stay["barrier"])
+        self.assertFalse(stay["ready"])
