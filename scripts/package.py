@@ -103,6 +103,8 @@ def main():
                          "examples/continuity_review.py", "tests/test_continuity_review.py",
                          "commonwealth/governance_v1.py", "docs/GOVERNANCE_V1.md",
                          "tests/test_governance_v1.py", "examples/governance-v1.json",
+                         "governance_experiment.py", "tests/test_governance_experiment.py",
+                         "formal/Commonwealth/Governance.lean", "docs/GOVERNANCE_HANDOFF.md",
                          "commonwealth/public_commitment.py", "docs/PUBLIC_COMMITMENT.md",
                          "tests/test_public_commitment.py", "formal/Commonwealth/PublicCommitment.lean",
                          "commonwealth/statutory_v1.py", "docs/STATUTORY_CHANGE.md",

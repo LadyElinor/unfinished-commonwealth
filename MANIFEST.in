@@ -27,3 +27,4 @@ include cooperation_experiment.py non_appropriation.py
 include roster_experiment.py
 
 include safeguards_compare.py
+include governance_experiment.py
