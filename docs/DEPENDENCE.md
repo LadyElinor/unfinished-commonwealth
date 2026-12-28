@@ -22,3 +22,5 @@ Run `python -m commonwealth.dependence` for eleven cases and `python -m unittest
 [Lean](../formal/Commonwealth/Dependence.lean) proves the threshold in both directions and the cliff implication. CI compares all 16 flag sets and 81 combinations of four amounts from 0 through 2. Unmatched false flags are suppressed in Python as unknown. With contested inputs the margins remain hypothetical. Only the final pass uses every assurance. Counts, contract parsing, identities, evidence and independence require external checks. Equal counts cannot detect a substituted person. The screen neither authenticates evidence nor changes dispatch. See [the research record](https://github.com/LadyElinor/Eosphorus/blob/main/book/IV/dependence-evidence.md).
 
 [Can the person change hands without losing help?](AGENCY.md) examines provider-specific barriers.
+
+[Inclusive advance](INCLUSION.md) tests whether a claim of broad improvement retains the original population and protects necessary support and reliable service.
