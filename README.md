@@ -2,6 +2,8 @@
 
 **A persistent workshop for learning to cooperate, attend to consequences, and pass experience to successors.**
 
+[Who still owes the visit?](docs/DURABLE_DELIVERY.md) follows a reservation through a worker crash, a change of shift and a lost acknowledgment.
+
 [Does the objection reach the next decision?](docs/GOVERNANCE_HANDOFF.md) compares the council and receipt gates across 1,152 cases.
 
 [Who could tell him no?](docs/INDIANA_DECISIONS.md) tests reciprocal urgency against three Indiana decisions and a shared staffing exercise.

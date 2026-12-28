@@ -599,6 +599,11 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "DurableDeliveryComparison.lean"
+    subprocess.run([sys.executable, "-m", "commonwealth.durable_delivery", "--lean", str(path)],
+                   cwd=HERE.parent, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
     print("1388 risk-verification comparisons passed.")
     print("510 forgiveness comparisons passed.")
     print("544 agency comparisons passed.")
