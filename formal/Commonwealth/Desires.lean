@@ -120,3 +120,54 @@ theorem unseen {World Evidence : Type} (observe : World → Evidence)
 example : reliance true true true true true true true true true true 5 8 2 = true := by decide
 
 end Desires
+
+namespace EpistemicReview
+
+/-- Minimum conditions for institutional reliance on a *specific* assessed claim.
+    Missing or contradicted evidence is a hold, not a finding of falsity. -/
+def claimReady (prior provenance examined symmetry discernment correction unresolved : Bool) : Bool :=
+  prior && provenance && examined && symmetry && discernment && correction && !unresolved
+
+/-- A positive claim audit is neither consent nor a warrant to continue power.
+    These are supplementary review flags, not independent authorizations. -/
+def reliance (claim assent necessity : Bool) : Bool × Bool :=
+  (claim && assent, claim && assent && necessity)
+
+theorem missingProvenance (p e s d c u : Bool) :
+    claimReady p false e s d c u = false := by simp [claimReady]
+
+theorem sponsorDoubleStandard (p v e d c u : Bool) :
+    claimReady p v e false d c u = false := by
+  cases p <;> cases v <;> cases e <;> simp [claimReady]
+
+theorem distrustIsNotDiscernment (p v e s c u : Bool) :
+    claimReady p v e s false c u = false := by
+  cases p <;> cases v <;> cases e <;> cases s <;> simp [claimReady]
+
+theorem unresolvedBlocks (p v e s d c : Bool) :
+    claimReady p v e s d c true = false := by
+  simp [claimReady]
+
+theorem noConsentFromReview (c n : Bool) :
+    reliance c false n = (false, false) := by simp [reliance]
+
+theorem noRenewalWithoutNecessity (c a : Bool) :
+    (reliance c a false).2 = false := by simp [reliance]
+
+theorem unchangedRecord {World Evidence : Type} (observe : World → Evidence)
+    (assessment : Evidence → Bool) (x y : World) (same : observe x = observe y) :
+    assessment (observe x) = assessment (observe y) := congrArg assessment same
+
+example : claimReady true true true true true true false = true := by decide
+example : reliance true true false = (true, false) := by decide
+example : reliance false true true = (false, false) := by decide
+
+#print axioms missingProvenance
+#print axioms sponsorDoubleStandard
+#print axioms distrustIsNotDiscernment
+#print axioms unresolvedBlocks
+#print axioms noConsentFromReview
+#print axioms noRenewalWithoutNecessity
+#print axioms unchangedRecord
+
+end EpistemicReview

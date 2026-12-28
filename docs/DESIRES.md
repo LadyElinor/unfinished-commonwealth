@@ -27,3 +27,5 @@ Run `python -m commonwealth.desires` and `python -m unittest discover -s tests -
 These are decision examples, not measurements of people. Concealed steering, false roster completeness or a colluding registry can still produce an unwarranted pass. A person can supply omitted evidence and ask for a new decision. The model neither detects private motives nor proves that the intake worked. A failed check is a reason to revisit an arrangement, never a finding that the person lacks agency.
 
 [Outside evidence and challenges to reviewer independence](HEARING.md) extend this comparison when the reported history may be incomplete.
+
+[Epistemic non-appropriation](EPISTEMIC_REVIEW.md) separates review of an information claim, protected assent, and continuing necessity.

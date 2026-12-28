@@ -18,6 +18,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Can the overseer read the answer?](docs/EFFECTIVE_ANSWERABILITY.md) tests review saturation, protected intake, unresolved adverse evidence and the distinction between peer signals and authority. Run `python -m commonwealth.answerability_experiment`.
 
+[Epistemic non-appropriation](docs/EPISTEMIC_REVIEW.md) asks when an institution may rely on an information-integrity claim without appropriating a person's judgment. Run `python -m commonwealth.epistemic_review`.
+
 ## Where to start
 
 | Part | What you can do here |
