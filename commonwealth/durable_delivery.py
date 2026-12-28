@@ -11,7 +11,7 @@ REPORTS = {"delivery": "delivered", "fence": "fenced", "repair": "repaired"}
 
 
 def can_start(phase, fresh, current, bound):
-    return phase in ("reserved", "fenced") and fresh and current and bound
+    return phase == "reserved" and fresh and current and bound
 
 
 def observe(phase, report, verified):
@@ -29,7 +29,7 @@ def observe(phase, report, verified):
 
 def runtime_case(path, phase, operation, inputs):
     # Optional dependency for the pinned integration profile only.
-    from trusted_runtime.delivery import DurableExecutor, Evidence, Refused, initialize, replay
+    from trusted_runtime.delivery import GovernedExecutor, Evidence, Refused, initialize, replay
     from trusted_runtime.integration import engine as e
 
     action = e.ProposedAction(id="porter", action_scope="state_change", description="visit",
@@ -41,15 +41,17 @@ def runtime_case(path, phase, operation, inputs):
     request = e.IdempotencyReservationRequest(
         key="visit", exact_approval_scope="state_change", transaction_intent=intent,
         runtime_disposition=e.RuntimeDisposition.PROCEED)
-    ledger = initialize(path)
+    ledger = initialize(path, governed=True)
 
     def worker(fresh=True, verified=True):
-        return DurableExecutor(path, ledger, "clinic", "office",
+        return GovernedExecutor(path, ledger, "clinic", "Mara",
+            remedy="assisted visit", is_person=lambda who: who == "Mara",
             authorize=lambda op, ticket, actor: fresh, verify=lambda proof: verified)
 
     def proof(ticket, report):
         return Evidence(ledger, "visit", "clinic", ticket.intent, ticket.binding,
-                        ticket.attempt, REPORTS[report], "witness", report)
+                        ticket.attempt, REPORTS[report], "witness", report,
+                        ticket.remedy if report == "repair" else None)
 
     book = worker()
     book.reserve_idempotency(request)
@@ -100,7 +102,8 @@ def grid(runtime=False, lean=None):
                 if operation == "start":
                     expected = can_start(phase, *inputs)
                     counts["starts" if expected else "blocked"] += 1
-                    claim = f"canStart .{phase} {bits} = {str(expected).lower()}"
+                    claim = (f"(canStart .{phase} {bits} && Phase.{phase} == Phase.reserved) "
+                             f"= {str(expected).lower()}")
                 else:
                     expected = observe(phase, operation, *inputs)
                     counts["observations"] += 1

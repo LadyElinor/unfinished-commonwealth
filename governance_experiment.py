@@ -4,6 +4,7 @@ from collections import Counter
 from itertools import product
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 LEVELS = ["PROCEED", "CONFIRM_HUMAN", "HALT"]
 TASKS = ["research", "reminder", "production"]
@@ -87,16 +88,17 @@ def reservation_rule(level, verified, approved, bound, keyed, taken):
     return "duplicate" if taken else "reserved"
 
 
-def assembly(case):
+def assembly(case, path, ledger, key):
     # Synthetic collaborators, real assembly, receipt, replay and reservation code.
-    # Each case gets its own registry. Never clear another caller's live keys.
-    from unittest.mock import patch, Mock
+    # Isolate cases by key. Reopen the same database across the whole run.
+    from unittest.mock import patch
+    from trusted_runtime.delivery import GovernedExecutor
     from trusted_runtime.integration import engine as e
     from trusted_runtime.integration.governance import replay_guard
     level, verified, approved, bound, keyed, taken = case
     action = e.ProposedAction(
         id="case", description="research governance", action_scope="network_fetch",
-        exact_approval_identity="owner", idempotency_key="key" if keyed else None,
+        exact_approval_identity="owner", idempotency_key=key if keyed else None,
         exact_approval_target=dict(connector="synthetic", destination="local", arguments={"id": "t"}),
         context={"meaning_case_key": "kor", "repo": ".", "changed_files": ["README.md"]})
     allowed_digest = e.canonical_action_digest(action) if bound else "different-target"
@@ -111,13 +113,24 @@ def assembly(case):
         return original(*args, **kwargs).model_copy(update={
             "decision_effect": "PASS" if verified else "BLOCK",
             "hard_fail": [] if verified else ["synthetic rejection"]})
-    keys = {"key"} if taken else set()
-    executor = Mock(wraps=e.StubRuntimeExecutor())
-    with (patch.object(e, "_IDEMPOTENCY_KEYS_SEEN", keys),
-          patch.object(e, "_RUNTIME_EXECUTOR", executor),
+    def worker():
+        return GovernedExecutor(path, ledger, "synthetic", "Mara",
+            remedy="arrange assisted visit", is_person=lambda who: who == "Mara",
+            authorize=lambda op,t,actor: t.binding == e.canonical_action_digest(action),
+            verify=lambda proof: False)
+    if taken and keyed:
+        intent = e.ExecutorTransactionIntent(claimed_approval_reference="owner",
+            idempotency_key=key, exact_approval_scope="network_fetch",
+            intent_digest=e.canonical_intent_digest(action),
+            authorization_binding_digest=e.canonical_action_digest(action))
+        worker().reserve_idempotency(e.IdempotencyReservationRequest(key=key,
+            exact_approval_scope="network_fetch", runtime_disposition=e.RuntimeDisposition.PROCEED,
+            transaction_intent=intent))
+    executor = worker()
+    with (patch.object(executor, "reserve_idempotency", wraps=executor.reserve_idempotency) as reserve,
           patch.object(e.EthicsCouncilAdapter, "assess", council),
           patch.object(e._ATTEST_BRIDGE, "verify_for_runtime", ingress)):
-        d = e.assemble_execution_decision(action, authorize_reservation=check)
+        d = executor.assemble(action, authorize_reservation=check)
         log = json.loads(json.dumps(d.vita_state["guard_event"]))
         if log["guarded"] != LEVELS[level]:
             raise AssertionError(("unexpected guard", case, log))
@@ -130,7 +143,12 @@ def assembly(case):
         for _ in range(2):
             if replay_guard(log, d.vita_state["guard_digest"]) != d.runtime_disposition:
                 raise AssertionError("replay divergence")
-        if executor.reserve_idempotency.call_count != calls or keys != ({"key"} if taken or calls else set()):
+        record = log["reservation"]
+        if record.get("profile") != "governed/v2" or record.get("ledger") != ledger:
+            raise AssertionError(("wrong reservation ledger", case))
+        if calls and record["duty"]["outstanding"] is not True:
+            raise AssertionError(("reservation treated as delivery", case))
+        if reserve.call_count != calls or len(worker().history(key)) != int((taken and keyed) or calls):
             raise AssertionError(("unexpected effect", case))
         # A missing key has no executor reservation and is deferred in the policy.
         status = log["reservation"]["status"]
@@ -142,17 +160,22 @@ def assembly(case):
 def reservations(live=False, lean=None):
     results = Counter()
     examples = ["import Commonwealth.Governance", "open Governance"]
-    for case in reservation_cases():
-        observed = assembly(case) if live else reservation_rule(*case)
-        if observed != reservation_rule(*case):
-            raise AssertionError((case, observed))
-        results[observed] += 1
-        if lean:
-            level,verified,approved,bound,keyed,taken = case
-            flags = ",".join(str(b).lower() for b in [verified, approved, bound])
-            req = f"⟨{int(keyed)},{level},{flags}⟩"
-            registry = "[1]" if taken else "[]"
-            examples.append(f"example : (attempt {registry} {req}).1 = .{observed} := by decide")
+    with TemporaryDirectory() as tmp:
+        path = Path(tmp) / "reservations.db"
+        if live:
+            from trusted_runtime.delivery import initialize
+            ledger = initialize(path, governed=True)
+        for i, case in enumerate(reservation_cases()):
+            observed = assembly(case, path, ledger, f"case-{i}") if live else reservation_rule(*case)
+            if observed != reservation_rule(*case):
+                raise AssertionError((case, observed))
+            results[observed] += 1
+            if lean:
+                level,verified,approved,bound,keyed,taken = case
+                flags = ",".join(str(b).lower() for b in [verified, approved, bound])
+                req = f"⟨{int(keyed)},{level},{flags}⟩"
+                registry = "[1]" if taken else "[]"
+                examples.append(f"example : (attempt {registry} {req}).1 = .{observed} := by decide")
     if lean:
         Path(lean).write_text("\n".join(examples)+"\n", encoding="utf-8")
     return dict(results)
