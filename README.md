@@ -2,6 +2,8 @@
 
 **A persistent workshop for learning to cooperate, attend to consequences, and pass experience to successors.**
 
+[Does the objection reach the next decision?](docs/GOVERNANCE_HANDOFF.md) compares the council and receipt gates across 1,152 cases.
+
 [Who could tell him no?](docs/INDIANA_DECISIONS.md) tests reciprocal urgency against three Indiana decisions and a shared staffing exercise.
 
 Can the person with the least power refuse, get a decision reconsidered while it can still change, keep time of their own and join others in work or play by choice? The [civic vision](docs/WHAT_THE_COMMONWEALTH_IS_FOR.md) asks those questions. The [proposed constitution](docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md) describes who may act, who may object and who owes an answer.
