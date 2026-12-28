@@ -25,7 +25,7 @@ structure Assurance where
   answerable : Bool
   deriving DecidableEq, Repr
 
-def protected (a : Assurance) : Bool :=
+def protectionsHold (a : Assurance) : Bool :=
   a.equalRights && a.reliable && a.support && a.answerable
 
 def evidenced (a : Assurance) : Bool :=
@@ -33,23 +33,23 @@ def evidenced (a : Assurance) : Bool :=
 
 /-- A failure is not a recommendation to withdraw service. -/
 def passes (a : Assurance) (cs : List Cohort) : Bool :=
-  protected a && evidenced a && !cs.isEmpty && cs.all cohortPass
+  protectionsHold a && evidenced a && !cs.isEmpty && cs.all cohortPass
 
 theorem rightsCannotBeBought (a : Assurance) (cs : List Cohort)
     (h : a.equalRights = false) : passes a cs = false := by
-  simp [passes, protected, h]
+  simp [passes, protectionsHold, h]
 
 theorem noReliabilitySubstitute (a : Assurance) (cs : List Cohort)
     (h : a.reliable = false) : passes a cs = false := by
-  simp [passes, protected, h]
+  simp [passes, protectionsHold, h]
 
 theorem preserveSupport (a : Assurance) (cs : List Cohort)
     (h : a.support = false) : passes a cs = false := by
-  simp [passes, protected, h]
+  simp [passes, protectionsHold, h]
 
 theorem requireAnswer (a : Assurance) (cs : List Cohort)
     (h : a.answerable = false) : passes a cs = false := by
-  simp [passes, protected, h]
+  simp [passes, protectionsHold, h]
 
 theorem requireIndependence (a : Assurance) (cs : List Cohort)
     (h : a.independent = false) : passes a cs = false := by
@@ -63,7 +63,7 @@ theorem belowThreshold (c : Cohort) (h : ¬ c.required ≤ c.improved) :
 
 theorem noEmptyClaim (a : Assurance) : passes a [] = false := by simp [passes]
 
-theorem anyFailedCohortBlocks (a : Assurance) (c : Cohort) (cs : List Cohort)
+theorem firstFailedCohortBlocks (a : Assurance) (c : Cohort) (cs : List Cohort)
     (h : cohortPass c = false) : passes a (c :: cs) = false := by
   simp [passes, h]
 
