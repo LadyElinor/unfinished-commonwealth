@@ -61,3 +61,38 @@ The workshop offers a modest reason to keep those entries separate. In one compa
 The public owes an account of how it used the money. The caregiver owes nobody an account of how she spent the afternoon. She might visit her sister, sleep or change her mind halfway to the door. The same freedom leaves a community room for a slower school, a less profitable orchard or an evening bus.
 
 Three questions belong in every review of this vision. **Could the rider get the counting error heard in time to keep her way home? Could the caregiver really take the afternoon and call it her own? Could the readers meet by choice without drafting someone else into unpaid work?**
+
+## The fourth question and the open future
+
+Who are we? Where do we come from? Where are we going? In *The Commonplace* the three questions become a fourth: **What do we owe one another along the way?** A commonwealth can protect the conditions of a good life without declaring one sufficient account of its origin, meaning or destination. The proposal in Eosphorus, [What we leave within reach](https://github.com/LadyElinor/Eosphorus/blob/main/book/II/04-inheritance.md#the-fourth-question), distinguishes inherited knowledge, present authority and the capacity of successors to choose.
+
+Consider a publicly endowed school whose founders believed every learner should share their account of a good life. The school may teach that account and defend it in open discussion. A learner who declines an oath should still have the same standing to obtain the education and accommodations for which she qualifies. A requirement to prevent concrete harm is a different question: it needs its own evidence, lawful authority, proportionate scope and review. Likewise, a later council may need to spend part of the endowment. It should preserve the material and political means of reconsideration where possible, while accounting for the teachers and learners who need help now.
+
+### An open-future review for consequential commitments
+
+Use this proposed review alongside the [decision worksheet](../examples/decision-review-worksheet.md), [agency review](AGENCY.md), and [freedom exercise](FREEDOM.md). It is not a new grant of authority. Record the answer to each question, its scope, evidence, missing observations and outstanding owner; do not collapse the answers into an average.
+
+| Question | Evidence or test |
+| --- | --- |
+| Who is affected? | Identify the actual people and living systems affected, including those outside the register and future people whose interests may be impaired. Do not infer a person's purposes from attendance, origin or an institutional label. Preserve an outside channel to correct the account. |
+| Where did the claim originate? | Trace the inherited evidence, assets, duties, restrictions and grants separately. Check whether the proposed act has present, scoped authority; provenance and succession alone do not renew a grant. |
+| Whose future is being chosen? | State what the commitment would enable and foreclose, for whom and over what horizon. Test a person's refusal of the proposed belief, optional participation or provider: can they still obtain independently owed help without retaliation or disproportionate cost? Compare credible alternatives at equivalent safety and access. |
+| What remains owed along the way? | Identify the material capacity, accessible records, independent routes for challenge, review deadlines and means of exit or amendment that will remain usable. Compare irreversible losses and the burdens of preservation or delay, including costs imposed on present people. Record necessary restrictions and unmet duties separately. |
+
+A declaration of neutrality is not evidence of equal access. Compare otherwise eligible synthetic learners who accept an optional belief and who decline it; then seek protected accounts of actual access, without collecting convictions that are unnecessary to provide the service. A nominal successor with an export that nobody can use does not preserve a real choice. A future council's formal power to amend a rule is insufficient if the assets, information, appeal time or services needed to exercise that power have been lost. A pause may itself impose a serious injury; compare the actual cost of waiting and protect independently owed help while review proceeds.
+
+### Cases that should remain distinct
+
+These are proposed adversarial design cases, not results from a new experiment or findings about a real school.
+
+| Stipulated case | Required disposition of this review |
+| --- | --- |
+| The learner declines an optional pledge and loses an essential service. | Record the conditional entitlement as a concern; protect continuity and seek independent review. Do not infer an actual refusal from silence. |
+| The learner declines the pledge and receives the same essential service, with the same access and burden. | Preserve the positive control: no pledge-conditioned denial is established by these facts. |
+| A successor has a formal amendment power but no usable records or capacity to exercise it. | Keep practical revision unestablished; identify a remedy and the office responsible. |
+| Retaining a reversible alternative would divert care from someone who needs it immediately. | Document both burdens and compare narrower, feasible alternatives; do not let an imagined future erase a current duty. |
+| Evidence of a grave irreversible loss is disputed, or a supposedly independent reviewer depends on the beneficiary. | Preserve uncertainty and conflicting accounts; seek timely independent scrutiny and consider only separately warranted, bounded protection. |
+
+This is a design supplement to the civic vision, not a new executable gate or proof of the underlying facts. Existing runtime and Lean models address pieces of the duty; formalizing this combined review would require a precise model of affected people, feasible joint options, resource bounds and separately evaluated authority. No favorable checklist can authorize action, prove neutrality or determine another person's preferred destination.
+
+The commonwealth should succeed when its members have more real ways to live, including ways its founders did not imagine.
