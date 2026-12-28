@@ -532,6 +532,13 @@ def main():
                        cwd=HERE.parent, stdout=stream, check=True)
     subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
                    cwd=HERE, check=True)
+    path = HERE / ".lake" / "EpistemicComparison.lean"
+    with path.open("w", encoding="utf-8") as stream:
+        subprocess.run([sys.executable, "-m", "commonwealth.epistemic_review", "--lean"],
+                       cwd=HERE.parent, stdout=stream, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", str(path)],
+                   cwd=HERE, check=True)
+    print("136 epistemic review comparisons passed.")
     path = HERE / ".lake" / "HearingComparison.lean"
     with path.open("w", encoding="utf-8") as stream:
         subprocess.run([sys.executable, "-m", "commonwealth.hearing", "--lean"],
