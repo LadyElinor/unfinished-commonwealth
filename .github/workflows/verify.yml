@@ -39,6 +39,8 @@ jobs:
           lake env lean .lake/AnswerabilityComparison.lean
           python ../exit_compare.py > .lake/ExitComparison.lean
           lake env lean -DwarningAsError=true .lake/ExitComparison.lean
+          { printf 'import Commonwealth.ScientificCorrection\n'; PYTHONPATH=.. python -m commonwealth.scientific_correction --lean; } > .lake/ScientificCorrectionComparison.lean
+          lake env lean -DwarningAsError=true .lake/ScientificCorrectionComparison.lean
       - name: Build the pinned Answerable Care integration
         working-directory: formal/answerable-care
         run: |
