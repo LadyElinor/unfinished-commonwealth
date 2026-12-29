@@ -7,8 +7,8 @@ def costPressure (inside platform supplier other : Nat) : Bool :=
   decide (inside < platform + supplier + other)
 
 /-- The screen concerns correction evidence, not renewal, punishment or transfer. -/
-def closure (reviewed comparable protected complete works objectionsClear : Bool) : Bool :=
-  reviewed && comparable && protected && complete && works && objectionsClear
+def closure (reviewed comparable safeguarded complete works objectionsClear : Bool) : Bool :=
+  reviewed && comparable && safeguarded && complete && works && objectionsClear
 
 /-- Eligibility for examining a negative observation, not evidence that the thing is absent. -/
 def absenceEligible (reviewed feasible independentChannel populationKnown objectionsClear : Bool) : Bool :=
