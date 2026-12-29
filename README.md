@@ -24,6 +24,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Epistemic non-appropriation](docs/EPISTEMIC_REVIEW.md) asks when an institution may rely on an information-integrity claim without appropriating a person's judgment. Run `python -m commonwealth.epistemic_review`.
 
+[What can the person actually change?](docs/EFFECTIVE_AGENCY.md) separates practical control, stated preference, confidence and material outcomes; [experiential comparison](docs/EXPERIENTIAL_COMPARISON.md) rehearses protected, voluntary comparison with synthetic cohorts.
+
 ## Where to start
 
 | Part | What you can do here |
