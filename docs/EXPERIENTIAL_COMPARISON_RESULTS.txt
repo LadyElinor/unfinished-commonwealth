@@ -1,0 +1,35 @@
+known PASS C-B (-0.005, -0.005)
+A n 1000 choice 0.383 use 0.282 accepted 0 declined 0 unviable 0
+B n 1000 choice 0.388 use 0.388 accepted 0 declined 0 unviable 0
+C n 1000 choice 0.383 use 0.383 accepted 633 declined 367 unviable 0
+D n 1000 choice 0.402 use 0.514 accepted 644 declined 356 unviable 0
+unfamiliar PASS C-B (0.223, 0.223)
+A n 1000 choice 0.06 use 0.044 accepted 0 declined 0 unviable 0
+B n 1000 choice 0.042 use 0.042 accepted 0 declined 0 unviable 0
+C n 1000 choice 0.265 use 0.265 accepted 633 declined 367 unviable 0
+D n 1000 choice 0.053 use 0.22 accepted 644 declined 356 unviable 0
+inertia PASS C-B (-0.005, -0.005)
+A n 1000 choice 0.383 use 0.084 accepted 0 declined 0 unviable 0
+B n 1000 choice 0.388 use 0.388 accepted 0 declined 0 unviable 0
+C n 1000 choice 0.383 use 0.383 accepted 633 declined 367 unviable 0
+D n 1000 choice 0.402 use 0.691 accepted 644 declined 356 unviable 0
+access_limited PASS C-B (0.152, 0.152)
+A n 1000 choice 0.06 use 0.028 accepted 0 declined 0 unviable 304
+B n 1000 choice 0.042 use 0.03 accepted 0 declined 0 unviable 302
+C n 1000 choice 0.194 use 0.183 accepted 437 declined 254 unviable 309
+D n 1000 choice 0.053 use 0.152 accepted 477 declined 264 unviable 259
+missing OPEN C-B bounds (0.137, 0.469)
+test_each_attack_and_unknown (test_experiential_comparison.Experiment.test_each_attack_and_unknown) ... ok
+test_frozen_predictions (test_experiential_comparison.Experiment.test_frozen_predictions) ... ok
+test_missing_rows_retained_and_bounded (test_experiential_comparison.Experiment.test_missing_rows_retained_and_bounded) ... ok
+test_relabel_and_replay (test_experiential_comparison.Experiment.test_relabel_and_replay) ... ok
+test_roster_fraud (test_experiential_comparison.Experiment.test_roster_fraud) ... ok
+test_selective_deletion_bounds (test_experiential_comparison.Experiment.test_selective_deletion_bounds) ... ok
+test_unmet_preference_is_not_unsafe_use (test_experiential_comparison.Experiment.test_unmet_preference_is_not_unsafe_use) ... ok
+test_unviable_route_and_chosen_stay (test_experiential_comparison.Experiment.test_unviable_route_and_chosen_stay) ... ok
+test_usage_not_consent (test_experiential_comparison.Experiment.test_usage_not_consent) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.342s
+
+OK
