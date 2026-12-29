@@ -39,6 +39,7 @@ import Commonwealth.Incidence
 import Commonwealth.Freedom
 import Commonwealth.Dependence
 import Commonwealth.Agency
+import Commonwealth.EffectiveAgency
 import Commonwealth.Forgiveness
 import Commonwealth.RiskVerification
 import Commonwealth.Governance
