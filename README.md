@@ -24,6 +24,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Epistemic non-appropriation](docs/EPISTEMIC_REVIEW.md) asks when an institution may rely on an information-integrity claim without appropriating a person's judgment. Run `python -m commonwealth.epistemic_review`.
 
+[The obligation to correct](docs/SCIENTIFIC_CORRECTION.md) keeps material downstream reliance open until independently reconsidered and a revision-bound notice reaches recipients. Run `python -m commonwealth.scientific_correction`.
+
 ## Where to start
 
 | Part | What you can do here |
