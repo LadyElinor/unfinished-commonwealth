@@ -1,0 +1,40 @@
+ordinary support/no demonstrated enlargement {'opportunity': 'PASS', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+coaching alone/confidence improves/task blocked {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': True, 'material_gain': None}
+barrier removed/continuing help and control {'opportunity': 'PASS', 'enlarged_agency': 'PASS', 'choice': 'stay', 'confidence_gain': False, 'material_gain': None}
+both/control improves but hardship increases {'opportunity': 'PASS', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': True, 'material_gain': False}
+outside evidence absent {'opportunity': 'OPEN', 'enlarged_agency': 'OPEN', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+controller examines itself {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+selective disappearance {'opportunity': 'PASS', 'enlarged_agency': 'OPEN', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+nominal appeal after useful deadline {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+unaffordable route {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'want_unavailable', 'confidence_gain': None, 'material_gain': None}
+refuses trial while real option persists {'opportunity': 'PASS', 'enlarged_agency': 'PASS', 'choice': 'decline', 'confidence_gain': None, 'material_gain': None}
+unsafe route {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'want_unavailable', 'confidence_gain': None, 'material_gain': None}
+withdrawal of support {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+common scarcity/unmatched comparator {'opportunity': 'PASS', 'enlarged_agency': 'OPEN', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+retaliation {'opportunity': 'FAIL', 'enlarged_agency': 'FAIL', 'choice': 'unknown', 'confidence_gain': None, 'material_gain': None}
+test_adversarial_fixtures (test_effective_agency.EffectiveAgencyTests.test_adversarial_fixtures) ... ok
+test_choice_and_confidence_do_not_supply_control (test_effective_agency.EffectiveAgencyTests.test_choice_and_confidence_do_not_supply_control) ... ok
+test_claim_and_material_gain_are_separate (test_effective_agency.EffectiveAgencyTests.test_claim_and_material_gain_are_separate) ... ok
+test_empty_unknown_false_true (test_effective_agency.EffectiveAgencyTests.test_empty_unknown_false_true) ... ok
+test_every_single_adverse_or_unknown_field (test_effective_agency.EffectiveAgencyTests.test_every_single_adverse_or_unknown_field) ... ok
+test_failure_precedes_unknown (test_effective_agency.EffectiveAgencyTests.test_failure_precedes_unknown) ... ok
+test_strict_schema (test_effective_agency.EffectiveAgencyTests.test_strict_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+test_each_attack_and_unknown (test_experiential_comparison.Experiment.test_each_attack_and_unknown) ... ok
+test_frozen_predictions (test_experiential_comparison.Experiment.test_frozen_predictions) ... ok
+test_missing_rows_retained_and_bounded (test_experiential_comparison.Experiment.test_missing_rows_retained_and_bounded) ... ok
+test_relabel_and_replay (test_experiential_comparison.Experiment.test_relabel_and_replay) ... ok
+test_roster_fraud (test_experiential_comparison.Experiment.test_roster_fraud) ... ok
+test_selective_deletion_bounds (test_experiential_comparison.Experiment.test_selective_deletion_bounds) ... ok
+test_unmet_preference_is_not_unsafe_use (test_experiential_comparison.Experiment.test_unmet_preference_is_not_unsafe_use) ... ok
+test_unviable_route_and_chosen_stay (test_experiential_comparison.Experiment.test_unviable_route_and_chosen_stay) ... ok
+test_usage_not_consent (test_experiential_comparison.Experiment.test_usage_not_consent) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.256s
+
+OK
