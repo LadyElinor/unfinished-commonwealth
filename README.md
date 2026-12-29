@@ -24,6 +24,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 [Epistemic non-appropriation](docs/EPISTEMIC_REVIEW.md) asks when an institution may rely on an information-integrity claim without appropriating a person's judgment. Run `python -m commonwealth.epistemic_review`.
 
+[Research independence](docs/RESEARCH_INDEPENDENCE.md) proposes funding provenance, independent evaluator review, protected objections and verification before a material research decision closes.
+
 ## Where to start
 
 | Part | What you can do here |
