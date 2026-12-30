@@ -53,3 +53,5 @@ private events publicly. Record outstanding harm separately.
 This opt-in workshop check assumes honest origin assignment, verified
 scope and a complete review. It cannot authenticate a locator, detect
 suppressed objections, grant authority or change the live journal.
+
+[Classify a promise, record, price, measure or receipt](SEMIOTIC_CONSTITUTION.md) before using it to discharge a particular duty.
