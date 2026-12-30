@@ -61,4 +61,58 @@ example : owed .reserved 1 2 clear [⟨1,2,.receipt,true⟩] = true := rfl
 #print axioms missing_repair
 #print axioms objection
 #print axioms later_revision
+
+/-- Positive attestations for one scoped review. Missing evidence maps to false. -/
+structure Conditions where
+  scope : Nat
+  revision : Nat
+  uncontested : Bool
+  influencesDisclosed : Bool
+  safeRefusal : Bool
+  reflectionTime : Bool
+  independentOutcome : Bool
+  alternativesRestored : Bool
+  unmetElsewhere : Bool
+  protectedTime : Bool
+  usableAlternatives : Bool
+  safeReturn : Bool
+  selfDirection : Bool
+
+inductive Question where
+  | formation | necessity | becoming
+
+def basis (c : Conditions) : Question → Bool
+  | .formation => c.influencesDisclosed && c.safeRefusal && c.reflectionTime
+  | .necessity => c.independentOutcome && c.alternativesRestored && c.unmetElsewhere
+  | .becoming => c.protectedTime && c.usableAlternatives && c.safeReturn && c.selfDirection
+
+def supported (s r : Nat) (c : Conditions) (q : Question) : Bool :=
+  (s == c.scope) && (r == c.revision) && c.uncontested && basis c q
+
+theorem scoped_basis (s r : Nat) (c : Conditions) (q : Question) :
+    supported s r c q = true ↔
+    ((s = c.scope ∧ r = c.revision) ∧ c.uncontested = true) ∧ basis c q = true := by
+  simp [supported, and_assoc]
+
+theorem refusal_required (s r : Nat) (c : Conditions)
+    (h : supported s r c .formation = true) : c.safeRefusal = true := by
+  have b := ((scoped_basis s r c .formation).mp h).2
+  simp [basis] at b
+  exact b.1.2
+
+theorem independent_comparison (s r : Nat) (c : Conditions)
+    (h : supported s r c .necessity = true) :
+    c.independentOutcome = true ∧ c.alternativesRestored = true ∧ c.unmetElsewhere = true := by
+  simpa [basis, and_assoc] using ((scoped_basis s r c .necessity).mp h).2
+
+theorem revision_conditions (s r : Nat) (c : Conditions)
+    (h : supported s r c .becoming = true) :
+    c.protectedTime = true ∧ c.usableAlternatives = true ∧
+    c.safeReturn = true ∧ c.selfDirection = true := by
+  simpa [basis, and_assoc] using ((scoped_basis s r c .becoming).mp h).2
+
+#print axioms scoped_basis
+#print axioms refusal_required
+#print axioms independent_comparison
+#print axioms revision_conditions
 end Commonwealth.SemioticConstitution
