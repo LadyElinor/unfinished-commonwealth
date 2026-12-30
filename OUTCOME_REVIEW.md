@@ -27,3 +27,29 @@ judgments and a trustworthy revision history. Fabricated attestations or
 withheld challenges can defeat the process. The Python tests enumerate
 4,608 combinations and separately check malformed inputs and late evidence.
 Run python -m unittest discover -s tests -p 'test_outcome_review.py'.
+
+## When the claim concerns one person
+
+Use [still_owed](commonwealth/scoped_receipt.py) for an individual receipt
+review. A custodian supplies a unique obligation key bound to one person,
+event and promised outcome. Use private opaque references. Keep names and
+testimony out of public logs. The reviewer must evaluate that same duty
+and revision. A bus at a station, a boarding and an arrival are different
+claims. A group total cannot settle any one of them.
+
+Keep the source locator and originating observation with each verified
+piece of evidence. Copies inherit that origin. A thousand reprints can
+leave one origin, and distinct identifiers cannot prove independence.
+A signature on an account proves only what was attested. Check the
+speaker's vantage, any contrary evidence and the opportunity to reply.
+
+On a material challenge, advance the revision, retain the earlier grounds
+securely where permitted, protect access during review and identify every
+decision that relied on the entry. Before the next loss of access, the
+case owner should offer a safe correction route and have an independent
+reviewer check the effects of each correction. A person need not recount
+private events publicly. Record outstanding harm separately.
+
+This opt-in workshop check assumes honest origin assignment, verified
+scope and a complete review. It cannot authenticate a locator, detect
+suppressed objections, grant authority or change the live journal.
