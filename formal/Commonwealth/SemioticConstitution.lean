@@ -115,4 +115,55 @@ theorem revision_conditions (s r : Nat) (c : Conditions)
 #print axioms refusal_required
 #print axioms independent_comparison
 #print axioms revision_conditions
+
+/-- XI. Custodian supplies scope, revision, question and time independently. -/
+structure Reflection where
+  scope : Nat
+  revision : Nat
+  question : Question
+  checkedAt : Nat
+  due : Nat
+  sourcePreserved : Bool
+  methodDisclosed : Bool
+  inferenceExplained : Bool
+  safeChallenge : Bool
+  independentCheck : Bool
+  correctionsVerified : Bool
+
+deriving instance DecidableEq for Question
+
+def reliance (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection) : Bool :=
+  supported s r c q && decide (a.scope = s ∧ a.revision = r ∧ a.question = q) &&
+  decide (a.checkedAt ≤ now ∧ now < a.due) &&
+  a.sourcePreserved && a.methodDisclosed && a.inferenceExplained &&
+  a.safeChallenge && a.independentCheck && a.correctionsVerified
+
+theorem reliance_bounds (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection)
+    (h : reliance s r now c q a = true) :
+    supported s r c q = true ∧ a.scope = s ∧ a.revision = r ∧ a.question = q ∧
+    a.checkedAt ≤ now ∧ now < a.due := by
+  simp [reliance, and_assoc] at h
+  exact ⟨h.1, h.2.1, h.2.2.1, h.2.2.2.1, h.2.2.2.2.1, h.2.2.2.2.2.1⟩
+
+theorem expired (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection)
+    (late : a.due ≤ now) : reliance s r now c q a = false := by
+  simp [reliance, Nat.not_lt.mpr late]
+
+theorem reopened (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection)
+    (change : a.revision ≠ r) : reliance s r now c q a = false := by
+  simp [reliance, change]
+
+theorem challenged (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection)
+    (openCase : c.uncontested = false) : reliance s r now c q a = false := by
+  simp [reliance, supported, openCase]
+
+theorem repair_required (s r now : Nat) (c : Conditions) (q : Question) (a : Reflection)
+    (missing : a.correctionsVerified = false) : reliance s r now c q a = false := by
+  simp [reliance, missing]
+
+#print axioms reliance_bounds
+#print axioms expired
+#print axioms reopened
+#print axioms challenged
+#print axioms repair_required
 end Commonwealth.SemioticConstitution

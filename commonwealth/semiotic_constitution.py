@@ -70,3 +70,35 @@ def supported(scope: int, revision: int, c: Conditions, q: Question) -> bool:
     else:
         return False
     return all(check is True for check in checks)
+
+
+@dataclass(frozen=True)
+class Reflection:
+    scope: int
+    revision: int
+    question: Question
+    checked_at: int
+    due: int
+    source_preserved: bool = False
+    method_disclosed: bool = False
+    inference_explained: bool = False
+    safe_challenge: bool = False
+    independent_check: bool = False
+    corrections_verified: bool = False
+
+
+def reliance(scope: int, revision: int, now: int, c: Conditions,
+             q: Question, a: Reflection) -> bool:
+    """Article XI. Advisory only. A current review cannot discharge a duty."""
+    if type(a) is not Reflection or not supported(scope, revision, c, q):
+        return False
+    if any(type(k) is not int or k < 0
+           for k in (now, a.scope, a.revision, a.checked_at, a.due)):
+        return False
+    if (a.scope, a.revision) != (scope, revision) or a.question is not q:
+        return False
+    if not a.checked_at <= now < a.due:
+        return False
+    return all(value is True for value in (
+        a.source_preserved, a.method_disclosed, a.inference_explained,
+        a.safe_challenge, a.independent_check, a.corrections_verified))
