@@ -403,3 +403,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Forgiveness belongs to the person](docs/FORGIVENESS.md) tests voluntary reconciliation, independent obligations and the right to remain silent. Run `python -m commonwealth.forgiveness`.
 
 [Verification without subordination; accountability for risk](docs/RISK_VERIFICATION.md) checks correction propagation and paired risk accounts. Run `python -m commonwealth.risk_verification`.
+
+[Review that can still change the outcome](docs/ESCALATION_REVIEW.md) screens discretionary escalation for marginal necessity, origin-separated harm, cost of contest, exact independent review and timely opportunity to answer. Run `python -m unittest discover -s tests -p 'test_escalation_review.py' -v`.
