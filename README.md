@@ -403,3 +403,7 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Forgiveness belongs to the person](docs/FORGIVENESS.md) tests voluntary reconciliation, independent obligations and the right to remain silent. Run `python -m commonwealth.forgiveness`.
 
 [Verification without subordination; accountability for risk](docs/RISK_VERIFICATION.md) checks correction propagation and paired risk accounts. Run `python -m commonwealth.risk_verification`.
+
+## Material changes and practical refusal
+
+The read-only [terms-change rehearsal](docs/TERMS_CHANGE.md) compares 8 conditions for mobile and dependent participants, with adverse controls for unusable portability, delay, retaliation and a bounded emergency rule. It remains local research, not a new authority or model-backed study.

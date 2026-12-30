@@ -100,3 +100,7 @@ The workshop runs include the five-tick demonstration, all 15 scripted compariso
 ## Freedom of conscience and voluntary formation
 
 [Formation.lean](Commonwealth/Formation.lean) binds consent, mandate, safeguards and evidence to one exact act, excludes coercion and appropriation, and keeps an independently owed duty separate from formation. [Scope and adversarial cases](../docs/FREEDOM_OF_CONSCIENCE.md). The generated cross-language checks are included by `compare_runtime.py`; they cover 649 typed projections. No model of inner experience or new dispatch permission is claimed.
+
+## Changing the terms
+
+[TermsChange.lean](Commonwealth/TermsChange.lean) formalizes exact-revision notice and consent, feasible refusal, bounded emergency eligibility and independent outcome receipt. [The 16-run scripted exercise](../docs/TERMS_CHANGE.md) distinguishes continuity from announced protections.

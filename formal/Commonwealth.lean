@@ -45,3 +45,5 @@ import Commonwealth.Governance
 import Commonwealth.DurableDelivery
 import Commonwealth.OutcomeReview
 import Commonwealth.SemioticConstitution
+
+import Commonwealth.TermsChange
