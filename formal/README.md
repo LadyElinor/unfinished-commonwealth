@@ -104,3 +104,5 @@ The workshop runs include the five-tick demonstration, all 15 scripted compariso
 ## Changing the terms
 
 [TermsChange.lean](Commonwealth/TermsChange.lean) formalizes exact-revision notice and consent, feasible refusal, bounded emergency eligibility and independent outcome receipt. [The 16-run scripted exercise](../docs/TERMS_CHANGE.md) distinguishes continuity from announced protections.
+
+[CorrectionReach](Commonwealth/CorrectionReach.lean) specifies revision-bound closure and functional continuity, without certifying the real-world dependency graph or independence of a reviewer.

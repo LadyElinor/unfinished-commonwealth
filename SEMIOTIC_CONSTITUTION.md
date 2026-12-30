@@ -32,3 +32,7 @@ Run python -m unittest discover -s tests -p 'test_semiotic_constitution.py' from
 ## Material revision and consent
 
 The [terms-change rehearsal](docs/TERMS_CHANGE.md) extends this constitution: a notice is not consent, an export is not usable migration, an emergency announcement is not unbounded authority, and a promise of deletion is not independently verified remedy.
+
+## Correction reach and functional continuity
+
+A material correction creates a duty to reconsider verified dependent decisions, not an automatic finding against their recipients. Closure requires a current revision-bound receipt, notification, independent review, a reasoned disposition, observed outcome and no unresolved objection. Citation alone is not reliance. Unknown edges remain leads. Reform is judged by mapped function, usable replacement, independent follow-up, protected dissent and observed outcome, not by a changed label. See [the rehearsal](docs/CORRECTION_REACH.md) and [formal model](formal/Commonwealth/CorrectionReach.lean).
