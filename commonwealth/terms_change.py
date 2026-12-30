@@ -25,6 +25,7 @@ class Ordinary:
 def ordinary_ok(x: Ordinary) -> bool:
     return (
         x.old_revision < x.new_revision
+        and x.min_notice > 0
         and x.notice_revision == x.new_revision == x.consent_revision
         and x.notice_time + x.min_notice <= x.effective_time
         and x.migration_ready <= x.deadline

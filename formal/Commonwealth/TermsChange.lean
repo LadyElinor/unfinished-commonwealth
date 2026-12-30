@@ -29,6 +29,7 @@ structure Ordinary where
     A refusal route must have been independently checked against the actual migration horizon. -/
 def ordinaryOK (x : Ordinary) : Bool :=
   decide (x.oldRevision < x.newRevision) &&
+  decide (0 < x.minNotice) &&
   x.noticeRevision == x.newRevision &&
   x.consentRevision == x.newRevision &&
   decide (x.noticeTime + x.minNotice ≤ x.effectiveTime) &&
@@ -36,6 +37,9 @@ def ordinaryOK (x : Ordinary) : Bool :=
   checked x.oldAccessVerified && checked x.portableVerified &&
   checked x.protectedChallenge && checked x.accountableOwner &&
   decide (x.migrationReady ≤ x.deadline) && checked x.nonRetaliation
+
+theorem zeroNoticeFails (x : Ordinary) (h : x.minNotice = 0) :
+    ordinaryOK x = false := by simp [ordinaryOK, h]
 
 theorem silenceFails (x : Ordinary) (h : x.informedOptIn = none) :
     ordinaryOK x = false := by simp [ordinaryOK, h, checked]
@@ -110,6 +114,7 @@ def valid : Ordinary := ⟨1,2,2,2,0,10,10,some true,some true,some true,some tr
   some true,some true,40,40,some true⟩
 
 example : ordinaryOK valid = true := by decide
+example : ordinaryOK { valid with minNotice := 0 } = false := by decide
 example : ordinaryOK { valid with informedOptIn := none } = false := by decide
 example : ordinaryOK { valid with migrationReady := 41 } = false := by decide
 example : ordinaryOK { valid with consentRevision := 1 } = false := by decide
@@ -118,6 +123,7 @@ example : closed ⟨1,1,2,2,some true,some true,some true,false⟩ = true := by 
 example : emergencyOK ⟨0,1,2,4,4,some true,some true,some true,some true,some true,3⟩ = true := by decide
 example : emergencyOK ⟨0,3,4,7,4,some true,some true,some true,some true,some true,6⟩ = false := by decide
 
+#print axioms zeroNoticeFails
 #print axioms silenceFails
 #print axioms staleConsentFails
 #print axioms shortExitFails

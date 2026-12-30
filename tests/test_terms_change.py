@@ -21,7 +21,8 @@ class TermsChangeTests(unittest.TestCase):
 
     def test_stale_or_late(self):
         for change in (dict(consent_revision=1),dict(notice_revision=1),
-                       dict(notice_time=1),dict(migration_ready=41),dict(new_revision=1)):
+                       dict(notice_time=1),dict(min_notice=0),dict(min_notice=-1),
+                       dict(migration_ready=41),dict(new_revision=1)):
             self.assertFalse(ordinary_ok(replace(self.valid, **change)))
 
     def test_emergency_is_temporary_and_separate(self):
