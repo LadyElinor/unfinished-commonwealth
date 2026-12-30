@@ -28,3 +28,7 @@ Use [owed](commonwealth/semiotic_constitution.py) as a workshop check over [scop
 The [Lean model](formal/Commonwealth/SemioticConstitution.lean) assumes the key binds scope. The Python check also compares private subject, event, outcome and provenance fields. Both trust the custodian's classification, verification and completeness. Mislabeling paper as verified receipt can defeat them. Neither authenticates testimony or changes the live journal. A formal proof of the rule supplies no evidence that the school followed it.
 
 Run python -m unittest discover -s tests -p 'test_semiotic_constitution.py' from the repository root.
+
+## Material revision and consent
+
+The [terms-change rehearsal](docs/TERMS_CHANGE.md) extends this constitution: a notice is not consent, an export is not usable migration, an emergency announcement is not unbounded authority, and a promise of deletion is not independently verified remedy.
