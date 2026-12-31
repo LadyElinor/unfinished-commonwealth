@@ -407,3 +407,7 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 ## Material changes and practical refusal
 
 The read-only [terms-change rehearsal](docs/TERMS_CHANGE.md) compares 8 conditions for mobile and dependent participants, with adverse controls for unusable portability, delay, retaliation and a bounded emergency rule. It remains local research, not a new authority or model-backed study.
+
+### Consultative unity without compulsion
+
+See [constitutional extension](SEMIOTIC_CONSTITUTION.md#consultative-unity-without-compulsion) and [formal rehearsal](docs/CONSULTATIVE_UNITY.md).

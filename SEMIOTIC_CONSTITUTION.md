@@ -32,3 +32,7 @@ Run python -m unittest discover -s tests -p 'test_semiotic_constitution.py' from
 ## Material revision and consent
 
 The [terms-change rehearsal](docs/TERMS_CHANGE.md) extends this constitution: a notice is not consent, an export is not usable migration, an emergency announcement is not unbounded authority, and a promise of deletion is not independently verified remedy.
+
+## Consultative unity without compulsion
+
+A recorded agreement does not establish its warrant, a sincere conviction does not establish its effect, and forgiveness does not extinguish an outstanding duty. Protect the conscience, dissent, refusal and independently owed access of each participant. Preserve materially contrary evidence and reopen the record for independent review when necessary. See [the formal screen and adversarial rehearsal](docs/CONSULTATIVE_UNITY.md).
