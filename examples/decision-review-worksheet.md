@@ -239,3 +239,15 @@ authorized emergency action or authorize any commitment.
   contracts, task orders and handoffs:
 - What remains owed if a decision is delayed, refused or superseded?
   Who will verify that the service or remedy actually reached people?
+
+### Provision, exercise and meaning
+
+Use the [opportunity review](../docs/MEANING_AND_OPPORTUNITY.md). Keep service evidence, voluntary use and a person's private sense of purpose separate.
+
+- What exact opportunity was promised? Was it usable at the relevant time, with actual access, resources and support? Who bore the costs and whose time did it consume?
+- What evidence supports any claim about choice? Distinguish affirmative choice, explicit refusal, observed use, observed non-use and unknown. What happens to independently owed support when the person declines?
+- Are optional feedback, private reasons or endorsement being requested? Why, who will have access, and what happens if unanswered? Review necessary outcome and safety assessment under its own warrant.
+- Compare otherwise eligible people who participate and decline, including those declining optional feedback. Record observed service continuity, barriers, unequal burdens, disputed and missing evidence.
+- What remains owed? Identify the office, deadline, actual delivery check and reopening criterion; do not turn absence of feedback into completion or failure.
+
+No aggregate score determines another person's meaning, and no response grants further authority.

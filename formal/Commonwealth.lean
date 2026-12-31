@@ -47,3 +47,4 @@ import Commonwealth.OutcomeReview
 import Commonwealth.SemioticConstitution
 
 import Commonwealth.TermsChange
+import Commonwealth.MeaningOpportunity

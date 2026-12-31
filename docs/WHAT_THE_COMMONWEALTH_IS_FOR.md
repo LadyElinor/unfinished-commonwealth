@@ -96,3 +96,7 @@ These are proposed adversarial design cases, not results from a new experiment o
 This is a design supplement to the civic vision, not a new executable gate or proof of the underlying facts. Existing runtime and Lean models address pieces of the duty; formalizing this combined review would require a precise model of affected people, feasible joint options, resource bounds and separately evaluated authority. No favorable checklist can authorize action, prove neutrality or determine another person's preferred destination.
 
 The commonwealth should succeed when its members have more real ways to live, including ways its founders did not imagine.
+
+### What the afternoon meant
+
+The [opportunity review](MEANING_AND_OPPORTUNITY.md) keeps three different accounts: whether the opportunity was genuinely usable; whether a person exercised it voluntarily; and what, if anything, the person chooses to say it meant. An absent response is not evidence of satisfaction, refusal or failure. A public office must be able to report what it did, correct a barrier and account for its costs without making disclosure of a person's private purpose the price of independently owed help. The new matched examples distinguish privacy from separately justified assessment of delivered service, learning or safety. They are proposed design controls, not validated outcomes.
