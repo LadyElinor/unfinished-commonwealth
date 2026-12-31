@@ -104,3 +104,7 @@ The workshop runs include the five-tick demonstration, all 15 scripted compariso
 ## Changing the terms
 
 [TermsChange.lean](Commonwealth/TermsChange.lean) formalizes exact-revision notice and consent, feasible refusal, bounded emergency eligibility and independent outcome receipt. [The 16-run scripted exercise](../docs/TERMS_CHANGE.md) distinguishes continuity from announced protections.
+
+## Consultative unity without compulsion
+
+[ConsultativeUnity.lean](Commonwealth/ConsultativeUnity.lean) and the [read-only adversarial rehearsal](../docs/CONSULTATIVE_UNITY.md) distinguish bounded cooperation, evidence and independent review from consensus or conviction. Outcome closure is separate.
