@@ -108,3 +108,5 @@ The workshop runs include the five-tick demonstration, all 15 scripted compariso
 ## Consultative unity without compulsion
 
 [ConsultativeUnity.lean](Commonwealth/ConsultativeUnity.lean) and the [read-only adversarial rehearsal](../docs/CONSULTATIVE_UNITY.md) distinguish bounded cooperation, evidence and independent review from consensus or conviction. Outcome closure is separate.
+
+[Accountable succession](Commonwealth/AccountableSuccession.lean) · [Scope and tests](../docs/ACCOUNTABLE_SUCCESSION.md).

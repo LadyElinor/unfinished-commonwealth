@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from .accountable_succession import Phase, Report, observe_phase
+
 PHASES = ("reserved", "unknown", "fenced", "delivered", "repaired", "disputed")
 REPORTS = {"delivery": "delivered", "fence": "fenced", "repair": "repaired"}
 
@@ -17,14 +19,10 @@ def can_start(phase, fresh, current, bound):
 def observe(phase, report, verified):
     if not verified:
         return phase
-    if phase == "unknown" and report in ("delivery", "fence"):
-        return REPORTS[report]
-    if phase == "fenced" and report == "repair":
-        return "repaired"
-    if ((phase in ("fenced", "repaired") and report == "delivery")
-            or (phase == "delivered" and report in ("fence", "repair"))):
-        return "disputed"
-    return phase
+    try:
+        return observe_phase(Phase(phase), Report(report)).value
+    except ValueError:
+        return phase
 
 
 def runtime_case(path, phase, operation, inputs):
