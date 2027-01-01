@@ -36,3 +36,19 @@ The [terms-change rehearsal](docs/TERMS_CHANGE.md) extends this constitution: a 
 ## Consultative unity without compulsion
 
 A recorded agreement does not establish its warrant, a sincere conviction does not establish its effect, and forgiveness does not extinguish an outstanding duty. Protect the conscience, dissent, refusal and independently owed access of each participant. Preserve materially contrary evidence and reopen the record for independent review when necessary. See [the formal screen and adversarial rehearsal](docs/CONSULTATIVE_UNITY.md).
+
+## Duty under succession
+
+A person may change offices, sessions, providers or representatives without
+losing an outstanding claim. An office may accept the burden of answering for
+the unfinished work only with a complete account of its terms, objections,
+deadline and remedy. The previous office remains responsible until qualified
+acceptance is established. Returning to an earlier office retires old
+permissions just as any other transfer does.
+
+Before consequential execution, bind the stable operation and current grant to
+the authoritative generation and original policy. Never count a reservation
+or a silence as evidence of delivery. An uncertain effect remains an open
+duty. Contradiction after repair reopens review. Commit the evidence before
+audit selection. The [bounded shared contract](docs/ACCOUNTABLE_SUCCESSION.md)
+formalizes these duties without granting production authority.

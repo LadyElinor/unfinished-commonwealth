@@ -411,3 +411,7 @@ The read-only [terms-change rehearsal](docs/TERMS_CHANGE.md) compares 8 conditio
 ### Consultative unity without compulsion
 
 See [constitutional extension](SEMIOTIC_CONSTITUTION.md#consultative-unity-without-compulsion) and [formal rehearsal](docs/CONSULTATIVE_UNITY.md).
+
+## Accountable succession
+
+[Shared reference contract](docs/ACCOUNTABLE_SUCCESSION.md) tests complete handoffs, stable operation scope, current authorization, independent delivery and historical replay.
