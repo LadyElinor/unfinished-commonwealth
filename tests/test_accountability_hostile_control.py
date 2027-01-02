@@ -128,6 +128,36 @@ class AHC1Tests(unittest.TestCase):
             self.assertEqual(assess(anchor, trial, recovered=data)["checks"]["relief"],
                              "FAILED_CHRONOLOGY")
 
+    def test_challenge_at_issuance_does_not_establish_post_issuance_order(self):
+        data, anchor, report = fixture()
+        report["observations"]["challenge"]["at"] = 0
+        result = assess(anchor, report, recovered=data)
+        self.assertEqual(result["screen"], "FAILED_RECORDED_CONDITION")
+        self.assertEqual(result["checks"]["challenge"], "FAILED_CHRONOLOGY")
+        self.assertEqual(result["input_observations"]["challenge"]["at"], 0)
+        # The two preflight conditions may share T+0; a clearly later
+        # challenge remains eligible at both its first and latest second.
+        for t in (1, DEADLINES["challenge"]):
+            report["observations"]["challenge"]["at"] = t
+            result = assess(anchor, report, recovered=data)
+            self.assertEqual(result["checks"]["authority"], "MET_RECORDED_CONDITION")
+            self.assertEqual(result["checks"]["independent_roles"], "MET_RECORDED_CONDITION")
+            self.assertEqual(result["screen"], "ALL_RECORDED_CONDITIONS_MET")
+
+    def test_unknown_early_events_cannot_remove_issuance_boundary(self):
+        data, anchor, report = fixture()
+        post_issuance = tuple(DEADLINES)[2:]
+        for index, name in enumerate(post_issuance):
+            with self.subTest(name=name):
+                trial = deepcopy(report)
+                for earlier in post_issuance[:index]:
+                    unknown(trial, earlier)
+                trial["observations"][name]["at"] = 0
+                result = assess(anchor, trial, recovered=data)
+                self.assertEqual(result["screen"], "FAILED_RECORDED_CONDITION")
+                self.assertEqual(result["checks"][name], "FAILED_CHRONOLOGY")
+                self.assertEqual(result["unknown"], list(post_issuance[:index]))
+
     def test_unknown_gap_does_not_hide_inversion(self):
         data, anchor, report = fixture()
         unknown(report, "review")
