@@ -86,3 +86,9 @@ for name, modify in [
 The sixteen additional tests are exposed authored examples, not an adversarial human study. They test byte substitution, omitted/empty recovery, a valid matching baseline, self-reanchoring, scope and arm binding, the nine noncompensating conditions (each adverse and unknown), deadline boundaries including exclusive relief expiry, strict sequence, wrong/unknown/future observations, duplicate keys, bounded data, CLI no-write behavior and an explicit fabricated-evaluator residual. The latter can satisfy the local screen; it **does not** certify the human trial, confer authority or prove independence.
 
 Stage 2 is not enrolled or authorized by these results. See [protocol](AHC1_PROTOCOL.md#stages-and-stop-gates) for the independent roles, protected premises, frozen task and receipt deadlines required before execution.
+
+## Hosted verification of the Stage 1 checkpoint
+
+[GitHub Actions run 53240200427](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/53240200427) on exact Stage 1 head `de99dee00c6ff6ca965b4299667eb099c765d72f` completed successfully. All six jobs concluded success: Ubuntu Python 3.11, 3.12 and 3.13; Windows Python 3.12; Lean proofs and runtime comparisons; UID isolation. This is hosted software verification, not fresh evidence of institutional independence. The later Stage 2 packet is documentation-only and does not change the scorer, test bytes, authority, deadline or case. Stage 2 enrollment and human trial are still unestablished.
+
+The documentation-only Stage 2 preparation also reran the 16 focused AHC-1 tests successfully; the three pinned SHA-256 values above remain unchanged. The ten local links in its four changed documents resolve against the Stage 1 Git tree plus the new documents. No real enrollment or preflight was performed.
