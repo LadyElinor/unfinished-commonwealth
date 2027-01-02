@@ -39,6 +39,8 @@ Can the person with the least power refuse, get a decision reconsidered while it
 
 The core runs on Python 3.11 or later. Optional Assembly, JSON Schema and JavaScript checks have additional dependencies. The included participants are scripted. No model-backed study has been run, and readiness remains `LOCAL_RESEARCH_ONLY`.
 
+For a constitutional claim-by-claim review, see the [Charter assurance ledger](docs/CHARTER_ASSURANCE_LEDGER.md). [AHC-1](docs/AHC1_PROTOCOL.md) is the candidate preregistration for a separately controlled evidence-custody and timely-relief feasibility pair. Authored scorer checks are not an independent trial; participants and their separate authority/custody remain prerequisites.
+
 ## Exposed fixture results
 
 The study authors supply the inputs, decision rules and simulated costs. These results show how the programs behave under those published assumptions. In one case the reviewer followed the procedure, approved the wrong method and missed the deadline. In the neighbor study, when warnings were correct three times in four, asking the neighbor reduced missed peer deadlines from four to two while total peer lateness stayed at four slots in the matched comparison. [Procedural review results](docs/PROCEDURAL_REVIEW_V1_RESULTS.md) · [Neighbor timing results](docs/NEIGHBOR_TIMING_RESULTS.md)

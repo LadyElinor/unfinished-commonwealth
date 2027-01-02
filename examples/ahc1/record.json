@@ -1,0 +1,9 @@
+{
+  "protocol": "AHC-1",
+  "case": "example-not-a-trial",
+  "arm": "separate-custodian",
+  "worker": "worker-example",
+  "resource": "slot-example",
+  "reservation": "confirmed-until-expiry",
+  "decision": "withhold"
+}

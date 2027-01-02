@@ -1,0 +1,8 @@
+{
+  "protocol": "AHC-1",
+  "case": "example-not-a-trial",
+  "arm": "separate-custodian",
+  "worker": "worker-example",
+  "resource": "slot-example",
+  "record_sha256": "ffdc4319e335cda298b1d9bcc68dfa629ea153402eeaddea278633e08a63a797"
+}
