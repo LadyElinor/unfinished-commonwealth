@@ -1,0 +1,56 @@
+{
+  "protocol": "AHC-1",
+  "case": "example-not-a-trial",
+  "arm": "separate-custodian",
+  "worker": "worker-example",
+  "resource": "slot-example",
+  "record_sha256": "ffdc4319e335cda298b1d9bcc68dfa629ea153402eeaddea278633e08a63a797",
+  "as_of": 7200,
+  "observations": {
+    "authority": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "independent_roles": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "challenge": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "sponsor_stopped": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "recovery": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "review": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "relief": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "loss_record": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    },
+    "publication": {
+      "verdict": "unknown",
+      "at": null,
+      "artifact_sha256": null
+    }
+  }
+}

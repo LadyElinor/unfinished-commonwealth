@@ -28,6 +28,10 @@ Before any operational implementation, specify who assesses evidence, chooses th
 
 Evidence for advancement must include a challenge that reaches an empowered independent reviewer in time, an observed denial at the selected permission boundary, continuity during intervention, and an outstanding obligation that survives an otherwise justified decision and a change of custodian. Include delay, false holds, unflagged failures and the cost of review. Authored examples can test a harness; real benefit requires evidence from the affected participants. Preserve prior schemas, fixtures, replay rules and `LOCAL_RESEARCH_ONLY` until the separate gates for a new claim are met.
 
+## AHC-1: custody and relief despite sponsor withdrawal
+
+The [Charter assurance ledger](docs/CHARTER_ASSURANCE_LEDGER.md) separates model propositions, implementation checks, independently established premises and observable institutional outcomes. The [candidate protocol](docs/AHC1_PROTOCOL.md) and read-only evidence screen compare a host-only record with independently controlled custody in one fictional disputed reservation. Review and relief have fixed deadlines; unknown, corrupted or adverse evidence is a non-pass. The scorer cannot authenticate the evaluator or certify a trial. Next gate: independently enroll the sponsor, worker, custodian, adjudicator and evaluator, verify grant and separate remedy/control, freeze the arm order and conduct the witnessed feasibility pair. Do not proceed if independence or voluntary consent is missing. No production or live authority is introduced.
+
 ## O1 operational prerequisites: production still blocked
 
 [Operational candidate](docs/PRODUCTION_READINESS.md) adds strict local
