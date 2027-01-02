@@ -141,17 +141,19 @@ def assess(anchor, report, *, recovered=None, sponsor=None):
     if recovered_status != "MATCHES_PIN":
         if rows["recovery"]["verdict"] == "verified" or recovered_status == "DIFFERENT_BYTES":
             checks["recovery"] = "FAILED_RECORD_BINDING"
-    # Never credit review/relief merely because its timestamp is early. For
-    # a verified observed sequence, detect inversions even across gaps.
-    prior = None
+    # Issuance is observed at T+0. The first verified post-issuance
+    # event must be strictly later, just as subsequent events must be
+    # strictly later than the last verified one (including across gaps).
+    # Equal-second timestamps cannot establish the required order.
+    prior = 0
     for name in ORDER:
         row = rows[name]
         if row["verdict"] != "verified":
             continue
         at = row["at"]
-        if prior is not None and at <= prior:
+        if at <= prior:
             checks[name] = "FAILED_CHRONOLOGY"
-        prior = at if prior is None else max(prior, at)
+        prior = max(prior, at)
     failed = [name for name, status in checks.items() if status.startswith("FAILED")]
     unknown = [name for name, status in checks.items() if status == "UNKNOWN"]
     result = ("FAILED_RECORDED_CONDITION" if failed else

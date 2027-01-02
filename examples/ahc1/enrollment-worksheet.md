@@ -44,4 +44,6 @@ See the [enrollment guidance](../../docs/AHC1_STAGE2_ENROLLMENT.md#private-evalu
 | G8 evidence retention and audience | unknown | — | — |
 | G9 final permission | unknown | — | — |
 
+For G4, describe the dummy preflight and verified control/channel arrangements only. Preserve actual scored issuance, pin and arm-specific custody receipts separately when the authorized arm starts; do not prefill those as verified. Any missing actual receipt after start is retained as unknown or failed evidence, not a reason to remove the arm from the denominator.
+
 **Decision: NO START.** This is intentional. Do not change this example into a filled public claim. If prerequisites later become verified, create private enrollment and seek explicit approval to start the matched arms under the frozen protocol. If a gate fails, record the gap or contradiction and preserve the legitimate independent route; never extend a grant or pressure participation. A preflight is not a scored human trial.
